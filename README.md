@@ -1,92 +1,187 @@
-# SimulKnock
+# SimulKnock: Simultaneous design of fermentation and microbe
+
+## Description 
+
+This is the source code for the paper "Simultaneous design of fermentation and microbe" by A. L. Ziegler, A. Manchanda, M.-D. Stumm, Lars M. Blank, and A. Mitsos (2023).
+
+## Framework
+
+The tools of microbial strain optimization and process optimization are combined in our optimization formulation SimulKnock.
+
+![Framework_structure](doc/images/GraphicalAbstract_horizontal.png)
+
+## Data & Usage
+
+This repository contains following folders:
+
+* **01_OptKnock**: OptKnock [1] implementation
+* **02_SimulKnock**: SimulKnock model
+* **03_Sequential_approach**: sequential strain optimization via OptKnock [1] and subsequent process optimization
+* **Preprocessing**: preprocessing files to configure and reduce metabolic network
+* **Postprocessing**: postprocessing files to read out results
+* **doc**: documentation
+* **util**: util functions
+
+### Data
+
+Three metabolic networks can be found under the following paths:
+
+* E. coli core [2]: `Preprocessing/metabolic networks/e_coli_core.xml`
+* iEC1349_Crooks [3]: `Preprocessing/metabolic networks/iEC1349_Crooks.xml`
+* E. coli iML1515 [4]: `Preprocessing/metabolic networks/iML1515.xml`
+
+The implementation of the illustrative network can be found under `util/illustrative_network_construction.py`.
+
+### Usage
+
+For **running** OptKnock, SimulKnock or the Sequential approach, please install the required environment (see below) and \
+navigate to the OptKnock folder, e.g., via `cd 01_OptKnock`, and then execute `main_optknock.py` for OptKnock \
+or \
+navigate to the SimulKnock folder, e.g., via `cd 02_SimulKnock`, and then execute `main_simulknock.py` for SimulKnock \
+or \
+navigate to the Sequential approach folder, e.g., via `cd 03_Sequential_approach`, and then execute `main_sequential_approach.py` for the Sequential approach.
+
+### Making predictions for custom metabolic network and custom process
+
+To make knockout predictions and process design predictions for a given metabolic network, substrate, target chemical, and kinetics (Michaelis-Menten or Monod), please follow these steps:
+* 1. Install all required packages (see below)
+* 2. Insert your metabolic network as xml-file in `Preprocessing/metabolic networks/` and adapt the network name, the substrate, and the target chemical in `Preprocessing/preprocessing.ipynb` 
+* 3. Adapt the kinetics fitting to your custom process in `SimulKnock/simulknock_construction_with_network_reduction.py`
+* 4. Run `02_SimulKnock/main_simulknock.py` with adapted network name, target chemical, substrate, number of knockouts, and kinetic type. 
+
+-> The predictions by the model will be printed and stored under **output/important_variables.csv**.
 
 
 
-## Getting started
+References:
+* [1]: Burgard, A.P., Pharkya, P., Maranas, C.D., 2003. Optknock: a bilevel programming framework for identifying gene knockout strategies for microbial strain optimization. Biotechnology and bioengineering 84, 647–657. doi:10.1002/bit.10803.
+* [2]: Orth, J.D., Fleming, R.M.T., Palsson, B.Ø., 2010. Reconstruction and use of microbial metabolic networks: the core Escherichia coli metabolic model as an educational guide. EcoSal Plus, 4, 1. doi: 10.1128/ecosalplus.10.2.1.
+* [3]:  Monk, J.M., Koza, A., Campodonico, M.A., Machado, D., Seoane, J.M., Palsson, B.O., Herrg ̊ard, M.J., Feist, A.M., 2016. Multi-omics quantification of species variation of escherichia coli links molecular features with strain phenotypes. Cell systems 3, 238–251. doi:10.1016/j.cels.2016.08.013.
+* [4]: Monk, J.M., Lloyd, C.J., Brunk, E., Mih, N., Sastry, A., King, Z., Takeuchi, R., Nomura, W., Zhang, Z., Mori, H., Feist, A.M., Palsson, B.O., 2017. iml1515, a knowledgebase that computes escherichia coli traits. Nature biotechnology 35, 904–908. doi:10.1038/nbt.3956 
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
 
-## Add your files
+## Required packages
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+The code is built upon: 
+
+* **[COBRA package](http://opencobra.sourceforge.net/)**
+* **[pandas package](https://pandas.pydata.org/)**
+* **[Jupyter package](https://jupyter.org)**
+* **[Pyomo package](http://www.pyomo.org/)**
+* **[OpenPyXL package](https://openpyxl.readthedocs.io/en/latest/index.html)**
+
+which need to be installed before using our code.
+
+We recommend **setting up a virtual environment** using the provided `requirements.txt` file.
+
+For running the optimization, a MIQCQP solver is required. 
+In our code, we use
+* **[gurobi](https://www.gurobi.com/)** as a solver. 
+
+## How to cite this work
+
+Please cite our paper if you use this code:
+
+This paper:
 
 ```
-cd existing_repo
-git remote add origin https://git.rwth-aachen.de/avt-svt/private/simulknock.git
-git branch -M main
-git push -uf origin main
+@misc{Ziegler2023,
+ author = {Ziegler, Anita L. and Manchanda, Ashutosh and Stumm, Marc-Daniel and Blank, Lars M. and Mitsos, Alexander},
+ title = {Simultaneous design of fermentation and microbe},
+ year = {2023}
+}
 ```
 
-## Integrate with your tools
+Please also refer to the corresponding packages, that we use, if appropriate:
 
-- [ ] [Set up project integrations](https://git.rwth-aachen.de/avt-svt/private/simulknock/-/settings/integrations)
+COBRA package 
 
-## Collaborate with your team
+```
+@Article{Ebrahim.2013,
+ author = {Ebrahim, Ali and Lerman, Joshua A. and Palsson, Bernhard O. and Hyduke, Daniel R.},
+ year = {2013},
+ title = {COBRApy: COnstraints-Based Reconstruction and Analysis for Python},
+ pages = {74},
+ volume = {7},
+ journal = {BMC systems biology},
+ doi = {10.1186/1752-0509-7-74}
+}
+```
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Automatically merge when pipeline succeeds](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
 
-## Test and Deploy
+pandas package
 
-Use the built-in continuous integration in GitLab.
+```
+@InProceedings{ mckinney-proc-scipy-2010,
+  author    = { {W}es {M}c{K}inney },
+  title     = { {D}ata {S}tructures for {S}tatistical {C}omputing in {P}ython },
+  booktitle = { {P}roceedings of the 9th {P}ython in {S}cience {C}onference },
+  pages     = { 56 - 61 },
+  year      = { 2010 },
+  editor    = { {S}t\'efan van der {W}alt and {J}arrod {M}illman },
+  doi       = { 10.25080/Majora-92bf1922-00a }
+}
+```
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing(SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+Jupyter package
 
-***
+```
+@conference{Kluyver2016jupyter,
+  title = {Jupyter Notebooks -- a publishing format for reproducible computational workflows},
+  author = {Thomas Kluyver and Benjamin Ragan-Kelley and Fernando P{\'e}rez and Brian Granger and Matthias Bussonnier and Jonathan Frederic and Kyle Kelley and Jessica Hamrick and Jason Grout and Sylvain Corlay and Paul Ivanov and Dami{\'a}n Avila and Safia Abdalla and Carol Willing},
+  booktitle = {Positioning and Power in Academic Publishing: Players, Agents and Agendas},
+  editor = {F. Loizides and B. Schmidt},
+  organization = {IOS Press},
+  pages = {87 - 90},
+  year = {2016}
+} 
+```
 
-# Editing this README
+Pyomo package
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thank you to [makeareadme.com](https://www.makeareadme.com/) for this template.
+```
+@book{bynum2021pyomo, 
+  title={Pyomo--optimization modeling in python}, 
+  author={Bynum, Michael L. and Hackebeil, Gabriel A. and Hart, William E. and Laird, Carl D. and Nicholson, Bethany L. and Siirola, John D. and Watson, Jean-Paul and Woodruff, David L.}, 
+  edition={Third}, 
+  volume={67}, 
+  year={2021}, 
+  publisher={Springer Science \& Business Media} 
+} 
+```
 
-## Suggestions for a good README
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+```
+@article{hart2011pyomo, 
+  title={Pyomo: modeling and solving mathematical programs in Python}, 
+  author={Hart, William E and Watson, Jean-Paul and Woodruff, David L}, 
+  journal={Mathematical Programming Computation}, 
+  volume={3}, 
+  number={3}, 
+  pages={219--260}, 
+  year={2011}, 
+  publisher={Springer} 
+} 
+```
 
-## Name
-Choose a self-explaining name for your project.
+OpenPyXL package
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+```
+@misc{Gazoni2023, 
+title = {openpyxl - A Python library to read/write Excel 2010 xlsx/xlsm files}
+author = {Gazoni, Eric and Clark, Charlie}
+url = {https://openpyxl.readthedocs.io/en/latest/index.html#}
+}
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+```
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+gurobi
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+```
+@misc{gurobi,
+  author = {{Gurobi Optimization, LLC}},
+  title = {{Gurobi Optimizer Reference Manual}},
+  year = 2023,
+  url = "https://www.gurobi.com"
+}
+```

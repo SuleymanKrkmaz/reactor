@@ -1,0 +1,1 @@
+#ID of metabolic network: e_coli_core

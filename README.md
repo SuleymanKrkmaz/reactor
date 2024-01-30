@@ -2,7 +2,7 @@
 
 ## Description 
 
-This is the source code for the paper "Simultaneous design of fermentation and microbe" by A. L. Ziegler, A. Manchanda, M.-D. Stumm, Lars M. Blank, and A. Mitsos (2023).
+This is the source code for the paper **[Simultaneous design of fermentation and microbe](https://arxiv.org/abs/2401.16188)** (preprint) by A. L. Ziegler, A. Manchanda, M.-D. Stumm, Lars M. Blank, and A. Mitsos.
 
 ## Framework
 
@@ -70,6 +70,7 @@ The code is built upon:
 * **[Jupyter package](https://jupyter.org)**
 * **[Pyomo package](http://www.pyomo.org/)**
 * **[OpenPyXL package](https://openpyxl.readthedocs.io/en/latest/index.html)**
+* **[GLPK package](https://www.gnu.org/software/glpk/)**
 
 which need to be installed before using our code.
 
@@ -81,15 +82,16 @@ In our code, we use
 
 ## How to cite this work
 
-Please cite our paper if you use this code:
+Please cite **[our paper](https://arxiv.org/abs/2401.16188)** if you use this code:
 
 This paper:
 
 ```
-@misc{Ziegler2023,
- author = {Ziegler, Anita L. and Manchanda, Ashutosh and Stumm, Marc-Daniel and Blank, Lars M. and Mitsos, Alexander},
- title = {Simultaneous design of fermentation and microbe},
- year = {2023}
+@misc{Ziegler2024,
+      title={Simultaneous design of fermentation and microbe}, 
+      author={Anita L. Ziegler and Ashutosh Manchanda and Marc-Daniel Stumm and Lars M. Blank and Alexander Mitsos},
+      year={2024},
+      howpublished={arXiv preprint arXiv:2401.16188},
 }
 ```
 
@@ -171,6 +173,17 @@ OpenPyXL package
 title = {openpyxl - A Python library to read/write Excel 2010 xlsx/xlsm files}
 author = {Gazoni, Eric and Clark, Charlie}
 url = {https://openpyxl.readthedocs.io/en/latest/index.html#}
+}
+
+```
+
+GLPK package
+
+```
+@misc{GLPK,
+title = {GNU Linear Programming Kit}
+author = {Free Software Foundation, Inc.}
+url = {https://www.gnu.org/software/glpk/}
 }
 
 ```

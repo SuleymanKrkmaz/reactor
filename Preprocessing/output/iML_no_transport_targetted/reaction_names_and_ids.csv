@@ -1,0 +1,2713 @@
+,ID,Name
+0,CYTDK2,Cytidine kinase (GTP)
+1,XPPT,Xanthine phosphoribosyltransferase
+2,HXPRT,Hypoxanthine phosphoribosyltransferase (Hypoxanthine)
+3,NDPK5,Nucleoside-diphosphate kinase (ATP:dGDP)
+4,SHK3Dr,Shikimate dehydrogenase
+5,NDPK6,Nucleoside-diphosphate kinase (ATP:dUDP)
+6,NDPK8,Nucleoside-diphosphate kinase (ATP:dADP)
+7,DHORTS,Dihydroorotase
+8,OMPDC,Orotidine-5'-phosphate decarboxylase
+9,PYNP2r,Pyrimidine-nucleoside phosphorylase (uracil)
+10,G5SD,Glutamate-5-semialdehyde dehydrogenase
+11,CS,Citrate synthase
+12,ICDHyr,Isocitrate dehydrogenase (NADP)
+13,ALATA_L2,Alanine transaminase
+14,DURIPP,Deoxyuridine phosphorylase
+15,ACALD,Acetaldehyde dehydrogenase (acetylating)
+16,PTRCTA,Putrescine Transaminase
+17,ACS,Acetyl-CoA synthetase
+18,CYSDS,Cysteine Desulfhydrase
+19,MAN6PI,Mannose-6-phosphate isomerase
+20,PPA,Inorganic diphosphatase
+21,APRAUR,5-amino-6-(5-phosphoribosylamino)uracil reductase
+22,TRPAS2,Tryptophanase (L-tryptophan)
+23,PPCK,Phosphoenolpyruvate carboxykinase
+24,ME1,Malic enzyme (NAD)
+25,DB4PS,"3,4-Dihydroxy-2-butanone-4-phosphate synthase"
+26,ALAR,Alanine racemase
+27,RBFK,Riboflavin kinase
+28,ALATA_L,L-alanine transaminase
+29,XYLK,Xylulokinase
+30,RBK,Ribokinase
+31,GLYK,Glycerol kinase
+32,PPM,Phosphopentomutase
+33,ASPTA,Aspartate transaminase
+34,ACP1_FMN,Acid phosphatase (FMN)
+35,RBFSb,Riboflavin synthase
+36,NDP3,Nucleoside diphosphatase  GDP
+37,CDPPH,CDP phosphohydrolase
+38,NDP7,Nucleoside diphosphatase  UDP
+39,FBP,Fructose-bisphosphatase
+40,EX_pi_e,Phosphate exchange
+41,GLGC,Glucose-1-phosphate adenylyltransferase
+42,ALATA_D2,D-alanine transaminase
+43,PYK,Pyruvate kinase
+44,SHCHD2,Sirohydrochlorin dehydrogenase (NAD)
+45,EX_co2_e,CO2 exchange
+46,A5PISO,Arabinose-5-phosphate isomerase
+47,PMDPHT,Pyrimidine phosphatase
+48,CPPPGO,Coproporphyrinogen oxidase (O2 required)
+49,EX_met__L_e,L-Methionine exchange
+50,GTHOr,Glutathione oxidoreductase
+51,ILETA,Isoleucine transaminase
+52,DHORD5,Dihydroorotic acid (menaquinone-8)
+53,EX_metsox_S__L_e,L-Methionine S-oxide exchange
+54,GLYCTO2,Glycolate oxidase
+55,VALTA,Valine transaminase
+56,GLYCTO3,Glycolate oxidase
+57,IPPMIb,2-isopropylmalate hydratase
+58,GLYCTO4,Glycolate oxidase
+59,ORPT,Orotate phosphoribosyltransferase
+60,RBFSa,Riboflavin synthase
+61,ACHBS,2-aceto-2-hydroxybutanoate synthase
+62,PFK_3,Phosphofructokinase (s7p)
+63,DHAD2,"Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylpentanoate)"
+64,ACLS,Acetolactate synthase
+65,TRPS2,Tryptophan synthase (indole)
+66,PSCVT,3-phosphoshikimate 1-carboxyvinyltransferase
+67,G3PD5,Glycerol-3-phosphate dehydrogenase (ubiquinone-8)
+68,G1PP,Glucose-1-phosphatase
+69,PFL,Pyruvate formate lyase
+70,EX_acgam_e,N-Acetyl-D-glucosamine exchange
+71,ANS,Anthranilate synthase
+72,FRD2,Fumarate reductase
+73,FRD3,Fumarate reductase
+74,ANPRT,Anthranilate phosphoribosyltransferase
+75,POX,Pyruvate oxidase
+76,CHORM,Chorismate mutase
+77,PTAr,Phosphotransacetylase
+78,CHORS,Chorismate synthase
+79,IGPS,Indole-3-glycerol-phosphate synthase
+80,ACKr,Acetate kinase
+81,EX_cellb_e,Cellobiose exchange
+82,EX_crn_e,L-Carnitine exchange
+83,EX_hxan_e,Hypoxanthine exchange
+84,EX_ile__L_e,L-Isoleucine exchange
+85,EX_chol_e,Choline exchange
+86,EX_fe3_e,Fe3+ exchange
+87,LEUTAi,Leucine transaminase (irreversible)
+88,EX_lac__L_e,L-Lactate exchange
+89,EX_leu__L_e,L-Leucine exchange
+90,EX_glcn_e,D-Gluconate exchange
+91,EX_no3_e,Nitrate exchange
+92,EX_h_e,H+ exchange
+93,DMATT,Dimethylallyltranstransferase
+94,EX_orn_e,Ornithine exchange
+95,GRTT,Geranyltranstransferase
+96,EX_gln__L_e,L-Glutamine exchange
+97,UPP3S,Uroporphyrinogen-III synthase
+98,EX_pro__L_e,L-Proline exchange
+99,EX_glyc_e,Glycerol exchange
+100,UPPDC1,Uroporphyrinogen decarboxylase (uroporphyrinogen III)
+101,EX_man_e,D-Mannose exchange
+102,TMDPP,Thymidine phosphorylase
+103,EX_ade_e,Adenine exchange
+104,EX_mn2_e,Mn2+ exchange
+105,EX_4abut_e,4-Aminobutanoate exchange
+106,EX_ac_e,Acetate exchange
+107,EX_akg_e,2-Oxoglutarate exchange
+108,EX_ala__L_e,L-Alanine exchange
+109,EX_arg__L_e,L-Arginine exchange
+110,EX_asp__L_e,L-Aspartate exchange
+111,EX_pyr_e,Pyruvate exchange
+112,EX_succ_e,Succinate exchange
+113,EX_thymd_e,Thymidine exchange
+114,EX_rib__D_e,D-Ribose exchange
+115,EX_tyr__L_e,L-Tyrosine exchange
+116,EX_cytd_e,Cytidine exchange
+117,EX_dcyt_e,Deoxycytidine exchange
+118,MOAT,3-deoxy-D-manno-octulosonic acid transferase
+119,EX_fum_e,Fumarate exchange
+120,EX_sbt__D_e,D-Sorbitol exchange
+121,EX_glu__L_e,L-Glutamate exchange
+122,UDCPDPS,Undecaprenyl diphosphate synthase
+123,ECOAH6,3-hydroxyacyl-CoA dehydratase (3-hydroxytetradecanoyl-CoA)
+124,USHD,UDP-sugar hydrolase
+125,EX_gua_e,Guanine exchange
+126,ENO,Enolase
+127,FBA,Fructose-bisphosphate aldolase
+128,HCO3E,HCO3 equilibration reaction
+129,MGSA,Methylglyoxal synthase
+130,IMPC,IMP cyclohydrolase
+131,IMPD,IMP dehydrogenase
+132,PPS,Phosphoenolpyruvate synthase
+133,ECOAH4,3-hydroxyacyl-CoA dehydratase (3-hydroxydecanoyl-CoA)
+134,LPADSS,Lipid A disaccaride synthase
+135,GLUTRS,Glutamyl-tRNA synthetase
+136,TDSK,Tetraacyldisaccharide 4'kinase
+137,PGI,Glucose-6-phosphate isomerase
+138,TMPPP,Thiamine-phosphate diphosphorylase
+139,EX_btn_e,Biotin exchange
+140,PGK,Phosphoglycerate kinase
+141,EX_ptrc_e,Putrescine exchange
+142,EDA,2-dehydro-3-deoxy-phosphogluconate aldolase
+143,EX_spmd_e,Spermidine exchange
+144,EX_thym_e,Thymine exchange
+145,EX_xtsn_e,Xanthosine exchange
+146,NTPP1,Nucleoside triphosphate pyrophosphorylase (dgtp)
+147,URIK1,Uridine kinase  ATPUridine
+148,URIK2,Uridine kinase (GTP:Uridine)
+149,NTPP2,Nucleoside triphosphate pyrophosphorylase (gtp)
+150,PGL,6-phosphogluconolactonase
+151,NTPTP1,Nucleoside triphosphate tripolyhydrolase
+152,NTPTP2,Nucleoside triphosphate tripolyhydrolase
+153,CYTDK1,ATP:cytidine 5'-phosphotransferase
+154,RPE,Ribulose 5-phosphate 3-epimerase
+155,DHQTi,"3-dehydroquinate dehydratase, irreversible"
+156,IPMD,3-isopropylmalate dehydrogenase
+157,AIRC3,Phosphoribosylaminoimidazole carboxylase (mutase rxn)
+158,TALA,Transaldolase
+159,PUNP1,Purine-nucleoside phosphorylase (Adenosine)
+160,PUNP2,Purine-nucleoside phosphorylase (Deoxyadenosine)
+161,PUNP3,Purine-nucleoside phosphorylase (Guanosine)
+162,ADSL2r,Adenylosuccinate lyase
+163,TKT1,Transketolase
+164,EX_fe2_e,Fe2+ exchange
+165,PUNP5,Purine-nucleoside phosphorylase (Inosine)
+166,PUNP6,Purine-nucleoside phosphorylase (Deoxyinosine)
+167,PUNP7,Purine-nucleoside phosphorylase (Xanthosine)
+168,G6PDA,Glucosamine-6-phosphate deaminase
+169,RNDR1,Ribonucleoside-diphosphate reductase (ADP)
+170,ALCD2x,Alcohol dehydrogenase (ethanol)
+171,RNDR3,Ribonucleoside-diphosphate reductase (CDP)
+172,RNDR4,Ribonucleoside-diphosphate reductase (UDP)
+173,ALDD2y,"Aldehyde dehydrogenase (acetaldehyde, NADP)"
+174,TMDS,Thymidylate synthase
+175,RMI,L-rhamnose isomerase
+176,TMDK1,Thymidine kinase (ATP:thymidine)
+177,LYSAM,"Lysine 2,3-aminomutase"
+178,PPCDC,Phosphopantothenoylcysteine decarboxylase
+179,FTHFD,Formyltetrahydrofolate deformylase
+180,EX_glc__D_e,D-Glucose exchange
+181,DHAD1,"Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylbutanoate)"
+182,IPPMIa,3-isopropylmalate dehydratase
+183,EX_alltn_e,Allantoin exchange
+184,G3PD7,Glycerol-3-phosphate dehydrogenase (demethylmenaquinone-8)
+185,EDD,6-phosphogluconate dehydratase
+186,EX_ura_e,Uracil exchange
+187,NADH9,NADH dehydrogenase (demethylmenaquinone-8 & 0 protons)
+188,EX_val__L_e,L-Valine exchange
+189,NADH10,NADH dehydrogenase (menaquinone-8 & 0 protons)
+190,ADK4,Adentylate kinase (ITP)
+191,INSK,Insosine kinase
+192,MDH,Malate dehydrogenase
+193,ABTA,4-aminobutyrate transaminase
+194,EX_xan_e,Xanthine exchange
+195,FUM,Fumarase
+196,FMNAT,FMN adenylyltransferase
+197,PYDXNK,Pyridoxine kinase
+198,PYAM5PO,Pyridoxamine 5'-phosphate oxidase
+199,SSALx,Succinate-semialdehyde dehydrogenase (NAD)
+200,ASPT,L-aspartase
+201,OHPBAT,O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase
+202,SERD_L,L-serine deaminase
+203,EX_dgsn_e,Deoxyguanosine exchange
+204,NADDP,NAD diphosphatase
+205,EX_arab__L_e,L-Arabinose exchange
+206,EX_fru_e,D-Fructose exchange
+207,THRD,L-threonine dehydrogenase
+208,HEX4,Hexokinase (D-mannose:ATP)
+209,EX_gal_e,D-Galactose exchange
+210,NMNAT,Nicotinamide-nucleotide adenylyltransferase
+211,EX_xyl__D_e,D-Xylose exchange
+212,KARA1,"Ketol-acid reductoisomerase (2,3-dihydroxy-3-methylbutanoate)"
+213,HMPK1,Hydroxymethylpyrimidine kinase (ATP)
+214,KARA2,Ketol-acid reductoisomerase (2-Acetolactate)
+215,EX_duri_e,Deoxyuridine exchange
+216,EX_for_e,Formate exchange
+217,EX_gly_e,Glycine exchange
+218,EX_h2_e,H2 exchange
+219,EX_lys__L_e,L-Lysine exchange
+220,ACCOAC,Acetyl-CoA carboxylase
+221,NADK,NAD kinase
+222,GLXCL,Glyoxalate carboligase
+223,ICHORS_copy2,Isochorismate synthase
+224,SUCBZS,O-succinylbenzoate-CoA synthase
+225,DHBD,"2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase"
+226,ICHORT,Isochorismatase
+227,EX_ser__L_e,L-Serine exchange
+228,EX_thm_e,Thiamin exchange
+229,EX_trp__L_e,L-Tryptophan exchange
+230,GLUTRR,Glutamyl-tRNA reductase
+231,GLCS1,Glycogen synthase (ADPGlc)
+232,GLCP,Glycogen phosphorylase
+233,EX_din_e,Deoxyinosine exchange
+234,RBK_L1,L-ribulokinase (L-ribulose)
+235,RBP4E,L-ribulose-phosphate 4-epimerase
+236,TARTD,L(+)-tartrate dehydratase
+237,NTD2,5'-nucleotidase (UMP)
+238,GLCRAL,5-dehydro-4-deoxyglucarate aldolase
+239,NTD4,5'-nucleotidase (CMP)
+240,NTD5,5'-nucleotidase (dTMP)
+241,EX_fmn_e,FMN exchange
+242,EX_gthox_e,Oxidized glutathione exchange
+243,KAS14,Beta-ketoacyl-ACP synthase
+244,HEMEOS,Heme O synthase
+245,ADMDC,Adenosylmethionine decarboxylase
+246,AGMT,Agmatinase
+247,NTD6,5'-nucleotidase (dAMP)
+248,LGTHL,Lactoylglutathione lyase
+249,PYDXPP,Pyridoxal 5-phosphate phosphatase
+250,PDXPP,Pyridoxine 5-phosphate phosphatase
+251,ARGDC,Arginine decarboxylase
+252,HACD6,3-hydroxyacyl-CoA dehydrogenase (3-oxotetradecanoyl-CoA)
+253,ECOAH1,3-hydroxyacyl-CoA dehydratase (3-hydroxybutanoyl-CoA)
+254,ECOAH2,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexanoyl-CoA)
+255,ARGSS,Argininosuccinate synthase
+256,AGPR,N-acetyl-g-glutamyl-phosphate reductase
+257,SPMS,Spermidine synthase
+258,G1SAT,Glutamate-1-semialdehyde aminotransferase
+259,KDOCT2,3-deoxy-manno-octulosonate cytidylyltransferase
+260,ECOAH3,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctanoyl-CoA)
+261,UGLT,UDPglucose--hexose-1-phosphate uridylyltransferase
+262,EDTXS1,Endotoxin Synthesis (lauroyl transferase)
+263,DXPS,1-deoxy-D-xylulose 5-phosphate synthase
+264,OAADC,Oxaloacetate decarboxylase
+265,MNNH,D-mannonate hydrolyase
+266,CDPMEK,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase
+267,EDTXS2,Endotoxin Synthesis (myristoyl transferase)
+268,ALTRH,Altronate hydrolase
+269,MECDPS,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase"
+270,GUI1,Glucuronate isomerase (D-glucuronate)
+271,EDTXS3,Endotoxin Synthesis (palmitoleoyl ACP)
+272,PGAMT,Phosphoglucosamine mutase
+273,DDGLK,2-dehydro-3-deoxygluconokinase
+274,EDTXS4,Endotoxin Synthesis (myristoyl transferase)
+275,XYLI2,Xylose isomerase
+276,PMANM,Phosphomannomutase
+277,ICL,Isocitrate lyase
+278,UAGDP,UDP-N-acetylglucosamine diphosphorylase
+279,UAGCVT,UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+280,GLUR,Glutamate racemase
+281,EX_tmao_e,Trimethylamine N-oxide exchange
+282,UAG2E,UDP-N-acetylglucosamine 2-epimerase
+283,EX_acald_e,Acetaldehyde exchange
+284,GLYCL,Glycine Cleavage System
+285,CMPN,CMP nucleosidase
+286,NNDPR,Nicotinate-nucleotide diphosphorylase (carboxylating)
+287,HCYSMT,Homocysteine S-methyltransferase
+288,EX_melib_e,Melibiose exchange
+289,MACPD,Malonyl-ACP decarboxylase
+290,DMQMT,3-Dimethylubiquinonol 3-methyltransferase
+291,UDPG4E,UDPglucose 4-epimerase
+292,LACZ,B-galactosidase
+293,TRE6PH,Trehalose-6-phosphate hydrolase
+294,XYLI1,Xylose isomerase
+295,PPC,Phosphoenolpyruvate carboxylase
+296,ICHORS_copy1,Isochorismate synthase
+297,EX_sucr_e,Sucrose exchange
+298,ALDD4,"Aldehyde dehydrogenase (butanal, NAD)"
+299,HACD4,3-hydroxyacyl-CoA dehydrogenase (3-oxodecanoyl-CoA)
+300,G3PT,Glycerol-3-phosphatase
+301,CINNDO,Cinnamate dioxygenase
+302,DHPPD,"2,3-dihydroxyphenylpropionate dehydrogenase"
+303,EX_tre_e,Trehalose exchange
+304,EX_zn2_e,Zinc exchange
+305,HACD5,3-hydroxyacyl-CoA dehydrogenase (3-oxododecanoyl-CoA)
+306,DHCIND,"2,3-dihydroxycinnamate dehydrogenase"
+307,HACD7,3-hydroxyacyl-CoA dehydrogenase (3-oxohexadecanoyl-CoA)
+308,CITL,Citrate lyase
+309,GOFUCR,GDP-4-oxo-L-fucose reductase
+310,PYDXK,Pyridoxal kinase
+311,DNMPPA,Dihydroneopterin monophosphate dephosphorylase
+312,HPPK2,6-hydroxymethyl-dihydropterin pyrophosphokinase
+313,PTPATi,Pantetheine-phosphate adenylyltransferase
+314,HEX7,Hexokinase (D-fructose:ATP)
+315,DXPRIi,1-deoxy-D-xylulose reductoisomerase
+316,GTPCII2,GTP cyclohydrolase II (25drapp)
+317,URIC,Uricase
+318,SADT2,Sulfate adenyltransferase
+319,OPHBDC,Octaprenyl-hydroxybenzoate decarboxylase
+320,AACPS1,Acyl-[acyl-carrier-protein] synthetase (n-C14:0)
+321,OHPHM,2-octaprenyl-6-hydroxyphenol methylase
+322,GHMT2r,"Glycine hydroxymethyltransferase, reversible"
+323,DHORD2,Dihydoorotic acid dehydrogenase (quinone8)
+324,LCARS,"Lacaldehyde reductase (S-propane-1,2-diol forming)"
+325,ALCD19,Alcohol dehydrogenase (glycerol)
+326,RMPA,Rhamnulose-1-phosphate aldolase
+327,SBTPD,Sorbitol-6-phosphate dehydrogenase
+328,PFK_2,Phosphofructokinase
+329,GLTPD,Galactitol-1-phosphate dehydrogenase
+330,EX_hdcea_e,Hexadecenoate (n-C16:1) exchange
+331,ACACCT,Acetyl-CoA:acetoacetyl-CoA transferase
+332,SDPDS,Succinyl-diaminopimelate desuccinylase
+333,BUTCT,Acetyl-CoA:butyrate-CoA transferase
+334,TGBPA,Tagatose-bisphosphate aldolase
+335,MANAO,Mannonate oxidoreductase
+336,TAGURr,Tagaturonate reductase
+337,DMSOR1,Dimethyl sulfoxide reductase (Menaquinol 8)
+338,PGLYCP,Phosphoglycolate phosphatase
+339,2DGULRx,2-dehydro-L-gulonate reductase (NADH)
+340,DKGLCNR2y,"2,5-diketo-D-gluconate reductase (NADPH)"
+341,G1PTT,Glucose-1-phosphate thymidylyltransferase
+342,TDPGDH,"DTDPglucose 4,6-dehydratase"
+343,ADCS,4-amino-4-deoxychorismate synthase
+344,ADCL,4-aminobenzoate synthase
+345,2DGULRy,2-dehydro-L-gulonate reductase (NADPH)
+346,DHAPT,Dihydroxyacetone phosphotransferase
+347,EX_lac__D_e,D-lactate exchange
+348,UDPGALM,UDPgalactopyranose mutase
+349,TDPDRE,"DTDP-4-dehydrorhamnose 3,5-epimerase"
+350,TDPDRR,DTDP-4-dehydrorhamnose reductase
+351,UMPK,UMP kinase
+352,RZ5PP,Alpha-ribazole 5-phosphate phosphatase
+353,DDPGALA,2-dehydro-3-deoxy-6-phosphogalactonate aldolase
+354,DURIK1,Deoxyuridine kinase (ATP:Deoxyuridine)
+355,G3PD6,Glycerol-3-phosphate dehydrogenase (menaquinone-8)
+356,ALLTN,Allantoinase
+357,UAPGR,UDP-N-acetylenolpyruvoylglucosamine reductase
+358,UPPRT,Uracil phosphoribosyltransferase
+359,NTD9,5'-nucleotidase (GMP)
+360,CTPS2,CTP synthase (glutamine)
+361,NTD1,5'-nucleotidase (dUMP)
+362,NTD7,5'-nucleotidase (AMP)
+363,PAPPT3,"Phospho-N-acetylmuramoyl-pentapeptide-transferase (meso-2,6-diaminopimelate)"
+364,UAGPT3,UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+365,NDPK7,Nucleoside-diphosphate kinase (ATP:dCDP)
+366,AOBUTDs,L-2-amino-3-oxobutanoate decarboxylation (spontaneous)
+367,GLYAT,Glycine C-acetyltransferase
+368,ADNUC,Adenosine hydrolase
+369,GMHEPPA,"D-glycero-D-manno-heptose 1,7-bisphosphate phosphatase"
+370,S7PI,Sedoheptulose 7-phosphate isomerase
+371,TRPS3,Tryptophan synthase (indoleglycerol phosphate)
+372,EX_ttdcea_e,Tetradecenoate (n-C14:1) exchange
+373,F6PA,Fructose 6-phosphate aldolase
+374,AGMHE,ADP-D-glycero-D-manno-heptose epimerase
+375,CRNBTCT,Gamma-butyrobetainyl-CoA: carnitine CoA transferase
+376,CRNCBCT,Crotonobetainyl-CoA: carnitine CoA transferase
+377,NTD10,5'-nucleotidase (XMP)
+378,CRNCDH,Carnityl-CoA dehydratse
+379,GMHEPAT,D-glycero-D-manno-hepose 1-phosphate adenyltransferase
+380,EX_h2s_e,Hydrogen sulfide exchange
+381,ADPT,Adenine phosphoribosyltransferase
+382,EX_gthrd_e,Reduced glutathione exchange
+383,IDOND,L-idonate 5-dehydrogenase
+384,IDOND2,L-indonate 5-dehydrogenase (NADP)
+385,FADRx,FAD reductase
+386,GTPDPK,GTP diphosphokinase
+387,NADN,NAD nucleosidase
+388,GLYCLTDx,Glycolate dehydrogenase (NAD)
+389,ADK1,Adenylate kinase
+390,NDPK2,Nucleoside-diphosphate kinase (ATP:UDP)
+391,NDPK3,Nucleoside-diphosphate kinase (ATP:CDP)
+392,HPYRRy,Hydroxypyruvate reductase (NADPH)
+393,NDPK4,Nucleoside-diphosphate kinase (ATP:dTDP)
+394,ACODA,Acetylornithine deacetylase
+395,ADA,Adenosine deaminase
+396,DADA,Deoxyadenosine deaminase
+397,ADD,Adenine deaminase
+398,FCLT,Ferrochelatase
+399,HBZOPT,Hydroxybenzoate octaprenyltransferase
+400,PNTK,Pantothenate kinase
+401,ADSS,Adenylosuccinate synthase
+402,AGDC,N-acetylglucosamine-6-phosphate deacetylase
+403,OCTDPS,Octaprenyl pyrophosphate synthase
+404,ASNN,L-asparaginase
+405,DPCOAK,Dephospho-CoA kinase
+406,HETZK,Hydroxyethylthiazole kinase
+407,ASNS2,Asparagine synthetase
+408,ASPCT,Aspartate carbamoyltransferase
+409,KDOPS,3-deoxy -D-manno-octulosonic -acid 8-phosphate synthase
+410,KDOPP,3-deoxy-manno-octulosonate-8-phosphatase
+411,DMPPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (dmpp)
+412,EX_26dap__M_e,"Meso-2,6-Diaminoheptanedioate exchange"
+413,MCOATA,Malonyl-CoA-ACP transacylase
+414,IPDPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (ipdp)
+415,AST,Arginine succinyltransferase
+416,SGDS,Succinylglutamate desuccinylase
+417,CYNTAH,Cyanate aminohydrolase
+418,DAPE,Diaminopimelate epimerase
+419,DHDPRy,Dihydrodipicolinate reductase (NADPH)
+420,EX_acnam_e,N-Acetylneuraminate exchange
+421,HSK,Homoserine kinase
+422,SDPTA,Succinyldiaminopimelate transaminase
+423,GSPMDA,Glutathionylspermidine amidase
+424,GSPMDS,Glutathionylspermidine synthetase
+425,GUAD,Guanine deaminase
+426,THRS,Threonine synthase
+427,EX_amp_e,AMP exchange
+428,HSST,Homoserine O-succinyltransferase
+429,PPNDH,Prephenate dehydratase
+430,TMAOR1,Trimethylamine N-oxide reductase (menaquinol 8)
+431,TMAOR2,Trimethylamine N-oxide reductase (demethylmenaquinol 8)
+432,DGK1,Deoxyguanylate kinase (dGMP:ATP)
+433,DTMPK,DTMP kinase
+434,NDPK1,Nucleoside-diphosphate kinase (ATP:GDP)
+435,TRDR,Thioredoxin reductase (NADPH)
+436,DDPA,3-deoxy-D-arabino-heptulosonate 7-phosphate synthetase
+437,NMNDA,Nicotinamide-nucleotide amidase
+438,NNAM,Nicotinamidase
+439,P5CD,1-pyrroline-5-carboxylate dehydrogenase
+440,PGMT,Phosphoglucomutase
+441,FRUK,Fructose-1-phosphate kinase
+442,SPMDAT1,Spermidine acetyltransferase
+443,RHCCE,S-ribosylhomocysteine cleavage enzyme
+444,EX_dha_e,Dihydroxyacetone exchange
+445,KG6PDC,3-keto-L-gulonate 6-phosphate decarboxylase
+446,SPMDAT2,Spermidine acetyltransferase (N8)
+447,TDPADGAT,"DTDP-4-amino-4,6-dideoxy-D-glucose acetyltransferase"
+448,MALS,Malate synthase
+449,X5PL3E,L-xylulose 5-phosphate 3-epimerase
+450,DOGULNR,"2,3 dioxo-L-gulonate reductase"
+451,TRE6PP,Trehalose-phosphatase
+452,EX_fuc__L_e,L-Fucose exchange
+453,EX_met__D_e,D-Methionine exchange
+454,EX_tartr__L_e,L-tartrate exchange
+455,BETALDHx,Betaine-aldehyde dehydrogenase
+456,BETALDHy,Betaine-aldehyde dehydrogenase
+457,MLTG3,Maltodextrin glucosidase (maltopentaose)
+458,EX_taur_e,Taurine exchange
+459,EX_maltpt_e,Maltopentaose exchange
+460,EX_glyald_e,D-Glyceraldehyde exchange
+461,EX_glcur_e,D-Glucuronate exchange
+462,ADPRDP,ADPribose diphosphatase
+463,DKGLCNR1,"2,5-diketo-D-gluconate reductase"
+464,NADTRHD,NAD transhydrogenase
+465,AACPS2,Acyl-[acyl-carrier-protein] synthetase  (n-C14:1)
+466,FMNRx2,FMN reductase
+467,ACPS1,Acyl-carrier protein synthase
+468,EX_nmn_e,NMN exchange
+469,EX_urea_e,Urea exchange
+470,ARAI,L-arabinose isomerase
+471,M1PD,Mannitol-1-phosphate 5-dehydrogenase
+472,G3PD2,Glycerol-3-phosphate dehydrogenase (NADP)
+473,GALS3,A-galactosidase (melibiose)
+474,FCI,L-fucose isomerase
+475,FCLK,L-fuculokinase
+476,FCLPA,L-fuculose 1-phosphate aldolase
+477,GMPS2,GMP synthase
+478,AMPN,AMP nucleosidase
+479,GSNK,Guanosine kinase
+480,ACCOAL,Acetate-CoA ligase (ADP-forming)
+481,GALUi,UTP-glucose-1-phosphate uridylyltransferase (irreversible)
+482,AACPS3,Acyl-[acyl-carrier-protein] synthetase  (n-C16:0)
+483,U23GAAT,UDP-3-O-(3-hydroxymyristoyl)glucosamine acyltransferase
+484,EX_f6p_e,D-fructose 6-phosphate exchange
+485,UAAGDS,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelate synthetase"
+486,AACPS4,Acyl-[acyl-carrier-protein] synthetase  (n-C16:1)
+487,UAMAS,UDP-N-acetylmuramoyl-L-alanine synthetase
+488,UAMAGS,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate synthetase
+489,UGLYCH,Ureidoglycolate hydrolase
+490,NTPP3,Nucleoside triphosphate pyrophosphorylase (dctp)
+491,NTPP6,Nucleoside triphosphate pyrophosphorylase (atp)
+492,NTPP7,Nucleoside triphosphate pyrophosphorylase (dttp)
+493,OP4ENH,2-oxopent-4-enoate hydratase
+494,EX_rmn_e,L-Rhamnose exchange
+495,HOPNTAL,4-hydroxy-2-oxopentanoate aldolase
+496,NTPP8,Nucleoside triphosphate pyrophosphorylase (utp)
+497,P5CR,Pyrroline-5-carboxylate reductase
+498,CYANST,Cyanide sulfurtransferase
+499,EX_ttdca_e,Tetradecanoate (n-C14:0) exchange
+500,DHPPDA2,Diaminohydroxyphosphoribosylaminopryrimidine deaminase (25drapp)
+501,3HPPPNH,3-(3-hydroxy-phenyl)propionate hydroxylase
+502,G5SADs,L-glutamate 5-semialdehyde dehydratase (spontaneous)
+503,GMAND,GDP-D-mannose dehydratase
+504,PPCSCT,Propanoyl-CoA: succinate CoA-transferase
+505,CYTD,Cytidine deaminase
+506,AKGDH,2-Oxogluterate dehydrogenase
+507,HPYRRx,Hydroxypyruvate reductase (NADH)
+508,GLYCDx,Glycerol dehydrogenase
+509,ASP1DC,Aspartate 1-decarboxylase
+510,UGMDDS,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine synthetase"
+511,DCYTD,Deoxycytidine deaminase
+512,DBTS,Dethiobiotin synthase
+513,DCTPD,DCTP deaminase
+514,UHGADA,UDP-3-O-acetylglucosamine deacetylase
+515,AMANK,N-acetyl-D-mannosamine kinase
+516,UAGAAT,UDP-N-acetylglucosamine acyltransferase
+517,ATPPRT,ATP phosphoribosyltransferase
+518,HISTD,Histidinol dehydrogenase
+519,DHDPS,Dihydrodipicolinate synthase
+520,G1PACT,Glucosamine-1-phosphate N-acetyltransferase
+521,GART,GAR transformylase-T
+522,CSND,Cytosine deaminase
+523,GF6PTA,Glutamine-fructose-6-phosphate transaminase
+524,IGPDH,Imidazoleglycerol-phosphate dehydratase
+525,EX_glyclt_e,Glycolate exchange
+526,PRPPS,Phosphoribosylpyrophosphate synthetase
+527,H2SO,Hydrogen sulfide oxidation
+528,GLUCYS,Gamma-glutamylcysteine synthetase
+529,PRATPP,Phosphoribosyl-ATP pyrophosphatase
+530,GLUN,Glutaminase
+531,PRMICI,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino)imidazole-4-carboxamide isomerase
+532,GLUPRT,Glutamine phosphoribosyldiphosphate amidotransferase
+533,EX_g6p_e,D-Glucose 6-phosphate exchange
+534,GMPR,GMP reductase
+535,SERAT,Serine O-acetyltransferase
+536,CYSS,Cysteine synthase
+537,NADS1,NAD synthase (nh3)
+538,BPNT,"3',5'-bisphosphate nucleotidase"
+539,EX_2ddglcn_e,2-Dehydro-3-deoxy-D-gluconate exchange
+540,PAPSR,Phosphoadenylyl-sulfate reductase (thioredoxin)
+541,ASPK,Aspartate kinase
+542,ASAD,Aspartate-semialdehyde dehydrogenase
+543,DAPDC,Diaminopimelate decarboxylase
+544,EX_mmet_e,S-Methyl-L-methionine exchange
+545,NTRIR2x,Nitrite Reductase (NADH)
+546,OCBT,Ornithine carbamoyltransferase
+547,GARFT,Phosphoribosylglycinamide formyltransferase
+548,GPDDA1,Glycerophosphodiester phosphodiesterase (Glycerophosphocholine)
+549,GPDDA2,Glycerophosphodiester phosphodiesterase (Glycerophosphoethanolamine)
+550,PHETA1,Phenylalanine transaminase
+551,PPND,Prephenate dehydrogenase
+552,METAT,Methionine adenosyltransferase
+553,ASCBPL,L-ascorbate 6-phosphate lactonase
+554,ACBIPGT,Adenosyl cobinamide phosphate guanyltransferase
+555,TRPS1,Tryptophan synthase (indoleglycerol phosphate)
+556,PRAMPC,Phosphoribosyl-AMP cyclohydrolase
+557,ADOCBLS,Adenosylcobalamin 5'-phosphate synthase
+558,EX_galct__D_e,D-Galactarate exchange
+559,ADOCBIK,Adenosyl cobinamide kinase
+560,TMPK,Thiamine-phosphate kinase
+561,HPPPNDO,"2,3-dihydroxypheylpropionate 1,2-dioxygenase"
+562,MCITL2,Methylisocitrate lyase
+563,DXYLK,1-Deoxy-D-xylulose kinase
+564,MDH3,Malate dehydrogenase (menaquinone 8 as acceptor)
+565,SOTA,Succinylornithine transaminase
+566,DHCINDO,"2,3-dihydroxycinnamate 1,2-dioxygenase"
+567,SGSAD,Succinylglutamic semialdehyde dehydrogenase
+568,HKNDDH,"2-hydroxy-6-ketonona-2,4-dienedioic acid hydrolase"
+569,EX_idon__L_e,L-Idonate exchange
+570,HKNTDH,2-hydroxy-6-ketononotrienedioate hydrolase
+571,GLYCK2,Glycerate kinase
+572,PTA2,Phosphate acetyltransferase
+573,MDH2,Malate dehydrogenase (ubiquinone 8 as acceptor)
+574,EX_indole_e,Indole exchange
+575,ACOTA,Acetylornithine transaminase
+576,GPDDA5,Glycerophosphodiester phosphodiesterase (Glycerophosphoinositol)
+577,PDX5PS,Pyridoxine 5'-phosphate synthase
+578,PPBNGS,Porphobilinogen synthase
+579,ENTCS,Enterochelin synthase
+580,SULR,Sulfite reductase (NADPH2)
+581,MANPGH,2-O-alpha-mannosyl-6-phosphate-D-glycerate hydrolase
+582,URDGLYCD,Ureidoglycolate dehydrogenase
+583,CBMKr,Carbamate kinase
+584,PPNCL2,Phosphopantothenate-cysteine ligase
+585,PRAGSr,Phosphoribosylglycinamide synthase
+586,PRFGS,Phosphoribosylformylglycinamidine synthase
+587,AMANAPEr,N-acetylmannosamine 6-phosphate epimerase
+588,EX_3hcinnm_e,3-hydroxycinnamic acid exchange
+589,ACM6PH,N-acetylmuramate 6-phosphate hydrolase
+590,NNATr,Nicotinate-nucleotide adenylyltransferase
+591,CYTDH,Cytidine hydrolase
+592,EX_acac_e,Acetoacetate exchange
+593,ETHAAL,Ethanolamine ammonia-lyase
+594,MAN1PT2,Mannose-1-phosphate guanylyltransferase (GDP)
+595,PSERT,Phosphoserine transaminase
+596,AP4AH,Ap4A hydrolase
+597,EX_acmana_e,N-Acetyl-D-mannosamine exchange
+598,AP5AH,Ap5A hydrolase
+599,ADNCYC,Adenylate cyclase
+600,AIRC2,Phosphoribosylaminoimidazole carboxylase
+601,GAPD,Glyceraldehyde-3-phosphate dehydrogenase
+602,MI1PP,Myo-inositol 1-phosphatase
+603,EX_galur_e,D-Galacturonate exchange
+604,MCITS,2-methylcitrate synthase
+605,PPAKr,Propionate kinase
+606,HEX1,Hexokinase (D-glucose:ATP)
+607,GND,Phosphogluconate dehydrogenase
+608,TAUDO,Taurine dioxygenase
+609,DM_amob_c,Sink needed to allow S-Adenosyl-4-methylthio-2-oxobutanoate to leave system
+610,NTP3,Nucleoside-triphosphatase (GTP)
+611,PPM2,Phosphopentomutase 2 (deoxyribose)
+612,MOAT2,3-deoxy-D-manno-octulosonic acid transferase
+613,EX_adn_e,Adenosine exchange
+614,EX_ins_e,Inosine exchange
+615,G6PDH2r,Glucose 6-phosphate dehydrogenase
+616,ME2,Malic enzyme (NADP)
+617,ARGSL,Argininosuccinate lyase
+618,CBPS,Carbamoyl-phosphate synthase (glutamine-hydrolysing)
+619,GLU5K,Glutamate 5-kinase
+620,IPPS,2-isopropylmalate synthase
+621,EX_mg2_e,Mg exchange
+622,ACOATA,Acetyl-CoA ACP transacylase
+623,NADH5,NADH dehydrogenase (ubiquinone-8 )
+624,MOHMT,3-methyl-2-oxobutanoate hydroxymethyltransferase
+625,EX_glyc3p_e,Glycerol 3-phosphate exchange
+626,MLTG2,Maltodextrin glucosidase (maltotetraose)
+627,EX_but_e,Butyrate (n-C4:0) exchange
+628,MLTG1,Maltodextrin glucosidase (maltotriose)
+629,AMALT3,Amylomaltase (maltopentaose)
+630,MLTP3,Maltodextrin phosphorylase (maltoheptaose)
+631,EX_lcts_e,Lactose exchange
+632,EX_ocdca_e,Octadecanoate (n-C18:0) exchange
+633,EX_cbl1_e,Cob(I)alamin exchange
+634,SPODM,Superoxide dismutase
+635,AHCYSNS,S-adenosylhomocysteine nucleosidase
+636,ACNML,N-Acetylneuraminate lyase
+637,TMK,Thiamine kinase
+638,NTPP4,Nucleoside triphosphate pyrophosphorylase (ctp)
+639,GMPS,GMP synthase
+640,CAT,Catalase
+641,FTHFLi,Formate-tetrahydrofolate ligase
+642,EX_nac_e,Nicotinate exchange
+643,UDPGD,UDPglucose 6-dehydrogenase
+644,SERASr,(L-seryl)adenylate synthase
+645,GLCRD,Glucarate dehydratase
+646,PPPNDO,Phenylpropanoate Dioxygenase
+647,26DAHtex,"Meso-2,6-Diaminoheptanedioate transport via diffusion (extracellular to periplasm)"
+648,HCINNMtex,3-hydroxycinnamic acid transport via diffusion (extracellular to periplasm)
+649,HPPPNtex,3-(3-hydroxyphenyl)propionate transport via diffusion (extracellular to periplasm)
+650,ACtex,Acetate transport via diffusion (extracellular to periplasm)
+651,ACALDtex,Acetaldehyde transport via diffusion (extracellular to periplasm)
+652,CHRPL,Chorismate pyruvate lyase
+653,TDPAGTA,"DTDP-4-amino-4,6-dideoxy-D-glucose transaminase"
+654,UACMAMO,UDP-N-acetyl-D-mannosamine oxidoreductase
+655,FBA3,"Sedoheptulose 1,7-bisphosphate D-glyceraldehyde-3-phosphate-lyase"
+656,PMPK,Phosphomethylpyrimidine kinase
+657,LCADi,Lactaldehyde dehydrogenase
+658,ACMANAtex,N-acetyl-D-mannosamine transport via diffusion (extracellular to periplasm)
+659,ACMUMtex,N-acetylmuramate transport via diffusion (extracellular to periplasm)
+660,ACACT7r,Acetyl-CoA C-acyltransferase (tetradecanoyl-CoA) (r)
+661,PSP_L,Phosphoserine phosphatase (L-serine)
+662,ADK3,Adentylate kinase (GTP)
+663,GLUDC,Glutamate Decarboxylase
+664,ACACT2r,Acetyl-CoA C-acyltransferase (butanoyl-CoA) (r)
+665,BSORy,Biotin sulfoxide reductase
+666,DMSOR2,Dimethyl sulfoxide reductase (Demethylmenaquinol 8)
+667,ADSK,Adenylyl-sulfate kinase
+668,ACACT3r,Acetyl-CoA C-acyltransferase (hexanoyl-CoA) (r)
+669,ACACT4r,Acetyl-CoA C-acyltransferase (octanoyl-CoA) (r)
+670,SUCCt2_2pp,Succinate transport via proton symport (2 H) (periplasm)
+671,SUCFUMtpp,Succinate:fumarate antiporter (periplasm)
+672,HSDy,Homoserine dehydrogenase (NADPH)
+673,CYSTL,Cystathionine b-lyase
+674,ACMAMUT,UDP-N-acetyl-D-mannosaminuronic acid transferase
+675,SHSL1,O-succinylhomoserine lyase (L-cysteine)
+676,SSALy,Succinate-semialdehyde dehydrogenase (NADP)
+677,SUCptspp,Sucrose transport via PEP:Pyr  (periplasm)
+678,SULabcpp,Sulfate transport via ABC system (periplasm)
+679,TSULabcpp,Thiosulfate transport via ABC system (periplasm)
+680,TARTRt7pp,Tartrate/succinate antiporter (periplasm)
+681,EX_dad_2_e,Deoxyadenosine exchange
+682,EX_ser__D_e,D-Serine exchange
+683,DDGALK,2-dehydro-3-deoxygalactonokinase
+684,EX_gam6p_e,D-Glucosamine 6-phosphate exchange
+685,EX_15dap_e,"1,5-Diaminopentane exchange"
+686,AB6PGH,Arbutin 6-phosphate glucohydrolase
+687,EX_ocdcea_e,Octadecenoate (n-C18:1) exchange
+688,EX_cynt_e,Cyanate exchange
+689,EX_galctn__D_e,D-Galactonate exchange
+690,AMALT1,Amylomaltase (maltotriose)
+691,EX_glyb_e,Glycine betaine exchange
+692,AHGDx,(S)-alpha-hydroxyglutarate dehydrogenase
+693,MLTP2,Maltodextrin phosphorylase (maltohexaose)
+694,TAURabcpp,Taurine transport via ABC system (periplasm)
+695,THMDt2pp_copy1,Thymidine transport in via proton symport (periplasm)
+696,3HCINNMH,3-hydroxycinnamate hydroxylase
+697,BSORx,Biotin sulfoxide reductase
+698,PACCOAL,Phenylacetate-CoA ligase
+699,NMNt7pp,NMN transport via NMN glycohydrolase (periplasm)
+700,EX_ca2_e,Calcium exchange
+701,EX_so3_e,Sulfite exchange
+702,GLUtex,L-glutamate transport via diffusion (extracellular to periplasm)
+703,Kt2pp,Potassium transport in via proton symport (periplasm)
+704,GLYtex,Glycine transport via diffusion (extracellular to periplasm)
+705,GP4GH,Gp4G hydrolase
+706,GLYALDtex,Glyceraldehyde transport via diffusion (extracellular to periplasm)
+707,AKGt2rpp,2-oxoglutarate reversible transport via symport (periplasm)
+708,ACGAMT,UDP-N-acetylglucosamine:undecaprenylphosphate N-acetylglucosamine -1-phosphate transferase
+709,XYLt2pp,D-xylose transport in via proton symport (periplasm)
+710,EX_ascb__L_e,L-Ascorbate exchange
+711,GLYBtex,Glycine betaine transport via diffusion (extracellular to periplasm)
+712,GLYCtex,Glycerol transport via diffusion (extracellular to periplasm)
+713,GLYC3Ptex,Glycerol-3-phosphate transport via diffusion (extracellular to periplasm)
+714,GLYCLTtex,Glycolate transport via diffusion (extracellular to periplasm)
+715,GTPtex,GTP transport via diffusion (extracellular to periplasm)
+716,GUAtex,Guanine transport via diffusion (extracellular to periplasm)
+717,Htex,Proton transport via diffusion (extracellular to periplasm)
+718,EX_ala_B_e,Beta-Alanine exchange
+719,EX_agm_e,Agmatine exchange
+720,EX_minohp_e,Myo-Inositol hexakisphosphate exchange
+721,EX_ppt_e,Phosphonate exchange
+722,EX_hxa_e,Hexanoate (n-C6:0) exchange
+723,H2tex,Hydrogen transport via diffusion (extracellular to periplasm)
+724,H2Otex,H2O transport via diffusion (extracellular to periplasm)
+725,AADDGT,"DTDP-N-4-acetamido-4,6-dideoxy-D-galactose transferase"
+726,FACOAL160t2pp,Fatty-acid-CoA ligase (hexadecanoate transport via vectoral Co-A coupling)
+727,FACOAL180t2pp,Fatty-acid-CoA ligase (octadecanoate transport via vectoral Co-A coupling)
+728,SPODMpp,Superoxide dismutase
+729,EX_lyx__L_e,L-Lyxose exchange
+730,EX_acmum_e,N-Acetylmuramate exchange
+731,EX_dca_e,Decanoate (n-C10:0) exchange
+732,EX_all__D_e,D-Allose exchange
+733,NO3R1bpp,Nitrate reductase (Ubiquinol-8)
+734,O2tpp,O2 transport via diffusion (periplasm)
+735,EX_octa_e,Octanoate (n-C8:0) exchange
+736,PHYTSpp,Phytase (periplasm)
+737,EX_gbbtn_e,Gamma-butyrobetaine exchange
+738,PPTHpp,Phosphonate hydrogenase (periplasm)
+739,PYRt2rpp,Pyruvate reversible transport via proton symport (periplasm)
+740,NO3R2pp,Nitrate reductase (Menaquinol-8) (periplasm)
+741,EX_xylu__L_e,L-Xylulose exchange
+742,EX_gdp_e,GDP exchange
+743,EX_gtp_e,GTP exchange
+744,NTP3pp,Nucleoside-triphosphatase (GTP) (periplasm)
+745,NO3R2bpp,Nitrate reductase (Menaquinol-8) (periplasm)
+746,THMabcpp,Thiamine transport via ABC system (periplasm)
+747,THMDt2pp_copy2,Thymidine transport in via proton symport (periplasm)
+748,THRabcpp,L-threonine transport via ABC system (periplasm)
+749,TREptspp,Trehalose transport via PEP:Pyr PTS (periplasm)
+750,THD2pp,NAD(P) transhydrogenase (periplasm)
+751,TMAOR1pp,Trimethylamine N-oxide reductase (menaquinol 8) (periplasm)
+752,TMAOR2pp,Trimethylamine N-oxide reductase (demethylmenaquinol 8) (periplasm)
+753,XANtpp,Xanthine reversible transport (periplasm)
+754,DAPtex,"1,5-Diaminopentane transport via diffusion (extracellular to periplasm)"
+755,TRPt2rpp,L-tryptophan reversible transport via proton symport (periplasm)
+756,TYRt2rpp,L-tyrosine reversible transport via proton symport (periplasm)
+757,EX_tma_e,Trimethylamine exchange
+758,URIt2pp_copy1,Uridine transport in via proton symport (periplasm)
+759,URIt2pp_copy2,Uridine transport in via proton symport (periplasm)
+760,VALabcpp,L-valine transport via ABC system (periplasm)
+761,12PPDStex,"(S)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)"
+762,DDGLCNtex,2-dehydro-3-deoxy-D-gluconate transport via diffusion (extracellular to periplasm)
+763,XTSNt2rpp,Xanthosine transport via proton symport (periplasm)
+764,XYLabcpp,D-xylose transport via ABC system (periplasm)
+765,GMHEPK,D-glycero-D-manno-heptose 7-phosphate kinase
+766,XYLUt2pp,L-xylulose transport in via proton symport (periplasm)
+767,THRt4pp,L-threonine  via sodium symport (periplasm)
+768,GALURtex,D-galacturonate transport via diffusion (extracellular to periplasm)
+769,GTPCI,GTP cyclohydrolase I
+770,FDMO,FMNH2-dependent monooxygenase
+771,FEOXAMabcpp,Ferroxamine transport via ABC system (periplasm)
+772,EX_fruur_e,D-Fructuronate exchange
+773,GALtex,D-galactose transport via diffusion (extracellular to periplasm)
+774,CBL1abcpp,Cob(1)alamin transport via ABC system (periplasm)
+775,EX_malttr_e,Maltotriose exchange
+776,ACACt2pp,Acetoacetate transport via proton symport  (periplasm)
+777,ACGAptspp,N-Acetyl-D-glucosamine transport via PEP:Pyr PTS  (periplasm)
+778,ACMANAptspp,N-acetyl-D-mannosamine transport via PTS  (periplasm)
+779,ACNAMt2pp,N-acetylneuraminate proton symport (periplasm)
+780,GALCTtex,D-galactarte transport via diffusion (extracellular to periplasm)
+781,GALCTNtex,D-galactonate transport via diffusion (extracellular to periplasm)
+782,GALTtex,Galactitol transport via diffusion (extracellular to periplasm)
+783,EX_cbi_e,Cobinamide exchange
+784,CHOLD,Choline dehydrogenase
+785,TRE6PS,"Alpha,alpha-trehalose-phosphate synthase (UDP-forming)"
+786,DRPA,Deoxyribose-phosphate aldolase
+787,TKT2,Transketolase
+788,EX_arbtn_fe3_e,Aerobactin exchange
+789,UDCPDP,Undecaprenyl-diphosphatase
+790,EX_cpgn_e,Coprogen exchange
+791,EX_ch4_e,EX ch4 LPAREN e RPAREN
+792,FEENTERabcpp,Fe-enterobactin transport via ABC system (periplasm)
+793,EX_adocbl_e,Adenosylcobalamin exchange
+794,FECRMabcpp,Ferrichrome transport via ABC system (periplasm)
+795,TREH,"Alpha,alpha-trehalase"
+796,GAMtex,D-glucosamine transport via diffusion (extracellular to periplasm)
+797,GBBTNtex,Gamma-butyrobetaine transport via diffusion (extracellular to periplasm)
+798,ATPS4rpp,ATP synthase (four protons for one ATP) (periplasm)
+799,INDOLEtex,Indole transport via diffusion (extracellular to periplasm)
+800,ARBt2rpp,L-arabinose transport via proton symport (periplasm)
+801,CYTK1,Cytidylate kinase (CMP)
+802,DAPabcpp,M-diaminopimelic acid ABC transport (periplasm)
+803,L_LACtex,L-lactate transport via diffusion (extracellular to periplasm)
+804,ACt4pp,Na+/Acetate symport (periplasm)
+805,ADEt2rpp,Adenine transport via proton symport (reversible) (periplasm)
+806,CO2tpp,CO2 transporter via diffusion (periplasm)
+807,DHAtpp,Dihydroxyacetone transport via facilitated diffusion (periplasm)
+808,DMSOR1pp,Dimethyl sulfoxide reductase (Menaquinol 8) (periplasm)
+809,ARGabcpp,L-arginine transport via ABC system (periplasm)
+810,ADNt2pp_copy1,Adenosine transport in via proton symport (periplasm)
+811,ADNt2pp_copy2,Adenosine transport in via proton symport (periplasm)
+812,ALAabcpp,L-alanine transport via ABC system (periplasm)
+813,ALLabcpp,D-allose transport via ABC system (periplasm)
+814,ALLTNt2rpp,Allantoin transport in via proton symport (periplasm)
+815,ARBabcpp,L-arabinose transport via ABC system (periplasm)
+816,ARGAGMt7pp,Arginine/agmatine antiport (periplasm)
+817,ASCBptspp,L-ascorbate transport via PEP:Pyr PTS (periplasm)
+818,CYTK2,Cytidylate kinase (dCMP)
+819,ASNt2rpp,L-asparagine reversible transport via proton symport (periplasm)
+820,ASPabcpp,L-aspartate transport via ABC system (periplasm)
+821,ASPt2pp,L-aspartate transport in via proton symport (periplasm)
+822,ECOAH8,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctadecanoyl-CoA)
+823,GLCDpp,Glucose dehydrogenase (ubiquinone-8 as acceptor) (periplasm)
+824,GUAtpp,Guanine transport via diffusion (periplasm)
+825,ASPt2_2pp,Aspartate transport via proton symport (2 H) (periplasm)
+826,HYD2pp,Hydrogenase (menaquinone8: 2 protons) (periplasm)
+827,GK1,Guanylate kinase (GMP:ATP)
+828,HYXNtpp,Hypoxanthine transport (periplasm)
+829,NACtpp,Nicotinic acid uptake (periplasm)
+830,ASPt2_3pp,L-asparate transport via proton symport (3 H) (periplasm)
+831,HIStex,L-histidine transport via diffusion (extracellular to periplasm)
+832,FE3DCITabcpp,Iron transport from ferric-dicitrate via ABC system (periplasm)
+833,HXAtex,Hexanoate transport via diffusion (extracellular to periplasm)
+834,HACD1,3-hydroxyacyl-CoA dehydrogenase (acetoacetyl-CoA)
+835,HYXNtex,Hypoxanthine transport via diffusion (extracellular to periplasm)
+836,IDONtex,L-idonate transport via diffusion (extracellular to periplasm)
+837,ILEtex,L-isoleucine transport via diffusion (extracellular to periplasm)
+838,INSTtex,Inositol transport via diffusion (extracellular to periplasm)
+839,INStex,Inosine transport via diffusion (extracellular to periplasm)
+840,Ktex,Potassium transport via diffusion (extracellular to periplasm)
+841,CPGNtonex,Coprogen transport via ton system (extracellular)
+842,GLCRtex,D-glucarate transport via diffusion (extracellular to periplasm)
+843,GLCNtex,D-gluconate transport via diffusion (extracellular to periplasm)
+844,GLCURtex,D-glucuronat transport via diffusion (extracellular to periplasm)
+845,GLNtex,L-glutamine transport via diffusion (extracellular to periplasm)
+846,O2tex,Oxygen transport via diffusion (extracellular to periplasm)
+847,EX_ppa_e,Propionate exchange
+848,HACD2,3-hydroxyacyl-CoA dehydrogenase (3-oxohexanoyl-CoA)
+849,OCTAtex,Octanoate transport via diffusion (extracellular to periplasm)
+850,D_LACtex,D-lactate transport via diffusion (extracellular to periplasm)
+851,NTD8pp,5'-nucleotidase (dGMP)
+852,ORNtex,Ornithine transport via diffusion (extracellular to periplasm)
+853,FRULYStex,Fructoselysine transporter via diffusion (extracellular)
+854,MALTtexi,MaltoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible
+855,ECOAH5,3-hydroxyacyl-CoA dehydratase (3-hydroxydodecanoyl-CoA)
+856,DHFS,Dihydrofolate synthase
+857,CITt7pp,Citrate transport via succinate antiport (periplasm)
+858,CRNt7pp,Carnitine/butyrobetaine antiporter (periplasm)
+859,EX_ni2_e,Ni2+ exchange
+860,GLCtex_copy1,Glucose transport via diffusion (extracellular to periplasm)
+861,EX_no_e,Nitric oxide exchange
+862,CHLabcpp,Choline transport via ABC system (periplasm)
+863,DGSNt2pp,Deoxyguanosine transport in via proton symport (periplasm)
+864,FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular)
+865,DINSt2pp,Deoxyinosine transport in via proton symport (periplasm)
+866,DURIt2pp,Deoxyuridine transport in via proton symport (periplasm)
+867,FE2abcpp,Iron (II) transport via ABC system (periplasm)
+868,FRUptspp,D-fructose transport via PEP:Pyr PTS (periplasm)
+869,FUCtpp,L-fucose transport via proton symport (periplasm)
+870,EX_fad_e,Exchange of Flavin adenine dinucleotide oxidized
+871,GALCTt2rpp,"D-galactarte transport via proton symport, reversible (periplasm)"
+872,GALt2pp,D-galactose transport in via proton symport (periplasm)
+873,ASPtex,L-aspartate transport via diffusion (extracellular to periplasm)
+874,ABUTt2pp,4-aminobutyrate transport in via proton symport (periplasm)
+875,FUMt2_2pp,Fumarate transport via proton symport (2 H) (periplasm)
+876,FUMt2_3pp,Fumarate transport via proton symport (3 H) (periplasm)
+877,PHEtex,L-phenylalanine transport via diffusion (extracellular to periplasm)
+878,FEENTERtonex,Fe-enterobactin transport via ton system (extracellular)
+879,CSNt2pp,Cytosine transport in via proton symport (periplasm)
+880,CYNTt2pp,Cyanate transport via proton symport (periplasm)
+881,CYSabcpp,L-cysteine uptake via ABC system (periplasm)
+882,SBTptspp,D-sorbitol transport via PEP:Pyr PTS (periplasm)
+883,PItex,Phosphate transport via diffusion (extracellular to periplasm)
+884,TREHpp,"Alpha,alpha-trehalase (periplasm)"
+885,CYTBDpp,Cytochrome oxidase bd (ubiquinol-8: 2 protons) (periplasm)
+886,CYTDt2pp_copy1,Cytidine transport in via proton symport (periplasm)
+887,CYTDt2pp_copy2,Cytidine transport in via proton symport (periplasm)
+888,DADNt2pp,Deoxyadenosine transport in via proton symport (periplasm)
+889,DCYTt2pp,Deoxycytidine transport in via proton symport (periplasm)
+890,CYTBD2pp,Cytochrome oxidase bd (menaquinol-8: 2 protons) (periplasm)
+891,ACGAMK,N-acetylglucosamine kinase
+892,ACALDtpp,Acetaldehyde reversible transport (periplasm)
+893,ACt2rpp,Acetate reversible transport via proton symport (periplasm)
+894,DDGLCNt2rpp,"2-dehydro-3-deoxy-D-gluconate transport via proton symport, reversible (periplasm)"
+895,RMNtex,L-rhamnose transport via diffusion (extracellular to periplasm)
+896,EX_meoh_e,Methanol exchange
+897,EX_fe3dcit_e,Fe(III)dicitrate exchange
+898,EX_fe3hox_e,Fe(III)hydroxamate exchange
+899,EX_fecrm_e,Ferrichrome exchange
+900,EX_feenter_e,Fe-enterobactin exchange
+901,EX_feoxam_e,Ferroxamine exchange
+902,MALTTRtexi,Maltotriose transport via diffusion (extracellular to periplasm) irreversible
+903,MALTTTRtexi,MaltotetraoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible
+904,MALTPTtexi,MaltopentaoseMaltotriose transport via diffusion (extracellular to periplasm) irreversible
+905,METS,Methionine synthase
+906,ASPO3,L-aspartate oxidase
+907,ASPO5,L-aspartate oxidase
+908,ASPO4,L-aspartate oxidase
+909,EX_3amp_e,3'-AMP exchange
+910,EX_3gmp_e,3'-GMP exchange
+911,EX_3ump_e,3'-UMP exchange
+912,ASPO6,L-aspartate oxidase
+913,EX_cu2_e,Cu2+ exchange
+914,LCTStex,Lactose transport via diffusion (extracellular to periplasm)
+915,LEUtex,L-leucine transport via diffusion (extracellular to periplasm)
+916,LYStex,L-lysine transport via diffusion (extracellular to periplasm)
+917,EX_glyc__R_e,(R)-Glycerate exchange
+918,EX_eca4colipa_e,(enterobacterial common antigen)x4 core oligosaccharide lipid A exchange
+919,GLYOX3,Glyoxalase III
+920,FDMO3,FMNH2-dependent monooxygenase (ethanesulfonate)
+921,LYXtex,L-Lyxose transport via diffusion (extracellular to periplasm)
+922,MANtex,D-mannose transport via diffusion (extracellular to periplasm)
+923,MAN6Ptex,Mannose 6-phosphate transport via diffusion (extracellular to periplasm)
+924,FDMO4,FMNH2-dependent monooxygenase (butanesulfonate)
+925,CYSabc2pp,L-cysteine export via ABC system (cytoplasm to periplasm)
+926,BUTSO3abcpp,Butanesulfonate transport via ABC system (periplasm)
+927,ETHSO3abcpp,Ethanesulfonate transport via ABC system (periplasm)
+928,MELIBtex,Melibiose transport via diffusion (extracellular to periplasm)
+929,DMSOtex,Dimethyl sulfoxide transport via diffusion (extracellular to periplasm)
+930,DURItex,Deoxyuridine transport via diffusion (extracellular to periplasm)
+931,EX_mal__D_e,D-Malate exchange
+932,FRUtex,D-fructose transport via diffusion (extracellular to periplasm)
+933,FUCtex,L-fucose transport via diffusion (extracellular to periplasm)
+934,EX_sel_e,Selenate exchange
+935,EX_hg2_e,Hg2+ exchange
+936,O16GLCT1,Glucosyltransferase I (LPS O16 antigen biosynthesis)
+937,O16AP2pp,O16 antigen polymerase (periplasm)
+938,O16AP3pp,O16 antigen polymerase (periplasm)
+939,FUMtex,Fumarate transport via diffusion (extracellular to periplasm)
+940,ACACT5r,Acetyl-CoA C-acyltransferase (decanoyl-CoA) (r)
+941,O16A4Lpp,O16 anitgen (x4) ligase (periplasm)
+942,PRASCSi,Phosphoribosylaminoimidazolesuccinocarboxamide synthase
+943,MALTATr,Maltose O-acetyltransferase
+944,DHBSH,"2,3-dihydroxybenzoylserine hydrolase"
+945,MALDDH,Malate decarboxylating oxidoreductase (decarboxylating)
+946,FE2tex,Iron (II) transport via diffusion (extracellular to periplasm)
+947,NMNtex,NMN transport via diffusion (extracellular to periplasm)
+948,ENTERES,Enterochelin Esterase
+949,NO2tex,Nitrite transport via diffusion (extracellular to periplasm)
+950,TRSARr,Tartronate semialdehyde reductase
+951,DHPS2,Dihydropteroate synthase
+952,FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular)
+953,ARBTNtpp,Aerobactin secretion (to periplasm)
+954,MTHFC,Methenyltetrahydrofolate cyclohydrolase
+955,ARBTNtex,Aerobactin secretion (to extracellular)
+956,MTHFD,Methylenetetrahydrofolate dehydrogenase (NADP)
+957,LYXI,Lyxose isomerase
+958,BUTt2rpp,"Butyrate transport via proton symport, reversible (periplasm)"
+959,CADVtpp,Lysine/Cadaverine antiporter (periplasm)
+960,QULNS,Quinolinate synthase
+961,23CAMPtex,23cAMP transport via diffusion (extracellular to periplasm)
+962,23CCMPtex,23cCMP transport via diffusion (extracellular to periplasm)
+963,23CUMPtex,23cUMP transport via diffusion (extracellular to periplasm)
+964,23CGMPtex,23cGMP transport via diffusion (extracellular to periplasm)
+965,3AMPtex,3AMP transport via diffusion (extracellular to periplasm)
+966,3CMPtex,3CMP transport via diffusion (extracellular to periplasm)
+967,LADGMDH,L-alanyl-gamma-D-glutamyl-meso-diaminopimelate hydrolase
+968,ALKP,Alkaline phosphatase
+969,GDPtex,GDP transport via diffusion (extracellular to periplasm)
+970,EX_cobalt2_e,Co2+ exchange
+971,ALAGLUE,L-alanyl-gamma-glutamate epimerase
+972,FEENTERtpp,Enterochelin transport (secretion)
+973,TMAtex,Trimethylamine transport via diffusion (extracellular to periplasm)
+974,EX_pheme_e,Protoheme exchange
+975,TMAOtex,Trimethylamine N-oxide transport via diffusion (extracellular to periplasm)
+976,TREtex,Trehalose transport via diffusion (extracellular to periplasm)
+977,L_LACD3,L-Lactate dehydrogenase (menaquinone)
+978,FEENTERtex,Enterochelin transport (secretion periplasm)
+979,FE3HOXUtpp,Fe(III)hydroxamate unloaded secretion (extracellular)
+980,FEOXAMUtpp,Ferroxamine (minus Fe3) secretion (to periplasm)
+981,FECRMUtpp,Ferrichrome (minus Fe) secretion (to periplasm)
+982,FE3HOXR2,Fe(III)hydroxamate reductase
+983,L_LACD2,L-Lactate dehydrogenase (ubiquinone)
+984,ACACT6r,Acetyl-CoA C-acyltransferase (dodecanoyl-CoA) (r)
+985,TRPtex,L-tryptophan transport via diffusion (extracellular to periplasm)
+986,PTRCt2pp,Putrescine transport in via proton symport
+987,GGGABAH,Gamma-glutamyl-gamma-aminobutyric acid hydrolase
+988,PNTOtex,Pantothenate transport via diffusion (extracellular to periplasm)
+989,FRULYSK,Fructoselysine Kinase
+990,FDMO6,FMNH2-dependent monooxygenase (sulfoacetate)
+991,TSULtex,Thiosulfate transport via diffusion (extracellular to periplasm)
+992,TYRtex,L-tyrosine transport via diffusion (extracellular to periplasm)
+993,URAtex,Uracil transport via diffusion (extracellular to periplasm)
+994,UREAtex,Urea transport via diffusion (extracellular to periplasm)
+995,URItex,Uridine transport via diffusion (extracellular to periplasm)
+996,SULFACabcpp,Sulfoacetate transport via ABC system (periplasm)
+997,ETHSO3tex,Ethanesulfonate transport via diffusion (extracellular to periplasm)
+998,BUTSO3tex,Butanesulfonate transport via diffusion (extracellular to periplasm)
+999,LIPOtex,Lipoate transport via diffusion (extracellular to periplasm)
+1000,CYANSTpp,Cyanide sulfurtransferase (periplasmic)
+1001,VALtex,L-valine transport via diffusion (extracellular to periplasm)
+1002,XANtex,Xanthine transport via diffusion (extracellular to periplasm)
+1003,MCPST,3-mercaptopyruvate sulfurtransferase
+1004,XYLtex,D-xylose transport via diffusion (extracellular to periplasm)
+1005,PPPNtex,3-phenylpropionate transport via diffusion (extracellular to periplasm)
+1006,ABUTtex,4-aminobutyrate transport via diffusion (extracellular to periplasm)
+1007,FORtppi,Formate transport via diffusion (cytoplasm to periplasm)
+1008,PHEMEabcpp,Protoheme transport via ABC system (periplasm)
+1009,METSOX1abcpp,L-methionine S-oxide transport via ABC system (periplasm)
+1010,PPTtex,Phosphonate transport via diffusion (extracellular to periplasm)
+1011,GALBDtex,Beta D-galactose transport via diffusion (extracellular to periplasm)
+1012,LIPAHT2ex,Core oligosaccharide lipid A:hexadecanoate transferase (n-C16:0) (extracellular membrane)
+1013,DATPHs,DATP amine hydrolysis (spontaneous)
+1014,GLCTR1,Glucosyltransferase I (LPS core synthesis)
+1015,LIPAabcpp,Lipid A transport via ABC system (periplasm)
+1016,LIPAHTex,Lipid A:hexadecanoate transferase (n-C16:0) (extracellular membrane)
+1017,LIPACabcpp,Lipid (cold) A transport via ABC system (periplasm)
+1018,ECAP1pp,Enterobacterial common antigen polymerase (periplasm)
+1019,PTRCtex,Putrescine transport via diffusion (extracellular to periplasm)
+1020,UDCPDPpp,Undecaprenyl-diphosphatase (periplasm)
+1021,GGGABADr,Gamma-glutamyl-gamma aminobutyric acid dehydrogenase
+1022,EX_mso3_e,Methanesulfonate exchange
+1023,EX_23camp_e,"2',3'-Cyclic AMP exchange"
+1024,EX_23cgmp_e,"2',3'-Cyclic GMP exchange"
+1025,EX_23cump_e,"2',3'-Cyclic UMP exchange"
+1026,ECAP2pp,Enterobacterial common antigen polymerase (periplasm)
+1027,ECA4OALpp,Enterobacterial common antigen (x4) O-antigen ligase (periplasm)
+1028,FE3Ri,Fe(III) reduction
+1029,FE3HOXR3,Fe(III)hydroxamate reductase
+1030,FEENTERR1,Fe-enterobactin reduction (Fe(III)-unloading)
+1031,NODOy,Nitric oxide dioxygenase
+1032,PYRtex,Pyruvate transport via diffusion (extracellular to periplasm)
+1033,GALM2pp,Aldose-1-epimerase
+1034,CU1abcpp,Copper (Cu +1) ABC transporter (periplasm)
+1035,HG2abcpp,Mercury (Hg+2) ABC transporter (periplasm)
+1036,FEENTERR3,Fe-enterobactin reduction (Fe(III)-unloading)
+1037,SULFACtex,Sulfoaceate transport via diffusion (extracellular to periplasm)
+1038,EX_sulfac_e,Sulfoacetate exchange
+1039,EX_butso3_e,Butanesulfonate exchange
+1040,GLCTR3,Glucosyltransferase III (LPS core synthesis)
+1041,HEPT4,Heptosyltransferase IV (LPS core synthesis)
+1042,EX_ethso3_e,Ethanesulfonate exchange
+1043,DSERtex,D-serine transport via diffusion (extracellular to periplasm)
+1044,LA4NTpp,"4-amino-4-deoxy-L-arabinotransferase (LPS lipid A modification, periplasmic face of membrane))"
+1045,NODOx,Nitric oxide dioxygenase
+1046,SERtex,L-serine transport via diffusion (extracellular to periplasm)
+1047,NOtex,Nitric oxide transport via diffusion (extracellular to periplasm)
+1048,NOtpp,NO transport (diffusion)
+1049,NHFRBO,NADH:flavorubredoxin oxidoreductase
+1050,N2Otpp,Nitrious oxide transport (diffusion)
+1051,N2Otex,Nitrious oxide transport via diffusion (extracellular to periplasm)
+1052,CRNt8pp,L-carnitine/D-carnitine antiporter (periplasm)
+1053,CRNt2rpp,L-carnitine outward transport (H+ antiport)
+1054,CRNDt2rpp,D-carnitine outward transport (H+ antiport)
+1055,CTBTt2rpp,Cronobetaine outward transport (H+ antiport)
+1056,42A12BOOXpp,"4-(2-Aminoethyl)-1,2-benzenediol:oxygen oxidoreductase(deaminating)(flavin-containing)"
+1057,TYROXDApp,Tyramine:oxygen oxidoreductase(deaminating)(flavin-containing) (periplasm)
+1058,PACALDt2rpp,Phenylacetaldehyde reversible transport via proton symport (periplasm)
+1059,PEAMNtex,Phenethylamine transport via diffusion (extracellular to periplasm)
+1060,PACALDtex,Phenethylacetaldehyde transport via diffusion (extracellular to periplasm)
+1061,LIPOt2pp,Lipoate transport via proton symport (periplasm)
+1062,AGM4PA,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide amidase
+1063,RNDR3b,Ribonucleoside-diphosphate reductase (CDP) (glutaredoxin)
+1064,RNDR4b,Ribonucleoside-diphosphate reductase (UDP) (glutaredoxin)
+1065,ACGAL1Ptex,N-acetyl-D-galactosamine 1-phosphate transport via diffusion (extracellular to periplasm)
+1066,ACGALtex,N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm)
+1067,GLCUR1Ptex,D-glucuronate 1-phosphate transport via diffusion (extracellular to periplasm)
+1068,UDPGLCURtex,UDP-D-glucuronate transport via diffusion (extracellular to periplasm)
+1069,UDPGALPpp,UDPgalactose pyrophosphohydrolase
+1070,UACGAMPpp,UDP-N-acetyl-D-glucosamine pyrophosphohydrolase (periplasm)
+1071,UACGALPpp,UDP-N-acetyl-D-galactosamine pyrophosphohydrolase (periplasm)
+1072,UGLCURPpp,UDP-D-glucuronate pyrophosphohydrolase (periplasm)
+1073,FEROpp,Ferroxidase
+1074,ISETACabcpp,Isethionate transport via ABC system (periplasm)
+1075,ISETACtex,Isethionate transport via diffusion (extracellular to periplasm)
+1076,GUR1PPpp,Glucuronate 1-phosphate phosphatase (periplasm)
+1077,UDPGtex,UDPglucose transport via diffusion (extracellular to periplasm)
+1078,ACGAL1PPpp,N-acetyl-D-galactosamine 1-phosphatase (periplasm)
+1079,UDPGALtex,UDPgalactose transport via diffusion (extracellular to periplasm)
+1080,ACGAM1Ptex,N-acetyl-D-glucosamine 1-phosphate transport via diffusion (extracellular to periplasm)
+1081,UACGAMtex,UDP-N-acetyl-D-glucosamine transport via diffusion (extracellular to periplasm)
+1082,UDPACGALtex,UDP-N-acetyl-D-galactosamine transport via diffusion (extracellular to periplasm)
+1083,AM4PCP,"Anhydrous-N-Acetylmuramyl-tetrapeptide L,D-carboxypeptidase"
+1084,AM3PA,Anhydrous-N-Acetylmuramyl-tripeptide amidase
+1085,UM4PCP,"UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate-D-alanine L,D-carboxypeptidase"
+1086,CBLAT,Cob(I)alamin adenosyltransferase
+1087,NTRIR4pp,"Nitrite Reductase (Menaquinole-8, periplasm)"
+1088,NTRIR3pp,"Nitrite Reductase (Ubiquinole-8, periplasm)"
+1089,INOSTt4pp,Na+/myo-inositol symporter (periplasm)
+1090,PHEMEtiex,Protoheme transport irreversible out via diffusion (periplasm to extracellular)
+1091,AGM3PA,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide amidase
+1092,CYANtex,Cyanide transport via diffusion (extracellular to periplasm)
+1093,SO3tex,Sulfite transport via diffusion (extracellular to periplasm)
+1094,TCYNTtex,Thiocyanate transport via diffusion (extracellular to periplasm)
+1095,ACANTHAT,Acetyl-CoA:anthranilate acetyltransferase
+1096,METSOX2abcpp,L-methionine R-oxide transport via ABC system (periplasm)
+1097,METSOX1tex,L-methionine S-oxide diffusion (extracellular)
+1098,METSOX2tex,L-methionine R-oxide diffusion (extracellular)
+1099,3UMPtex,3UMP transport via diffusion (extracellular to periplasm)
+1100,MSO3abcpp,Methanesulfonate transport via ABC system (periplasm)
+1101,MSO3tex,Methanesulfonate transport via diffusion (extracellular to periplasm)
+1102,FECRMR1,Ferrichrome reductase
+1103,FECRMR2,Ferrichrome reductase
+1104,TDP,Thiamin pyrophosphatase
+1105,3PEPTabcpp,Tripeptide (LalaDgluMdap) transport via ABC system (periplasm)
+1106,4PEPTabcpp,Tetrapeptide (LalaDgluMdapDala) transport via ABC system (periplasm)
+1107,3GMPtex,3GMP transport via diffusion (extracellular to periplasm)
+1108,FALDtpp,Formaldehyde transport via diffusion (periplasm)
+1109,EX_tym_e,Tyramine exchange
+1110,AGM3Pt2pp,GlcNAc-anhMurNAc tripeptide transport in via proton symport (periplasm)
+1111,SO4tex,Sulfate transport via diffusion (extracellular to periplasm)
+1112,AGM4Pt2pp,GlcNAc-anhMurNAc tetrapeptide transport in via proton symport (periplasm)
+1113,AGMt2pp,GlcNAc-anhMurNAc transport in via proton symport (periplasm)
+1114,FECRMexs,Ferrichrome Fe(III)-loading reaction (spontaneous)
+1115,ARBTNR1,Aerobactin reductase
+1116,ARBTNR2,Aerobactin reductase
+1117,METSOXR1,L-methionine-S-oxide reductase
+1118,METSOXR2,L-methionine-R-sulfoxide reductase
+1119,DAPAL,"2,3-diaminopropionate amonnia lyase"
+1120,AMPTASECG,Alanyl aminopeptidase (cys-gly)
+1121,EX_imp_e,IMP exchange
+1122,DOPAtex,Dopamine transport via diffusion (extracellular to periplasm)
+1123,4HOXPACDtex,4-hydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm)
+1124,ARBTNR3,Aerobactin reductase
+1125,ARBTNexs,Aerobactin Fe-loading reaction (spontaneous)
+1126,FEOXAMexs,Ferroxamine Fe3-loading reaction (spontaneous)
+1127,LACZpp,B-galactosidase
+1128,SPMDtex,Spermidine transport via diffusion (extracellular to periplasm)
+1129,GPDDA1pp,Glycerophosphodiester phosphodiesterase (Glycerophosphocholine)
+1130,GPDDA5pp,Glycerophosphodiester phosphodiesterase (Glycerophosphoinositol)
+1131,ETHAtex,Ethanolamine transport via diffusion (extracellular)
+1132,G3PStex,Glycerophosphserine transport via diffusion (extracellular to periplasm)
+1133,FEOXAMR1,Ferroxamine reductase
+1134,FEOXAMR2,Ferroxamine reductase
+1135,FEOXAMR3,Ferroxamine reductase
+1136,PTHRpp,Phospho-L-threonine phosphatase (periplasmic)
+1137,FEENTERR2,Fe-enterobactin reduction (Fe(III)-unloading)
+1138,FLVR,Flavin reductase
+1139,SUCCtex,Succinate transport via diffusion (extracellular to periplasm)
+1140,FE3HOXR1,Fe(III)hydroxamate reductase
+1141,FEENTERexs,Enterobactin Fe(III) binding (spontaneous)
+1142,SUCRtex,Sucrose transport transport via diffusion (extracellular to periplasm)
+1143,FE3HOXexs,Fe(III) hydroxamate Fe-loading reaction (spontaneaous)
+1144,FECRMR3,Ferrichrome reductase
+1145,FDMO2,FMNH2-dependent monooxygenase (methanesulfonate)
+1146,LALGP,L-alanyl-gamma-L-glutamate peptidase
+1147,AGM4PApp,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide amidase (periplasm)
+1148,ARABDI,L-fucose isomerase
+1149,AGt3,Silver transport out via proton antiport
+1150,CD2t3pp,Cadmium (Cd+2) transport out via proton antiport (periplasm)
+1151,ZNabcpp,Zinc (Zn+2) transport via ABC system (periplasm)
+1152,SKMt2pp,Shikimate transport in via proton symport (periplasm)
+1153,FE2t2pp,Iron (II) transport in via proton symport (periplasm)
+1154,GLYC2Ptex,Glycerol-2-phosphate transport via diffusion (extracellular to periplasm)
+1155,PSERtex,Phospho-L-serine transport via diffusion (extracellular to periplasm)
+1156,TARTRtex,Tartrate transport via diffusion (extracellular to periplasm)
+1157,R5Ptex,Ribose 5-phosphate transport via diffusion (extracellular to periplasm)
+1158,THRPtex,Phospho-L-threonine transport via diffusion (extracellular to periplasm)
+1159,TYRPtex,Phopho-L-tyrosine transport via diffusion (extracellular to periplasm)
+1160,R5PPpp,Ribose 5-phosphate phosphatase
+1161,PSP_Lpp,Phospho-L-serine phosphatase (periplasmic)
+1162,TYRPpp,Phospho-L-tyrosine phosphatase (periplasmic)
+1163,R1PK,Ribose 1-phosphokinase
+1164,PAPSR2,Phosphoadenylyl-sulfate reductase (glutaredoxin)
+1165,GRXR,Glutaredoxin reductase
+1166,RNDR1b,Ribonucleoside-diphosphate reductase (ADP) (glutaredoxin)
+1167,R15BPK,"Ribose-1,5-bisphosphokinase"
+1168,Kabcpp,Potassium ABC transporter (periplasm)
+1169,RNDR2b,Ribonucleoside-diphosphate reductase (GDP) (glutaredoxin)
+1170,TAURtex,Taurine transport via diffusion (extracellular to periplasm)
+1171,FACOAE181,Fatty-acid-CoA thioesterase (octadecenoate)
+1172,FACOAE160,Fatty-acid-CoA thioesterase (hexadecanoate)
+1173,FACOAE140,Fatty-acid-CoA thioesterase (tetradecanoate)
+1174,LEUabcpp,L-leucine transport via ABC system (periplasm)
+1175,L_LACt2rpp,L-lactate reversible transport via proton symport (periplasm)
+1176,MALt2_2pp,Malate transport via proton symport (2 H) (periplasm)
+1177,CPGNR1,Coprogen(Fe(III)) reductase
+1178,CPGNR2,Coprogen(Fe(III)) reductase
+1179,THRtex,L-threonine transport via diffusion (extracellular to periplasm)
+1180,CPGNR3,Coprogen(Fe(III)) reductase
+1181,CPGNUtpp,Coprogen unloaded secretion
+1182,CPGNUtex,Coprogen unloaded secretion (extracellular)
+1183,MALt2_3pp,Malate transport via proton symport (3 H) (periplasm)
+1184,MALTabcpp,Maltose transport via ABC system (periplasm)
+1185,MALTHXabcpp,Maltohexaose transport via ABC system (periplasm)
+1186,MALTPTabcpp,Maltopentaose transport via ABC system (periplasm)
+1187,AAMYL,Alpha-amylase
+1188,AAMYLpp,Alpha-amylase (periplasm)
+1189,MALTTRabcpp,Maltotriose transport via ABC system (periplasm)
+1190,THMDtex,Thymidine transport via diffusion (extracellular to periplasm)
+1191,MALTTTRabcpp,Maltotetraose transport via ABC system (periplasm)
+1192,MAN6Pt6_2pp,Mannose-6-phosphate transport via phosphate antiport (periplasm)
+1193,FACOAL80t2pp,Fatty-acid-CoA ligase (octanoate transport via vectoral Co-A coupling)
+1194,PPGPPDP,"Guanosine-3',5'-bis(diphosphate) 3'-diphosphatase"
+1195,CPGNabcpp,Coprogen transport via ABC system (periplasm)
+1196,CPGNexs,Coprogen Fe-loading reaction (spontaneaous)
+1197,MANGLYCptspp,2-O-alpha-mannosyl-D-glycerate transport via PEP:Pyr PTS (periplasm)
+1198,MELIBt2pp,Melibiose transport in via symport (periplasm)
+1199,CBIuabcpp,"Cobinamide transport via ABC system (uptake, periplasm)"
+1200,METabcpp,L-methionine transport via ABC system (periplasm)
+1201,CITtex,Citrate transport via diffusion (extracellular to periplasm)
+1202,ACGAtex,N-Acetyl-D-glucosamine transport via diffusion (extracellular to periplasm)
+1203,DDCAtexi,Fatty acid (dodecanoate) transport via facilitated irreversible diffusion (extracellular to periplasm)
+1204,TTDCAtexi,Tetradecanoate transport via facilitated irreversible diffusion (extracellular to periplasm)
+1205,HDCAtexi,Hexadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm)
+1206,GUACYC,Guanylate cyclase
+1207,EX_fe3hox_un_e,"Fe(III)hydoxamate, unloaded exchange"
+1208,GGPTRCS,Gamma glutamyl putrescine synthase
+1209,EX_23dappa_e,"2,3-diaminopropionate exchange"
+1210,RMNtpp,L-rhamnose transport via proton symport (periplasm)
+1211,23PDE2pp,"2',3'-cyclic-nucleotide phosphodiesterase (UMP) (periplasm)"
+1212,23PDE4pp,"2',3'-cyclic-nucleotide phosphodiesterase (CMP) (periplasm)"
+1213,23PDE9pp,"2',3'-cyclic-nucleotide phosphodiesterase (GMP) (periplasm)"
+1214,SERt4pp,L-serine via sodium symport (periplasm)
+1215,METDtex,D-methionine transport via diffusion (extracellular to periplasm)
+1216,SUCCt2_3pp,Succintate transport via proton symport (3 H) (periplasm)
+1217,MNLptspp,Mannitol transport via PEP:Pyr PTS (periplasm)
+1218,NAt3_1p5pp,Sodium proton antiporter (H:NA is 1.5) (periplasm)
+1219,ATPHs,ATP amine hydrolysis (spontaneous)
+1220,SARCOX,Sarcosine oxidase
+1221,GTPHs,GTP amine hydrolysis (spontaneous)
+1222,MN6PP,Mannose 6-phosphate phosphatase
+1223,NAt3_2pp,Sodium proton antiporter (H:NA is 2) (periplasm)
+1224,NH4tpp,Ammonia reversible transport (periplasm)
+1225,3KGK,3-keto-L-gulonate kinase
+1226,METtex,L-methionine transport via diffusion (extracellular to periplasm)
+1227,EX_cd2_e,Cadmium exchange
+1228,F6PP,D-fructose 6-phosphate phosphatase
+1229,NMNPtpp,NMN permease (periplasm)
+1230,NO2t2rpp,"Nitrite transport in via proton symport, reversible (periplasm)"
+1231,NO3t7pp,Nitrate transport in via nitrite antiport (periplasm)
+1232,ORNabcpp,Ornithine transport via ABC system (periplasm)
+1233,PIuabcpp,"Phosphate transport via ABC system (uptake, periplasm)"
+1234,PNTOt4pp,Pantothenate sodium symporter (periplasm)
+1235,FRULYSDG,Fructoselysine phosphate deglycase
+1236,METDabcpp,D-methionine transport via ABC system (periplasm)
+1237,GDPMNH,GDP-mannose mannosyl hydrolase
+1238,FACOAL60t2pp,Fatty-acid-CoA ligase (hexanoate transport via vectoral Co-A coupling)
+1239,IDONt2rpp,"L-idonate transport via proton symport, reversible (periplasm)"
+1240,ILEabcpp,L-isoleucine transport via ABC system (periplasm)
+1241,INDOLEt2pp,"Indole transport via proton symport, irreversible (periplasm)"
+1242,INSt2pp,Inosine transport in via proton symport (periplasm)
+1243,PROabcpp,L-proline transport via ABC system (periplasm)
+1244,PROt2rpp,L-proline reversible transport via proton symport (periplasm)
+1245,MNLtex,Mannitol transport via diffusion (extracellular to periplasm)
+1246,PROt4pp,Na+/Proline-L symporter (periplasm)
+1247,PTRCabcpp,Putrescine transport via ABC system (periplasm)
+1248,LYXt2pp,L-Lyxose transport via proton symport (periplasm)
+1249,GDPDPK,GDP diphosphokinase
+1250,OCDCAtexi,Octadecanoate transport via facilitated irreversible diffusion (extracellular to periplasm)
+1251,OCDCEAtexi,Octadecenoate (n-C18:1) transport via facilitated irreversible diffusion (extracellular to periplasm)
+1252,ASNNpp,L-asparaginase
+1253,GLUNpp,Glutaminase
+1254,G6Ptex,Glucose 6-phosphate transport via diffusion (extracellular to periplasm)
+1255,NTD12,5'-nucleotidase (dIMP)
+1256,TUNGSabcpp,Tungstate transport via ABC system (periplasm)
+1257,NAtex,Sodium transport via diffusion (extracellular to periplasm)
+1258,MOBDabcpp,Molybdate transport via ABC system (periplasm)
+1259,MOBDtex,Molybdate transport via diffusion (extracellular to periplasm)
+1260,NI2uabcpp,"Nickel transport via ABC system (uptake, periplasm)"
+1261,FECRMtonex,Ferrichrome transport via ton system (extracellular)
+1262,ARBTNtonex,Aerobactin transport via ton system (extracellular)
+1263,ADOCBLabcpp,Adenosylcobalamin transport via ABC system (periplasm)
+1264,EX_enter_e,Enterochelin exchange
+1265,EX_fecrm_un_e,Ferrichrome minus Fe(III) exchange
+1266,EX_cgly_e,Cys-Gly exchange
+1267,NI2tex,Nickel transport via diffusion (extracellular to periplasm)
+1268,NTD10pp,5'-nucleotidase (XMP)
+1269,NTD1pp,5'-nucleotidase (dUMP)
+1270,EX_chtbs_e,Chitobiose exchange
+1271,EX_gmp_e,GMP exchange
+1272,NTD2pp,5'-nucleotidase (UMP)
+1273,NACtex,Nicotinic acid transport via diffusion (extracellular to periplasm)
+1274,NTD3pp,5'-nucleotidase (dCMP)
+1275,NTD4pp,5'-nucleotidase (CMP)
+1276,NTD5pp,5'-nucleotidase (dTMP)
+1277,EX_h2o2_e,Hydrogen peroxide exchange
+1278,EX_ump_e,UMP exchange
+1279,EX_pydam_e,Pyridoxamine exchange
+1280,CRNabcpp,L-carnitine transport via ABC system (periplasm)
+1281,CRNDabcpp,D-carnitine transport via ABC system (periplasm)
+1282,DNTPPA,Dihydroneopterin triphosphate pyrophosphatase
+1283,NTD6pp,5'-nucleotidase (dAMP)
+1284,NTD7pp,5'-nucleotidase (AMP)
+1285,CTBTabcpp,Crotonobetaine transport via ABC system (periplasm)
+1286,NTD9pp,5'-nucleotidase (GMP)
+1287,NH4tex,Ammonia transport via diffusion (extracellular to periplasm)
+1288,PEAMNOpp,Phenethylamine oxidase
+1289,GAL1PPpp,D-galactose 1-phosphatase
+1290,NTPP9,Nucleoside triphosphate pyrophosphorylase (itp)
+1291,NTPP10,Nucleoside triphosphate pyrophosphorylase (ditp)
+1292,NTPP11,Nucleoside triphosphate pyrophosphorylase (xtp)
+1293,H2O2tex,Hydrogen peroxide transport via diffusion (external)
+1294,ARGDCpp,Arginine decarboxylase
+1295,URIH,Uridine hydrolase
+1296,ALLPI,Allose 6-phosphate isomerase
+1297,ALLK,Allose kinase
+1298,ALLULPE,Allulose 6-phosphate epimerase
+1299,ADEtex,Adenine transport via diffusion (extracellular to periplasm)
+1300,ADNtex,Adenosine transport via diffusion (extracellular to periplasm)
+1301,NADPHQR2,NADPH Quinone Reductase (Ubiquinone-8)
+1302,NADPHQR3,NADPH Quinone Reductase (Menaquinone-8)
+1303,NADPHQR4,NADPH Quinone Reductase (2-Demethylmenaquinone-8)
+1304,GLBRAN2,"1,4-alpha-glucan branching enzyme (glycogen -> bglycogen)"
+1305,ASR,Arsenate reductase
+1306,ASO3tex,Arsenite transport via diffusion (extracellular to periplasm)
+1307,AGMtex,Agmatine transport via diffusion (extracellular to periplasm)
+1308,ALAtex,L-alanine transport via diffusion (extracellular to periplasm)
+1309,BALAtex,Beta-alanine transport via diffusion (extracellular to periplasm)
+1310,DALAtex,D-Alanine transport via diffusion (extracellular to periplasm)
+1311,MANGLYCtex,2-O-alpha-mannosyl-D-glycerate transport via diffusion (extracellular to periplasm)
+1312,EX_frulys_e,Fructoselysine exchange
+1313,AMPtex,AMP transport via diffusion (extracellular to periplasm)
+1314,METOX1s,Methionine oxidation (spontaneous)
+1315,XTSNH,Xanthosine hydrolase
+1316,METOX2s,Methionine oxidation 2 (spontaneous)
+1317,FRUURt2rpp,"D-fructuronate transport via proton symport, reversible (periplasm)"
+1318,FRUURtex,D-fructuronate transport via diffusion (extracellular)
+1319,ARBtex,L-arabinose transport via diffusion (extracellular to periplasm)
+1320,ARGtex,L-arginine transport via diffusion (extracellular to periplasm)
+1321,INSH,Inosine hydrolase
+1322,ASCBtex,L-ascorbate transport via diffusion (extracellular to periplasm)
+1323,FACOAL100t2pp,Fatty-acid-CoA ligase (decanoate transport via vectoral Co-A coupling)
+1324,RIBabcpp,D-ribose transport via ABC system (periplasm)
+1325,ECAtpp,"Enterobacterial common antigen transferase (flippase, cytoplasm to periplasm)"
+1326,O16AT,Rhamanosyl-N-acetylglucosamyl-undecaprenyl diphosphate O-acetyltransferase (LPS O16 antigen biosynthesis)
+1327,O16GALFT,Galactofuranosyltransferase (LPS O16 antigen biosynthesis)
+1328,O16GLCT2,Glucosyltransferase II (LPS O16 antigen biosynthesis)
+1329,O16AUNDtpp,"O16 antigen (flippase, cytoplasm to periplasm)"
+1330,O16AP1pp,O16 antigen polymerase (periplasm)
+1331,GPDDA3pp,Glycerophosphodiester phosphodiesterase (Glycerophosphoserine)
+1332,GPDDA4pp,Glycerophosphodiester phosphodiesterase (Glycerophosphoglycerol)
+1333,GPDDA2pp,Glycerophosphodiester phosphodiesterase (Glycerophosphoethanolamine)
+1334,FACOAL120t2pp,Fatty-acid-CoA ligase (dodecanoate transport via vectoral Co-A coupling)
+1335,GLYCAt2rpp,"D-glycerate transport via proton symport, reversible (periplasm)"
+1336,GLYCAtex,D-glycerate transport via diffusion (extracellular to periplasm)
+1337,FACOAL140t2pp,Fatty-acid-CoA ligase (tetradecanoate transport via vectoral Co-A coupling)
+1338,EX_enlipa_e,Phosphoethanolamine KDO(2)-lipid (A) exchange
+1339,BUTtex,Butyrate transport via diffusion (extracellular to periplasm)
+1340,EX_hacolipa_e,Hepta-acylated core oligosaccharide lipid A (E. coli) exchange
+1341,AGM4PCP,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide L,D-carboxypeptidase"
+1342,4PCP,"Tetrapeptide L,D-carboxypeptidase"
+1343,FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular)
+1344,CU2abcpp,Copper (Cu+2) ABC transporter (periplasm)
+1345,COBALT2abcpp,Cobalt (Co+2) ABC transporter (periplasm)
+1346,NI2abcpp,Nickle (Ni+2) ABC transporter (periplasm)
+1347,MG2uabcpp,"Magnesium (Mg+2) ABC transporter (ubtake, periplasm)"
+1348,4PCPpp,"Tetrapeptide L,D-carboxypeptidase (periplasm)"
+1349,HCYSMT2,Homocysteine Methyltransferase
+1350,FALDH2,Formaldehyde dehydrogenase
+1351,CHLtex,Choline transport via diffusion (extracellular to periplasm)
+1352,GLYBabcpp,Glycine betaine transport via ABC system (periplasm)
+1353,GLYC3Pt6pp,Glycerol-3-phosphate : phosphate antiporter (periplasm)
+1354,MMETtex,S-methyl-L-methionine transport via diffusion (extracellular to periplasm)
+1355,FE3tex,Iron (III) transport via diffusion (extracellular to periplasm)
+1356,MG2tex,Magnesium (Mg+2) transport via diffusion (extracellular to periplasm)
+1357,Zn2tex,Zinc (Zn+2) transport via diffusion (extracellular to periplasm)
+1358,MMETt2pp,S-methylmethionine permease (periplasm)
+1359,CD2tex,Cadmium (Cd+2) transport via diffusion (extracellular to periplasm)
+1360,GLYCLTt4pp,Glycolate transport via sodium symport (periplasm)
+1361,GLYCtpp,Glycerol transport via channel (periplasm)
+1362,H2Otpp,H2O transport via diffusion (periplasm)
+1363,GLNabcpp,L-glutamine transport via ABC system (periplasm)
+1364,CO2tex,CO2 transport via diffusion (extracellular to periplasm)
+1365,GLUabcpp,L-glutamate transport via ABC system (periplasm)
+1366,GLUABUTt7pp,4-aminobutyrate/glutamate antiport (periplasm)
+1367,GLUt2rpp,"L-glutamate transport via proton symport, reversible (periplasm)"
+1368,HCINNMt2rpp,"3-hydroxycinnamic acid transport via proton symport, reversible (periplasm)"
+1369,HISabcpp,L-histidine transport via ABC system (periplasm)
+1370,HISt2rpp,L-histidine reversible transport via proton symport (periplasm)
+1371,CBIAT,Cobinamide adenyltransferase
+1372,GLUt4pp,Na+/glutamate symport (periplasm)
+1373,GLYALDtpp,Glyceraldehyde facilitated diffusion (periplasm)
+1374,CRNtex,L-carnitine transport via diffusion (extracellular to periplasm)
+1375,EX_etha_e,Ethanolamine exchange
+1376,ACGK,Acetylglutamate kinase
+1377,LYSabcpp,L-lysine transport via ABC system (periplasm)
+1378,COBALT2tex,Cobalt (Co+2) transport via diffusion (extracellular to periplasm)
+1379,LCTSt3ipp,Lactose transport via proton aniport (periplasm)
+1380,PPK2,Polyphosphate kinase
+1381,ARBt3ipp,L-arabinose transport via proton antiport (periplasm)
+1382,14GLUCANabcpp,"1,4-alpha-D-glucan transport via ABC system (periplasm)"
+1383,14GLUCANtexi,"1,4-alpha-D-glucan transport via diffusion (extracellular to periplasm) irreversible"
+1384,DINStex,Deoxyinosine transport via diffusion (extracellular to periplasm)
+1385,DHPTPE,Dihydroneopterin triphosphate 2'-epimerase
+1386,PPDOy,"Propane-1,2-diol:NADP+ 1-oxidoreductase"
+1387,FALGTHLs,Formaldehyde glutathione ligase (spontaneous)
+1388,NTD12pp,5'-nucleotidase (dIMP) (periplasm)
+1389,PPA2,Inorganic triphosphatase
+1390,DIMPtex,DIMP transport via diffusion (extracellular to periplasm)
+1391,EX_hdca_e,Hexadecanoate (n-C16:0) exchange
+1392,EX_glcr_e,D-Glucarate exchange
+1393,GNK,Gluconokinase
+1394,HMBS,Hydroxymethylbilane synthase
+1395,3NTD7pp,3'-nucleotidase (AMP) (periplasm)
+1396,DMStex,Dimethyl sulfide transport via diffusion (extracellular to periplasm)
+1397,3NTD4pp,3'-nucleotidase (CMP) (periplasm)
+1398,3NTD2pp,3'-nucleotidase (UMP) (periplasm)
+1399,3NTD9pp,3'-nucleotidase (GMP) (periplasm)
+1400,RMK,Rhamnulokinase
+1401,FHL,Formate-hydrogen lyase
+1402,HYPOE,Hypothetical enyme
+1403,MEPCT,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+1404,GLUDy,Glutamate dehydrogenase (NADP)
+1405,23PDE7pp,"2',3'-cyclic-nucleotide phosphodiesterase (AMP) (periplasm)"
+1406,GALTptspp,Galactitol transport via PEP:Pyr PTS (periplasm)
+1407,GALURt2rpp,"D-galacturonate transport via proton symport, reversible (periplasm)"
+1408,ZN2abcpp,"Zinc (Zn+2) ABC transporter, efflux (periplasm)"
+1409,CSNtex,Cytosine transport via diffusion (extracellular to periplasm)
+1410,GLYCLTDy,Glycolate dehydrogenase (NADP)
+1411,LYSDC,Lysine decarboxylase
+1412,DAAD,D-Amino acid dehydrogenase
+1413,GLCNt2rpp,"D-gluconate transport via proton symport, reversible (periplasm)"
+1414,GLCptspp,D-glucose transport via PEP:Pyr PTS (periplasm)
+1415,GLCRt2rpp,"D-glucarate transport via proton symport, reversible (periplasm)"
+1416,GLCt2pp,D-glucose transport in via proton symport (periplasm)
+1417,UREAtpp,Urea transport via facilitate diffusion (periplasm)
+1418,XANt2pp,Xanthine transport in via proton symport (periplasm)
+1419,GLYC3Pabcpp,Sn-Glycerol 3-phosphate transport via ABC system (periplasm)
+1420,PPPNt2rpp,"3-phenylpropionate transport via proton symport, reversible (periplasm)"
+1421,PTRCORNt7pp,Putrescine/ornithine antiporter (periplasm)
+1422,GLCURt2rpp,"D-glucuronate transport via proton symport, reversible (periplasm)"
+1423,ACMUMptspp,N-acetylmuramate transport via PEP:Pyr PTS (periplasm)
+1424,EX_h2o_e,H2O exchange
+1425,EX_ala__D_e,D-Alanine exchange
+1426,HSTPT,Histidinol-phosphate transaminase
+1427,SPMDabcpp,Spermidine transport via ABC system (periplasm)
+1428,CYNTtex,Cyanate transport via diffusion (extracellular to periplasm)
+1429,HG2tex,Mercury (Hg+2) transport via diffusion (extracellular to periplasm)
+1430,NTPP5,Nucleoside triphosphate pyrophosphorylase (datp)
+1431,THDPS,Tetrahydrodipicolinate succinylase
+1432,ACONMT,Trans-aconitate methyltransferase
+1433,XTSNtex,Xanthosine transport via diffusion (extracellular to periplasm)
+1434,ATPM,ATP maintenance requirement
+1435,CYStex,L-cysteine transport via diffusion (extracellular to periplasm)
+1436,NADPPPS,NADP phosphatase
+1437,EX_mnl_e,D-Mannitol exchange
+1438,THRD_L,L-threonine deaminase
+1439,EX_malt_e,Maltose exchange
+1440,NTD3,5'-nucleotidase (dCMP)
+1441,CYTDtex,Cytidine transport via diffusion (extracellular to periplasm)
+1442,GLYOX,Hydroxyacylglutathione hydrolase
+1443,DADNtex,Deoxyadenosine transport via diffusion (extracellular to periplasm)
+1444,4PEPTtex,LalaDgluMdapDala (pentapeptide) transport via diffusion (extracellular to periplasm)
+1445,NAMNPP,Nicotinic acid mononucleotide pyrophosphorylase
+1446,EX_pnto__R_e,(R)-Pantothenate exchange
+1447,SELNPS,Selenophosphate synthase
+1448,DHAtex,Dihydroxyacetone transport via diffusion (extracellular to periplasm)
+1449,ETOHtex,Ethanol transport via diffusion (extracellular to periplasm)
+1450,MTRPOX,N-methyltryptophan oxidase
+1451,AGM4PCPpp,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide L,D-carboxypeptidase (periplasmic)"
+1452,GTPDPDP,"Guanosine-5'-triphosphate,3'-diphosphate diphosphatase"
+1453,CRNCAR,Carnitine-CoA racemase
+1454,GALabcpp,D-galactose transport via ABC system (periplasm)
+1455,GLYCLTt2rpp,"Glycolate transport via proton symport, reversible (periplasm)"
+1456,GUAt2pp,Guanine transport in via proton symport (periplasm)
+1457,HPPPNt2rpp,"3-(3-hydroxyphenyl)propionate transport via proton symport, reversible (periplasm)"
+1458,RNDR2,Ribonucleoside-diphosphate reductase (GDP)
+1459,EX_asn__L_e,L-Asparagine exchange
+1460,ANHMK,"1,6-anhydrous-N-Acetylmuramate kinase"
+1461,DCAtex,Decanoate transport via diffusion (extracellular to periplasm)
+1462,DHFR,Dihydrofolate reductase
+1463,EX_cit_e,Citrate exchange
+1464,PRAIi,Phosphoribosylanthranilate isomerase (irreversible)
+1465,EX_mal__L_e,L-Malate exchange
+1466,NMNN,NMN nucleosidase
+1467,XAND,Xanthine dehydrogenase
+1468,EX_no2_e,Nitrite exchange
+1469,HACD3,3-hydroxyacyl-CoA dehydrogenase (3-oxooctanoyl-CoA)
+1470,TYRTA,Tyrosine transaminase
+1471,SHKK,Shikimate kinase
+1472,DCYTtex,Deoxycytidine transport via diffusion (extracellular to periplasm)
+1473,EX_gam_e,D-Glucosamine exchange
+1474,ACACtex,Acetoacetate transport via diffusion (extracellular to periplasm)
+1475,ACNAMtex,N-acetylneuraminate transport via diffusion (extracellular to periplasm)
+1476,ARBTNabcpp,Aerobactin transport via ABC system (periplasm)
+1477,EX_inost_e,Myo-Inositol exchange
+1478,EX_mobd_e,Molybdate exchange
+1479,NNDMBRT,Nicotinate-nucleotide dimethylbenzimidazole phosphoribosyltransferase
+1480,DGSNtex,Deoxyguanosine transport via diffusion (extracellular to periplasm)
+1481,THRA2,L-allo-Threonine Aldolase
+1482,ASO3t8pp,Arsenite efflux via ATP hydrolysis (periplasm)
+1483,H2Stex,H2s transport via diffusion (extracellular to periplasm)
+1484,PPK,Polyphosphate kinase
+1485,EX_so4_e,Sulfate exchange
+1486,SADH,Succinylarginine dihydrolase
+1487,GLUSy,Glutamate synthase (NADPH)
+1488,GUAPRT,Guanine phosphoribosyltransferase
+1489,EX_phe__L_e,L-Phenylalanine exchange
+1490,EX_thr__L_e,L-Threonine exchange
+1491,EX_uri_e,Uridine exchange
+1492,OMCDC,2-Oxo-4-methyl-3-carboxypentanoate decarboxylation
+1493,ABUTD,Aminobutyraldehyde dehydrogenase
+1494,E4PD,Erythrose 4-phosphate dehydrogenase
+1495,IG3PS,Imidazole-glycerol-3-phosphate synthase
+1496,PDH,Pyruvate dehydrogenase
+1497,MTHFR2,"5,10-methylenetetrahydrofolate reductase (NADH)"
+1498,DMSOR2pp,Dimethyl sulfoxide reductase (Demethylmenaquinol 8) (periplasm)
+1499,H2St1pp,H2s transport (periplasm)
+1500,EX_nh4_e,Ammonia exchange
+1501,DADK,Deoxyadenylate kinase
+1502,DUTPDP,DUTP diphosphatase
+1503,EX_ddca_e,Dodecanoate (n-C12:0) exchange
+1504,HYD3pp,Hydrogenase (Demethylmenaquinone-8: 2 protons) (periplasm)
+1505,NO3R1pp,Nitrate reductase (Ubiquinol-8) (periplasm)
+1506,NTP5,Nucleoside-triphosphatase (CTP)
+1507,CELBpts,Cellobiose transport via PEPPyr PTS
+1508,FORt2pp,"Formate transport via proton symport (uptake only, periplasm)"
+1509,EX_r5p_e,Alpha-D-Ribose 5-phosphate exchange
+1510,EX_glyc2p_e,Glycerol 2-phosphate exchange
+1511,MTAN,Methylthioadenosine nucleosidase
+1512,DPR,2-dehydropantoate 2-reductase
+1513,EX_halipa_e,Hepta-acylated KDO(2)-lipid (A) exchange
+1514,AACPS5,Acyl-[acyl-carrier-protein] synthetase  (n-C18:1)
+1515,MANptspp,D-mannose transport via PEP:Pyr PTS (periplasm)
+1516,EX_cmp_e,CMP exchange
+1517,NTD8,5'-nucleotidase (dGMP)
+1518,GALCTD,Galactarate dehydratase
+1519,EX_malthx_e,Maltohexaose exchange
+1520,MLTG4,Maltodextrin glucosidase (maltohexaose)
+1521,UDPGDC,UDP-glucuronate C-4'' decarboxylase
+1522,PUNP4,Purine-nucleoside phosphorylase (Deoxyguanosine)
+1523,AMAOTr,Adenosylmethionine-8-amino-7-oxononanoate transaminase
+1524,EX_csn_e,Cytosine exchange
+1525,EX_etoh_e,Ethanol exchange
+1526,G6PP,Glucose-6-phosphate phosphatase
+1527,MMCD,Methylmalonyl-CoA decarboxylase
+1528,GLNS,Glutamine synthetase
+1529,TYMtex,Tyramine transport via diffusion (extracellular to periplasm)
+1530,GTHS,Glutathione synthetase
+1531,EX_g3pe_e,Sn-Glycero-3-phosphoethanolamine exchange
+1532,EX_pacald_e,Phenylacetaldehyde exchange
+1533,EX_his__L_e,L-Histidine exchange
+1534,EX_k_e,K+ exchange
+1535,EX_na1_e,Sodium exchange
+1536,ACACT1r,Acetyl-CoA C-acetyltransferase
+1537,ARGORNt7pp,Arginine/ornithine antiporter (periplasm)
+1538,EX_dmso_e,Dimethyl sulfoxide exchange
+1539,CMPtex,CMP transport via diffusion (extracellular to periplasm)
+1540,DUMPtex,DUMP transport via diffusion (extracellular to periplasm)
+1541,XMPtex,XMP transport via diffusion (extracellular to periplasm)
+1542,3PEPTtex,LalaDgluMdap (tripeptide) transport via diffusion (extracellular to periplasm)
+1543,EX_12ppd__S_e,"(S)-Propane-1,2-diol exchange"
+1544,EX_pppn_e,Phenylpropanoate exchange
+1545,ANHGMtex,GlcNAc-anhMurNAc transport via diffusion (extracellular to periplasm)
+1546,MALTptspp,Maltose transport via PEP:Pyr PTS (periplasm)
+1547,UDPKAAT,UDP-4''-ketopentose:UDP-4-amino-4-deoxy-L-arabinose aminotransferase
+1548,ULA4NFT,UDP-L-Ara4N formyltransferase
+1549,EX_acgam1p_e,N-Acetyl-D-glucosamine 1-phosphate exchange
+1550,NTD11pp,5'-nucleotidase (IMP)
+1551,EX_galt_e,Galactitol exchange
+1552,DKGLCNR2x,"2,5-diketo-D-gluconate reductase (NADH)"
+1553,ACGS,N-acetylglutamate synthase
+1554,PDE1,"3',5'-cyclic-nucleotide phosphodiesterase"
+1555,UPLA4FNT,Undecaprenyl phosphate-L-Ara4FN transferase
+1556,UPLA4FNF,Undecaprenyl phosphate-L-Ara4FN formylase
+1557,ULA4Ntppi,Transport (cytoplasm to periplasm)
+1558,HEPT1,Heptosyltransferase I (LPS core synthesis)
+1559,FALDtex,Formaldehyde transport via diffusion (extracellular to periplasm)
+1560,MCITD,2-methylcitrate dehydratase
+1561,CU2tex,Copper (Cu+2) transport via diffusion (extracellular to periplasm)
+1562,EX_glcur1p_e,D-Glucuronate 1-phosphate exchange
+1563,GLCATr,D-glucose O-acetyltransferase
+1564,ALR2,Aldose reductase (methylglyoxal)
+1565,AMALT2,Amylomaltase (maltotetraose)
+1566,MLTP1,Maltodextrin phosphorylase (maltopentaose)
+1567,HEPT2,Heptosyltransferase II (LPS core synthesis)
+1568,FECRMUtex,Ferrichrome (minus Fe) secretion (to extracellular)
+1569,ALAALAr,D-alanine-D-alanine ligase (reversible)
+1570,EX_thrp_e,L-Threonine O-3-phosphate exchange
+1571,CLtex,Chloride (Cl-1) transport via diffusion (extracellular to periplasm)
+1572,CYSDtex,D-cysteine transport via diffusion (extracellular to periplasm)
+1573,CYSDabcpp,D-cysteine uptake via ABC system (periplasm)
+1574,HXAND,Hypoxanthine dehydrogenase
+1575,EX_fald_e,Formaldehyde exchange
+1576,EX_pydxn_e,Pyridoxine exchange
+1577,EX_acgal_e,N-Acetyl-D-galactosamine exchange
+1578,EX_so2_e,Sulfur dioxide exchange
+1579,EX_dms_e,Dimethyl sulfide exchange
+1580,GMPtex,GMP transport via diffusion (extracellular to periplasm)
+1581,IMPtex,IMP transport via diffusion (extracellular to periplasm)
+1582,G3PItex,Glycero-3-phospho-1-inositol transport via diffusion (extracellular to periplasm)
+1583,CD2abcpp,Cadmium (Cd+2) ABC transporter (periplasm)
+1584,G3PGtex,Glycerophoglycerol transport via diffusion (extracellular to periplasm)
+1585,G3PEtex,Glycero-3-phosphoethanolamine transport via diffusion (extracellular to periplasm)
+1586,G3PCtex,Glycero-3-phosphocholine transport via diffusion (extracellular to periplasm)
+1587,MOAT3C,3-deoxy-D-manno-octulosonic acid transferase III (LPS core biosynthesis)
+1588,UMPtex,UMP transport via diffusion (extracellular to periplasm)
+1589,G1Ptex,D-glucose 1-phosphate transport via diffusion
+1590,ADNK1,Adenosine kinase
+1591,CUt3,Copper transport out via proton antiport
+1592,ZN2t3pp,Zinc (Zn+2) transport out via proton antiport (periplasm)
+1593,SKMtex,Shikimate transport via diffusion (extracellular to periplasm)
+1594,MNt2pp,Manganese (Mn+2) transport in via proton symport (periplasm)
+1595,RHAT1,Rhamnosyltransferase I (LPS core biosynthesis)
+1596,GLCabcpp,D-glucose transport via ABC system (periplasm)
+1597,GALT1,Galactosyltransferase I (LPS core synthesis)
+1598,MNtex,Manganese (Mn+2) transport via diffusion (extracellular to periplasm)
+1599,GAL1Ptex,D-galactose 1-phosphate transport via diffusion (extracellular to periplasm)
+1600,GLCTR2,Glucosyltransferase II (LPS core synthesis)
+1601,G2PPpp,Glycerol 2-phosphate phosphatase (periplasmic)
+1602,UDPGPpp,UDPglucose pyrophosphohydrolase
+1603,EX_acgal1p_e,N-Acetyl-D-galactosamine 1-phosphate exchange
+1604,EX_cyan_e,Hydrogen cyanide exchange
+1605,EX_tyrp_e,Phosphotyrosine exchange
+1606,O2Stex,Superoxide anion transport via diffusion (extracellular to periplasm)
+1607,HEPK1,LPS heptose kinase I (LPS core synthesis)
+1608,HEPT3,Heptosyltransferase III (LPS core synthesis)
+1609,HEPK2,LPS heptose kinase II (LPS core synthesis)
+1610,ALDD3y,"Aldehyde dehydrogenase (propanal, NADP)"
+1611,EX_uacgam_e,UDP-N-acetyl-D-glucosamine exchange
+1612,Kt3pp,Potassium transport out via proton antiport (periplasm)
+1613,EX_udpacgal_e,UDP-N-acetyl-D-galactosamine exchange
+1614,EX_udpg_e,UDPglucose exchange
+1615,EX_udpgal_e,UDPgalactose exchange
+1616,EX_udpglcur_e,UDP-D-glucuronate exchange
+1617,EX_14glucan_e,"1,4-alpha-D-glucan exchange"
+1618,EX_pser__L_e,O-Phospho-L-serine exchange
+1619,R5PP,Ribose 5-phosphate phosphatase
+1620,EX_xmp_e,Xanthosine 5'-phosphate exchange
+1621,EX_damp_e,DAMP exchange
+1622,CYSSADS,L-cysteine sulfinic acid desulfurase
+1623,EX_dimp_e,DIMP exchange
+1624,CPPPGO2,Oxygen Independent coproporphyrinogen-III oxidase
+1625,EX_isetac_e,Isethionic acid exchange
+1626,AGM3PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide beta -1,4-N-acetylglucosaminidase"
+1627,HOMt2pp,L-homoserineserine efflux via proton symport
+1628,EX_aso3_e,Arsenite exchange
+1629,EX_tcynt_e,Thiocyanate exchange
+1630,EX_fe3dhbzs_e,"Ferric 2,3-dihydroxybenzoylserine exchange"
+1631,AGM3PApp,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide amidase (periplasm)
+1632,PPPGO,Protoporphyrinogen oxidase (aerobic)
+1633,EX_feoxam_un_e,Ferroxamine minus Fe(3) exchange
+1634,HOMtex,L-homoserine transport via diffusion (extracellular to periplasm)
+1635,SO2tex,SO2 transport via diffusion (extracellular to periplasm)
+1636,SO2tpp,SO2 transport via diffusion (periplasm)
+1637,LDH_D2,D-lactate dehydrogenase
+1638,EX_g3pc_e,Sn-Glycero-3-phosphocholine exchange
+1639,EX_g3pg_e,Glycerophosphoglycerol exchange
+1640,EX_g3pi_e,Sn-Glycero-3-phospho-1-inositol exchange
+1641,SHCHF,Sirohydrochlorin ferrochelatase
+1642,SUCOAS,Succinyl-CoA synthetase (ADP-forming)
+1643,SUCBZL,O-succinylbenzoate-CoA ligase
+1644,CYSDDS,D-cysteine desulfhydrase
+1645,CYStpp,L-cysteine export via facilitated transport
+1646,EX_g3ps_e,Glycerophosphoserine exchange
+1647,EX_peamn_e,Phenethylamine exchange
+1648,EX_34dhpac_e,"3,4-Dihydroxyphenylacetaldehyde exchange"
+1649,NTP1,Nucleoside-triphosphatase (ATP)
+1650,DAMPtex,DAMP transport via diffusion (extracellular to periplasm)
+1651,DCMPtex,DCMP transport via diffusion (extracellular to periplasm)
+1652,DGMPtex,DGMP transport via diffusion (extracellular to periplasm)
+1653,DTMPtex,DTMP transport via diffusion (extracellular to periplasm)
+1654,ACSERtpp,O-Acetyl-L-serine export via facilitated transport
+1655,ACSERtex,O-Acetyl-L-serine transport via diffusion (extracellular to periplasm)
+1656,LALDO3,L-Lactaldehyde:NADP+ 1-oxidoreductase
+1657,NTP10,Nucleoside-triphosphatase (ITP)
+1658,PRAIS,Phosphoribosylaminoimidazole synthase
+1659,GDMANE,GDP-4-dehydro-6-deoxy-D-mannose epimerase
+1660,GPDDA4,Glycerophosphodiester phosphodiesterase (Glycerophosphoglycerol)
+1661,LPLIPAL2ATG120,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C12:0)"
+1662,PLIPA1E140pp,"Phospholipase A1 (phosphatidylethanolamine, n-C14:0) (periplasm)"
+1663,LPLIPAL2E140,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C14:0)"
+1664,PLIPA1E160pp,"Phospholipase A1 (phosphatidylethanolamine, n-C16:0) (periplasm)"
+1665,GALKr,Galactokinase
+1666,PLIPA1E161pp,"Phospholipase A1 (phosphatidylethanolamine, n-C16:1) (periplasm)"
+1667,AACPS8,Acyl-[acyl-carrier-protein] synthetase  (n-C10:0)
+1668,AACPS9,Acyl-[acyl-carrier-protein] synthetase  (n-C8:0)
+1669,LPLIPAL2E180,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C18:0)"
+1670,LPLIPAL2G161,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C16:1)"
+1671,LPLIPAL2G181,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C18:1)"
+1672,2AGPE120tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0) transporter via facilitated diffusion (periplasm)
+1673,HXCT,Acetyl-CoA:hexanoate-CoA transferase
+1674,AACPS6,Acyl-[acyl-carrier-protein] synthetase  (n-C18:0)
+1675,2AGPEAT160,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C16:0)
+1676,AACPS7,Acyl-[acyl-carrier-protein] synthetase  (n-C12:0)
+1677,PANTS,Pantothenate synthase
+1678,G3PGabcpp,Sn-glycerol-3-phosphoglycerol transport via ABC system (periplasm)
+1679,G3PIabcpp,Sn-glycerol-3-phosphoethanolamine transport via ABC system (periplasm)
+1680,DURADx,Dihydrouracil dehydrogenase (NAD)
+1681,ECOAH7,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexadecanoyl-CoA)
+1682,G1PPpp,Glucose-1-phosphatase
+1683,GALCTND,Galactonate dehydratase
+1684,GCALDD,Glycolaldehyde dehydrogenase
+1685,HISTP,Histidinol-phosphatase
+1686,G3PSabcpp,Sn-glycerol-3-phosphoserine transport via ABC system (periplasm)
+1687,QMO2,Quinol monooxygenase (Ubiquinol-8)
+1688,QMO3,Quinol monooxygenase (menaquinol 8)
+1689,LPLIPAL2E141,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C14:1)"
+1690,LPLIPAL2E161,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C16:1)"
+1691,LDH_D,D-lactate dehydrogenase
+1692,AMALT4,Amylomaltase (maltohexaose)
+1693,NTD11,5'-nucleotidase (IMP)
+1694,LPLIPAL2E181,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C18:1)"
+1695,YUMPS,YUMP synthetase
+1696,LPLIPAL2G180,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C18:0)"
+1697,LPLIPAL2G141,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C14:1)"
+1698,2AGPA120tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C12:0) transporter via facilitated diffusion (periplasm)
+1699,2AGPG180tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0) transporter via facilitated diffusion (periplasm)
+1700,IPDDI,Isopentenyl-diphosphate D-isomerase
+1701,ORNDC,Ornithine Decarboxylase
+1702,UPP3MT,Uroporphyrinogen methyltransferase
+1703,KAS15,Beta-ketoacyl-ACP synthase (2)
+1704,ALAALAtex,D-alanyl-D-alanine (DalaDala) transport via diffusion (extracellular to periplasm)
+1705,FACOAL181t2pp,Fatty-acid-CoA ligase (octadecenoate transport via vectoral Co-A coupling)
+1706,T2DECAI,Trans-2-decenoyl-ACP isomerase
+1707,2AGPGAT180,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:0)
+1708,2AGPGAT181,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:1)
+1709,3OAS161,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:1)
+1710,DHQS,3-dehydroquinate synthase
+1711,EAR141y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C14:1)
+1712,EAR161x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C16:1)
+1713,2AGPG141tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1) transporter via facilitated diffusion (periplasm)
+1714,2AGPG161tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1) transporter via facilitated diffusion (periplasm)
+1715,2AGPG181tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1) transporter via facilitated diffusion (periplasm)
+1716,2AGPEAT140,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C14:0)
+1717,2AGPEAT120,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C12:0)
+1718,DASYN160,CDP-diacylglycerol synthetase (n-C16:0)
+1719,DASYN161,CDP-diacylglycerol synthetase (n-C16:1)
+1720,DASYN181,CDP-diacylglycerol synthetase (n-C18:1)
+1721,CDAPPA161,CDP-Diacylglycerol pyrophostatase (n-C16:1)
+1722,2AGPEAT161,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C16:1)
+1723,2AGPEAT141,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C14:1)
+1724,2AGPGAT160,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:0)
+1725,PGSA180,Phosphatidylglycerol synthase (n-C18:0)
+1726,PGCD,Phosphoglycerate dehydrogenase
+1727,PSSA140,Phosphatidylserine syntase (n-C14:0)
+1728,2AGPGAT141,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:1)
+1729,FACOAE180,Fatty-acid-CoA thioesterase (octadecanoate)
+1730,LPLIPAL2ATG140,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C14:0)"
+1731,LPLIPAL2ATG141,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C14:1)"
+1732,LPLIPAL2ATG160,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C16:0)"
+1733,LPLIPAL2ATG180,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C18:0)"
+1734,LPLIPAL2ATG161,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C16:1)"
+1735,LPLIPAL2ATG181,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C18:1)"
+1736,FACOAE100,Fatty-acid-CoA thioesterase (decanoate)
+1737,FACOAE80,Fatty-acid-CoA thioesterase (octanoate)
+1738,FACOAE60,Fatty-acid-CoA thioesterase (hexanoate)
+1739,CLPNS180pp,"Cardiolipin synthase (periplasmic, n-C18:0)"
+1740,PLIPA1E120pp,"Phospholipase A1 (phosphatidylethanolamine, n-C12:0) (periplasm)"
+1741,CLPNS181pp,"Cardiolipin synthase (periplasmic, n-C18:1)"
+1742,EX_cys__L_e,L-Cysteine exchange
+1743,PG161abcpp,"Phosphatidylglycerol transport via ABC system (n-C16:1, periplasm)"
+1744,PGP120abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C12:0, periplasm)"
+1745,MALtex,Malate transport via diffusion (extracellular to periplasm)
+1746,NO3tex,Nitrate transport via diffusion (extracellular to periplasm)
+1747,3OAS141,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:1)
+1748,3OAR121,3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:1)
+1749,CFAS160G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C16:0)"
+1750,PGP161abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C16:1, periplasm)"
+1751,PGP181abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C18:1, periplasm)"
+1752,PA120abcpp,"Phosphatidate transport via ABC system (n-C12:0, periplasm)"
+1753,PLIPA1G120pp,"Phospholipase A1 (phosphatidylglycerol, n-C12:0) (periplasm)"
+1754,URAt2pp,Uracil transport in via proton symport (periplasm)
+1755,FACOAE141,Fatty-acid-CoA thioesterase (tetradecenoate)
+1756,CLPNS120pp,"Cardiolipin synthase (periplasmic, n-C12:0)"
+1757,ALPATE160pp,"Apolipoprotein N-acyltransferase (phosphatidylethanolamine, periplasm)"
+1758,FACOAE161,Fatty-acid-CoA thioesterase (hexadecenoate)
+1759,EX_gsn_e,Guanosine exchange
+1760,TTDCEAtexi,Tetradecenoate transport via facilitated irreversible diffusion (extracellular to periplasm)
+1761,HDCEAtexi,Hexadecenoate transport via facilitated irreversible diffusion (extracellular to periplasm)
+1762,ALPATG160pp,"Apolipoprotein N-acyltransferase (phosphatidylglycerol, periplasm)"
+1763,2AGPGAT120,2-acyl-glycerophospho-glycerol acyltransferase (n-C12:0)
+1764,LPLIPAL2ATE120,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C12:0)"
+1765,ALAALAD,D-alanine-D-alanine dipeptidase
+1766,2AGPEAT180,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C18:0)
+1767,LPLIPAL2ATE140,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C14:0)"
+1768,EX_orot_e,Orotate exchange
+1769,LPLIPAL2ATE160,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C16:0)"
+1770,LPLIPAL2ATE180,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C18:0)"
+1771,LPLIPAL2ATE141,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C14:1)"
+1772,2AGPEAT181,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C18:1)
+1773,2AGPGAT140,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:0)
+1774,PLIPA1E181pp,"Phospholipase A1 (phosphatidylethanolamine, n-C18:1) (periplasm)"
+1775,PLIPA1G180pp,"Phospholipase A1 (phosphatidylglycerol, n-C18:0) (periplasm)"
+1776,LPLIPAL2ATE161,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C16:1)"
+1777,LPLIPAL2ATE181,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoethanolamine, n-C18:1)"
+1778,FACOAL141t2pp,Fatty-acid-CoA ligase (tetradecenoate transport via vectoral Co-A coupling)
+1779,FACOAL161t2pp,Fatty-acid-CoA ligase (hexadecenoate transport via vectoral Co-A coupling)
+1780,PA160abcpp,"Phosphatidate transport via ABC system (n-C16:0, periplasm)"
+1781,PLIPA1G181pp,"Phospholipase A1 (phosphatidylglycerol, n-C18:1) (periplasm)"
+1782,ALAALAabcpp,D-alanyl-D-alanine (DalaDala) transport via ABC system (periplasm)
+1783,HEXt2rpp,"Hexanoate transport via proton symport, reversible (periplasm)"
+1784,G3PEabcpp,Sn-glycerol-3-phosphoethanolamine transport via ABC system (periplasm)
+1785,G3PCabcpp,Sn-glycerol-3-phosphocholine transport via ABC system (periplasm)
+1786,2AGPGAT161,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:1)
+1787,PA181abcpp,"Phosphatidate transport via ABC system (n-C18:1, periplasm)"
+1788,12DGR141tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:1)"
+1789,AMPTASEPG,Aminopeptidase (pro-gly)
+1790,ADSL1r,Adenylsuccinate lyase
+1791,PROGLYabcpp,L-Prolinylglycine (Pro-Gly) transport via ABC system (periplasm)
+1792,GTHRDabcpp,Reduced glutathione via ABC system (periplasm)
+1793,PGPP140pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C14:0)"
+1794,PGPP141pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C14:1)"
+1795,PGPP160pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C16:0)"
+1796,2AGPG140tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0) transporter via facilitated diffusion (periplasm)
+1797,PGPP180pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C18:0)"
+1798,2AGPG160tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0) transporter via facilitated diffusion (periplasm)
+1799,SERD_D,D-serine deaminase
+1800,CLPNH141pp,"Cardiolipin hydrolase (periplasm, n-C14:1)"
+1801,CLPNH160pp,"Cardiolipin hydrolase (periplasm, n-C16:0)"
+1802,CLPNH161pp,"Cardiolipin hydrolase (periplasm, n-C16:1)"
+1803,AICART,Phosphoribosylaminoimidazolecarboxamide formyltransferase
+1804,CLPNH181pp,"Cardiolipin hydrolase (periplasm, n-C18:1)"
+1805,D_LACt2pp,D-lactate transport via proton symport (periplasm)
+1806,PLIPA1E180pp,"Phospholipase A1 (phosphatidylethanolamine, n-C18:0) (periplasm)"
+1807,RIBtex,Ribose transport via diffusion (extracellular to periplasm)
+1808,FLVRx,Flavin reductase (NAD)
+1809,THMtex,Thiamine transport via diffusion (extracellular to periplasm)
+1810,XYLUtex,L-xylulose transport via diffusion (extracellular to periplasm)
+1811,PLIPA1G140pp,"Phospholipase A1 (phosphatidylglycerol, n-C14:0) (periplasm)"
+1812,PLIPA1G161pp,"Phospholipase A1 (phosphatidylglycerol, n-C16:1) (periplasm)"
+1813,CLPNS160pp,"Cardiolipin synthase (periplasmic, n-C16:0)"
+1814,CLPNS161pp,"Cardiolipin synthase (periplasmic, n-C16:1)"
+1815,EX_manglyc_e,2(alpha-D-Mannosyl)-D-glycerate exchange
+1816,ALLtex,Allose transport via diffusion (extracellular to periplasm)
+1817,PG160abcpp,"Phosphatidylglycerol transport via ABC system (n-C16:0, periplasm)"
+1818,FRUpts2pp,Fructose transport via PEP:Pyr PTS (f6p generating) (periplasm)
+1819,PGP140abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C14:0, periplasm)"
+1820,PAPA120pp,"Phosphatidate phosphatase (periplasmic, n-C12:0)"
+1821,PAPA140pp,"Phosphatidate phosphatase (periplasmic, n-C14:0)"
+1822,GGPTRCO,Gamma glutamyl putrescine oxidase
+1823,EX_metsox_R__L_e,L-methionine-R-sulfoxide exchange
+1824,PAPA141pp,"Phosphatidate phosphatase (periplasmic, n-C14:1)"
+1825,34dhpactex,Dihydroxyphenylacetaldehyde transport via diffusion (extracellular to periplasm)
+1826,PAPA160pp,"Phosphatidate phosphatase (periplasmic, n-C16:0)"
+1827,G6Pt6_2pp,Glucose-6-phosphate transport via phosphate antiport (periplasm)
+1828,PAPA161pp,"Phosphatidate phosphatase (periplasmic, n-C16:1)"
+1829,MALTHXtexi,Maltohexaose transport via diffusion (extracellular to periplasm) irreversible
+1830,12PPDStpp,"(S)-Propane-1,2-diol facilitated transport (periplasm)"
+1831,PAPA180pp,"Phosphatidate phosphatase (periplasmic, n-C18:0)"
+1832,PROtex,L-proline transport via diffusion (extracellular to periplasm)
+1833,HPYRI,Hydroxypyruvate isomerase
+1834,FE3HOXUtex,Fe(III)hydroxamate unloaded secretion
+1835,HYD1pp,Hydrogenase (ubiquinone-8: 2 protons) (periplasm)
+1836,EX_cl_e,Chloride exchange
+1837,FE3DHBZStonex,"Ferric 2,3-dihydroxybenzoylserine transport via ton system (extracellular)"
+1838,AACTOOR,Aminoacetone:oxygen oxidoreductase(deaminating)(flavin-containing)
+1839,H2tpp,Hydrogen transport diffusion (periplasm)
+1840,23DAPPAtex,"2,3-diaminopropionate transport via diffusion"
+1841,ECAP3pp,Enterobacterial common antigen polymerase (periplasm)
+1842,FEOXAMtonex,Ferroxamine transport via ton system (extracellular)
+1843,TPRDCOAS,Triphosphoribosyl-dephospho-CoA synthase
+1844,ACGAM1PPpp,N-acetyl-D-glucosamine 1-phosphatase (periplasm)
+1845,EX_dgmp_e,DGMP exchange
+1846,GAMptspp,D-glucosamine transport via PEP:Pyr PTS (periplasm)
+1847,GSNt2pp,Guanosine transport in via proton symport (periplasm)
+1848,EX_4hoxpacd_e,4-Hydroxyphenylacetaldehyde exchange
+1849,FMNRx,FMN reductase
+1850,EX_3hpppn_e,3-(3-hydroxy-phenyl)propionate exchange
+1851,EX_man6p_e,D-Mannose 6-phosphate exchange
+1852,GSNtex,Guanosine transport via diffusion (extracellular to periplasm)
+1853,SBTtex,D-sorbitol transport via diffusion (extracellular to periplasm)
+1854,FORtex,Formate transport via diffusion (extracellular to periplasm)
+1855,EX_tsul_e,Thiosulfate exchange
+1856,PHEt2rpp,L-phenylalanine reversible transport via proton symport (periplasm)
+1857,DHBS,"2,3-dihydroxybenzoate adenylate synthase"
+1858,THIORDXi,Hydrogen peroxide reductase (thioredoxin)
+1859,EX_n2o_e,Nitrous oxide exchange
+1860,PPPGO3,Protoporphyrinogen oxidase (anaerobic)
+1861,PFK,Phosphofructokinase
+1862,PDX5POi,Pyridoxine 5'-phosphate oxidase
+1863,PDX5PO2,Pyridoxine 5'-phosphate oxidase (anaerboic
+1864,MDDCP1pp,"Murein D,D-carboxypeptidase (murein5px4p) (periplasm)"
+1865,GUI2,Glucuronate isomerase (D-galacturonate)
+1866,OMBZLM,2-Octaprenyl-6-methoxy-benzoquinol methylase
+1867,PLIPA1A181pp,"Phospholipase A1 (phosphatidate, n-C18:1) (periplasm)"
+1868,PGM,Phosphoglycerate mutase
+1869,LPLIPAL2A141,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C14:1)"
+1870,HG2t3pp,Mercury (Hg+2) transport out via proton antiport (periplasm)
+1871,CYTBO3_4pp,Cytochrome oxidase bo3 (ubiquinol-8: 4 protons) (periplasm)
+1872,EX_maltttr_e,Maltotetraose exchange
+1873,GLYCK,Glycerate kinase
+1874,MLTG5,Maltodextrin glucosidase (maltoheptaose)
+1875,GPDDA3,Glycerophosphodiester phosphodiesterase (Glycerophosphoserine)
+1876,EAR141x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C14:1)
+1877,EAR181x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C18:1)
+1878,TPI,Triose-phosphate isomerase
+1879,EAR181y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C18:1)
+1880,G3PAT141,Glycerol-3-phosphate acyltransferase (C14:1)
+1881,2DOXG6PP,2 deoxyglucose 6 phosphatase
+1882,OXAMTC,Oxamate transcarbamoylase
+1883,UDCPPtppi,Undecaprenyl phosphate transport (cytoplasm to periplasm)
+1884,AGMH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl beta -1,4-N-acetylglucosaminidase"
+1885,G3PAT181,Glycerol-3-phosphate acyltransferase (C18:1)
+1886,DASYN140,CDP-diacylglycerol synthetase (n-C14:0)
+1887,MPTG,Murein polymerizing transglycosylase
+1888,DASYN180,CDP-diacylglycerol synthetase (n-C18:0)
+1889,MPTG2,Murein polymerizing transglycosylase 2 (three linked units)
+1890,DASYN141,CDP-diacylglycerol synthetase (n-C14:1)
+1891,RPI,Ribose-5-phosphate isomerase
+1892,MCTP1App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm)
+1893,MCTP2App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm)
+1894,CDAPPA160,CDP-Diacylglycerol pyrophostatase (n-C16:0)
+1895,CDAPPA141,CDP-Diacylglycerol pyrophostatase (n-C14:1)
+1896,MCTP1Bpp,Murein crosslinking transpeptidase 1B:(A2pm->A2pm) (periplasm)
+1897,PERD,Erythronate 4-phosphate (4per) dehydrogenase
+1898,MELIBt3ipp,Melibiose transport in via antiport (periplasm)
+1899,PGSA141,Phosphatidylglycerol synthase (n-C14:1)
+1900,EX_alaala_e,D-Alanyl-D-alanine exchange
+1901,EX_dtmp_e,DTMP exchange
+1902,5DOAN,5'-deoxyadenosine nuclosidase
+1903,DM_5drib_c,Sink needed to allow 5'-deoxyribose to leave system
+1904,EX_lipoate_e,Lipoate exchange
+1905,EX_pydx_e,Pyridoxal exchange
+1906,EX_g1p_e,D-Glucose 1-phosphate exchange
+1907,GLCtex_copy2,Glucose transport via diffusion (extracellular to periplasm)
+1908,NAt3pp,Sodium transport out via proton antiport (cytoplasm to periplasm)
+1909,MINOHPtexi,Myo-inositol phosphate transport via diffusion (extracellular to periplasm)
+1910,12PPDRtpp,"(R)-Propane-1,2-diol facilitated transport (periplasm)"
+1911,SFGTHi,S-Formylglutathione hydralase
+1912,PYDAMK,Pyridoxamine kinase
+1913,DHORDfum,Fumarate dependent DHORD
+1914,K2L4Aabcpp,KDO(2)-lipid IV A transport via ABC system (periplasm)
+1915,FACOAE120,Fatty-acid-CoA thioesterase (dodecanoate)
+1916,3OAR120,3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:0)
+1917,3HAD80,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0)
+1918,3HAD120,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:0)
+1919,DSBCGT,DsbC:glutathione thiotransferase
+1920,DSBGGT,DsbG:glutathione thiotransferase
+1921,EAR180x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C18:0)
+1922,AKGtex,Alpha-ketoglutarate transport via diffusion (extracellular to periplasm)
+1923,SO4t2pp,Sulfate transport in via proton symport (periplasm to cytoplasm)
+1924,EAR180y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C18:0)
+1925,AGPAT120,1-tetradecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C12:0)
+1926,DHNAOT4,"1,4-dihydroxy-2-naphthoate octaprenyltransferase"
+1927,AMPMS2,4-amino-2-methyl-5-phosphomethylpyrimidine synthetase
+1928,DM_oxam_c,Sink needed to allow oxamate to leave system
+1929,ALR4x,Aldose reductase (acetol)
+1930,PGPP120,Phosphatidylglycerol phosphate phosphatase (n-C14:0)
+1931,DAGK120,Diacylglycerol kinase (n-C12:0)
+1932,ALLTNtex,Allantoin transport via diffusion (extracellular to periplasm)
+1933,PSSA180,Phosphatidylserine syntase (n-C18:0)
+1934,ASNtex,L-asparagine transport via diffusion (extracellular to periplasm)
+1935,PSSA161,Phosphatidylserine syntase (n-C16:1)
+1936,PSSA141,Phosphatidylserine syntase (n-C14:1)
+1937,PSD160,Phosphatidylserine decarboxylase (n-C16:0)
+1938,PSD161,Phosphatidylserine decarboxylase (n-C16:1)
+1939,PSD180,Phosphatidylserine decarboxylase (n-C18:0)
+1940,COLIPAabcpp,Core oligosaccharide lipid A transport via ABC system (periplasm)
+1941,LPLIPAL1G141pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C14:1) (periplasm)"
+1942,LPLIPAL1G180pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C18:0) (periplasm)"
+1943,LPLIPAL1G181pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C18:1) (periplasm)"
+1944,ACONIs,Aconitate isomerase (spontaneous)
+1945,ACONTb,"Aconitase (half-reaction B, Isocitrate hydro-lyase)"
+1946,GLCP2,Glycogen phosphorylase
+1947,F6Pt6_2pp,Fructose-6-phosphate transport via phosphate antiport (periplasm)
+1948,PPALtpp,Propanal transport via channel (periplasm)
+1949,PLIPA2A140pp,"Phospholipase A2 (phosphatidate, n-C14:0) (periplasm)"
+1950,PLIPA2A141pp,"Phospholipase A2 (phosphatidate, n-C14:1) (periplasm)"
+1951,PLIPA2A180pp,"Phospholipase A2 (phosphatidate, n-C18:0) (periplasm)"
+1952,GAM6Pt6_2pp,D-Glucosamine 6-phosphate transport via phosphate antiport (periplasm)
+1953,PLIPA2E141pp,"Phospholipase A2 (phosphatidylethanolamine, n-C14:1) (periplasm)"
+1954,FE3HOXabcpp,Ferric-dicitrate transport via ABC system (periplasm)
+1955,PLIPA2E181pp,"Phospholipase A2 (phosphatidylethanolamine, n-C18:1) (periplasm)"
+1956,PLIPA2G140pp,"Phospholipase A2 (phosphatidylglycerol, n-C14:0) (periplasm)"
+1957,PPALtex,Propanal transport via diffusion (extracellular to periplasm)
+1958,CA2tex,Calcium (Ca+2) transport via diffusion (extracellular to periplasm)
+1959,CUtex,Copper (Cu+1) transport via diffusion (extracellular to periplasm)
+1960,3HAD161,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:1)
+1961,PLIPA2G160pp,"Phospholipase A2 (phosphatidylglycerol, n-C16:0) (periplasm)"
+1962,CU1Opp,Cuprous Oxidase (Cu+1)
+1963,PLIPA2G181pp,"Phospholipase A2 (phosphatidylglycerol, n-C18:1) (periplasm)"
+1964,SUCDi,Succinate dehydrogenase (irreversible)
+1965,FADRx2,FAD reductase
+1966,LPLIPAL1E141pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C14:1) (periplasm)"
+1967,LALDO2x,D-Lactaldehyde:NAD+ 1-oxidoreductase
+1968,12PPDRtex,"(R)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)"
+1969,LPLIPAL1E160pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C16:0) (periplasm)"
+1970,LPLIPAL1E180pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C18:0) (periplasm)"
+1971,ASNS1,Asparagine synthase (glutamine-hydrolysing)
+1972,EAR80y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0)
+1973,EAR120y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C12:0)
+1974,3OAR181,3-oxoacyl-[acyl-carrier-protein] reductase (n-C18:1)
+1975,3HAD121,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:1)
+1976,EAR121y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C12:1)
+1977,LPLIPAL1E181pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C18:1) (periplasm)"
+1978,LPLIPAL1G160pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C16:0) (periplasm)"
+1979,LPLIPAL1G161pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C16:1) (periplasm)"
+1980,GTHRDHpp,Glutathione hydralase (periplasmic)
+1981,EX_o2_e,O2 exchange
+1982,PROGLYtex,L-Prolinylglycine transport via diffusion (extracellular to periplasm)
+1983,EX_progly_e,L-Prolinylglycine exchange
+1984,MDDCP2pp,"Murein D,D-carboxypeptidase (murein5px4px4p) (periplasm)"
+1985,LPLIPAL1G120pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C12:0) (periplasm)"
+1986,PLIPA2E140pp,"Phospholipase A2 (phosphatidylethanolamine, n-C14:0) (periplasm)"
+1987,PLIPA2E160pp,"Phospholipase A2 (phosphatidylethanolamine, n-C16:0) (periplasm)"
+1988,PLIPA2A161pp,"Phospholipase A2 (phosphatidate, n-C16:1) (periplasm)"
+1989,PLIPA2A181pp,"Phospholipase A2 (phosphatidate, n-C18:1) (periplasm)"
+1990,F6Ptex,Fructose 6-phosphate transport via diffusion (extracellular to periplasm)
+1991,MDDCP3pp,"Murein D,D-carboxypeptidase (murein5p5p) (periplasm)"
+1992,EAR140x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C14:0)
+1993,EAR40y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C4:0)
+1994,GAMAN6Ptex,D-glucosamine 6-phosphate transport via diffusion (extracellular to periplasm)
+1995,EX_gal_bD_e,Beta D-Galactose exchange
+1996,3OAS181,3-oxoacyl-[acyl-carrier-protein] synthase (n-C18:1)
+1997,EAR161y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C16:1)
+1998,G3PAT140,Glycerol-3-phosphate acyltransferase (C14:0)
+1999,G3PAT160,Glycerol-3-phosphate acyltransferase (C16:0)
+2000,G3PAT161,Glycerol-3-phosphate acyltransferase (C16:1)
+2001,AGPAT160,1-hexadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:0)
+2002,AGPAT140,1-tetradecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C14:0)
+2003,PGSA160,Phosphatidylglycerol synthase (n-C16:0)
+2004,MLDCP2Bpp,"Murein L,D-carboxypeptidase (murein4p3p) (periplasm)"
+2005,3OAS140,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0)
+2006,3OAR140,3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:0)
+2007,CDAPPA140,CDP-Diacylglycerol pyrophostatase (n-C14:0)
+2008,MLDCP1App,"Murein L,D-carboxypeptidase (murein5px4p) (periplasm)"
+2009,EAR160y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C16:0)
+2010,3OAR160,3-oxoacyl-[acyl-carrier-protein] reductase (n-C16:0)
+2011,PDE4,"3',5'-cyclic-nucleotide phosphodiesterase"
+2012,PGSA161,Phosphatidylglycerol synthase (n-C16:1)
+2013,3HAD181,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C18:1)
+2014,PGPP160,Phosphatidylglycerol phosphate phosphatase (n-C16:0)
+2015,EAR100y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C10:0)
+2016,3OAR141,3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:1)
+2017,3OAR161,3-oxoacyl-[acyl-carrier-protein] reductase (n-C16:1)
+2018,3HAD141,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C14:1)
+2019,EAR121x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C12:1)
+2020,PGPP180,Phosphatidylglycerol phosphate phosphatase (n-C18:0)
+2021,PGPP161,Phosphatidylglycerol phosphate phosphatase (n-C16:1)
+2022,PGPP181,Phosphatidylglycerol phosphate phosphatase (n-C18:1)
+2023,PSD140,Phosphatidylserine decarboxylase (n-C14:0)
+2024,MICITDr,2-methylisocitrate dehydratase
+2025,CDAPPA180,CDP-Diacylglycerol pyrophostatase (n-C18:0)
+2026,AGM4PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide beta -1,4-N-acetylglucosaminidase"
+2027,NTP12,Nucleoside-triphosphatase (XTP)
+2028,PE141abcpp,"Phosphatidylethanolamine transport via ABC system (n-C14:1, periplasm)"
+2029,CDAPPA181,CDP-Diacylglycerol pyrophostatase (n-C18:1)
+2030,PGSA140,Phosphatidylglycerol synthase (n-C14:0)
+2031,LPLIPAL1A141pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C14:1) (periplasm)"
+2032,LPLIPAL1A180pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C18:0) (periplasm)"
+2033,LPLIPAL1E140pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C14:0) (periplasm)"
+2034,LPLIPAL1E161pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C16:1) (periplasm)"
+2035,LPLIPAL1G140pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C14:0) (periplasm)"
+2036,PE160abcpp,"Phosphatidylethanolamine transport via ABC system (n-C16:0, periplasm)"
+2037,PE161abcpp,"Phosphatidylethanolamine transport via ABC system (n-C16:1, periplasm)"
+2038,PSD141,Phosphatidylserine decarboxylase (n-C14:1)
+2039,PG140abcpp,"Phosphatidylglycerol transport via ABC system (n-C14:0, periplasm)"
+2040,PG141abcpp,"Phosphatidylglycerol transport via ABC system (n-C14:1, periplasm)"
+2041,ACONTa,"Aconitase (half-reaction A, Citrate hydro-lyase)"
+2042,MLDCP2App,"Murein L,D-carboxypeptidase (murein5p5p) (periplasm)"
+2043,12DGR140tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:0)"
+2044,PG180abcpp,"Phosphatidylglycerol transport via ABC system (n-C18:0, periplasm)"
+2045,12DGR160tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:0)"
+2046,PG181abcpp,"Phosphatidylglycerol transport via ABC system (n-C18:1, periplasm)"
+2047,AM4PA,Anhydrous-N-Acetylmuramyl-tetrapeptide amidase
+2048,PGP141abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C14:1, periplasm)"
+2049,PGP160abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C16:0, periplasm)"
+2050,12DGR180tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:0)"
+2051,PGPP120pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C14:0)"
+2052,PGPP181pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C18:1)"
+2053,CLPNH120pp,"Cardiolipin hydrolase (periplasm, n-C12:0)"
+2054,PGP180abcpp,"Phosphatidylglycerophosphate transport via ABC system (n-C18:0, periplasm)"
+2055,EX_dump_e,DUMP exchange
+2056,PAPA181pp,"Phosphatidate phosphatase (periplasmic, n-C18:1)"
+2057,PA140abcpp,"Phosphatidate transport via ABC system (n-C14:0, periplasm)"
+2058,CLPNH140pp,"Cardiolipin hydrolase (periplasm, n-C14:0)"
+2059,EX_12ppd__R_e,"(R)-Propane-1,2-diol exchange"
+2060,PGSA181,Phosphatidylglycerol synthase (n-C18:1)
+2061,PGPP140,Phosphatidylglycerol phosphate phosphatase (n-C14:0)
+2062,PGPP141,Phosphatidylglycerol phosphate phosphatase (n-C14:1)
+2063,MDDCP5pp,"Murein D,D-carboxypeptidase (murein5p3p) (periplasm)"
+2064,MLTGY3pp,Murein lytic transglycosylase (murein3p3p) (periplasm)
+2065,12DGR120tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C12:0)"
+2066,MDDCP4pp,"Murein D,D-carboxypeptidase (murein5p4p) (periplasm)"
+2067,CLPNS140pp,"Cardiolipin synthase (periplasmic, n-C14:0)"
+2068,CLPNS141pp,"Cardiolipin synthase (periplasmic, n-C14:1)"
+2069,G3PAT180,Glycerol-3-phosphate acyltransferase (C18:0)
+2070,EX_o2s_e,Superoxide anion exchange
+2071,PLIPA1G160pp,"Phospholipase A1 (phosphatidylglycerol, n-C16:0) (periplasm)"
+2072,PG120abcpp,"Phosphatidylglycerol transport via ABC system (n-C12:0, periplasm)"
+2073,EX_gal1p_e,Alpha-D-Galactose 1-phosphate exchange
+2074,PE140abcpp,"Phosphatidylethanolamine transport via ABC system (n-C14:0, periplasm)"
+2075,CFAS160E,"Cyclopropane fatty acid synthase (Phosphatidylethanolamine, n-C16:0)"
+2076,PLIPA1G141pp,"Phospholipase A1 (phosphatidylglycerol, n-C14:1) (periplasm)"
+2077,LPLIPAL2E160,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C16:0)"
+2078,LPLIPAL2G140,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C14:0)"
+2079,LPLIPAL2G160,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C16:0)"
+2080,CFAS180E,"Cyclopropane fatty acid synthase (Phosphatidylethanolamine, n-C18:0)"
+2081,EX_dcmp_e,DCMP exchange
+2082,CFAS180G,"Cyclopropane fatty acid synthase (Phosphatidylglycerol, n-C18:0)"
+2083,PAPA160,Phosphatidate phosphatase (n-C16:0)
+2084,2AGPE140tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:0) transporter via facilitated diffusion (periplasm)
+2085,2AGPE160tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:0) transporter via facilitated diffusion (periplasm)
+2086,2AGPE180tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:0) transporter via facilitated diffusion (periplasm)
+2087,PAPA180,Phosphatidate phosphatase (n-C18:0)
+2088,PAPA181,Phosphatidate phosphatase (n-C18:1)
+2089,2AGPE141tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1) transporter via facilitated diffusion (periplasm)
+2090,2AGPE161tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1) transporter via facilitated diffusion (periplasm)
+2091,EX_23ccmp_e,"2',3'-Cyclic CMP exchange"
+2092,2AGPA161tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C16:1) transporter via facilitated diffusion (periplasm)
+2093,2AGPA181tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C18:1) transporter via facilitated diffusion (periplasm)
+2094,2AGPG120tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0) transporter via facilitated diffusion (periplasm)
+2095,LPLIPAL2G120,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C12:0)"
+2096,PA141abcpp,"Phosphatidate transport via ABC system (n-C14:1, periplasm)"
+2097,PETNT161pp,Phosphoethanolamine transferase (c-C16:1)
+2098,PSSA160,Phosphatidylserine syntase (n-C16:0)
+2099,PSSA181,Phosphatidylserine syntase (n-C18:1)
+2100,DAGK140,Diacylglycerol kinase (n-C14:0)
+2101,DAGK160,Diacylglycerol kinase (n-C16:0)
+2102,DAGK141,Diacylglycerol kinase (n-C14:1)
+2103,DAGK161,Diacylglycerol kinase (n-C16:1)
+2104,AGPAT181,1-octadec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C18:1)
+2105,PA161abcpp,"Phosphatidate transport via ABC system (n-C16:1, periplasm)"
+2106,PA180abcpp,"Phosphatidate transport via ABC system (n-C18:0, periplasm)"
+2107,PGPP161pp,"Phosphatidylglycerol phosphate phosphatase (periplasm, n-C16:1)"
+2108,PE120abcpp,"Phosphatidylethanolamine transport via ABC system (n-C12:0, periplasm)"
+2109,MDDEP3pp,"Murein D,D-endopeptidase (murein5px4p) (periplasm)"
+2110,MDDEP4pp,"Murein D,D-endopeptidase (murein4px4px4p) (periplasm)"
+2111,PE180abcpp,"Phosphatidylethanolamine transport via ABC system (n-C18:0, periplasm)"
+2112,PAPA140,Phosphatidate phosphatase (n-C14:0)
+2113,MLTGY1pp,Murein lytic transglycosylase (murein4p4p) (periplasm)
+2114,EX_3cmp_e,3'-cmp exchange
+2115,CGLYtex,L-Cysteinylglycine transport via diffusion (extracellular to periplasm)
+2116,3HAD40,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C4:0)
+2117,PLIPA1E141pp,"Phospholipase A1 (phosphatidylethanolamine, n-C14:1) (periplasm)"
+2118,3OAS60,3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0)
+2119,3OAS160,3-oxoacyl-[acyl-carrier-protein] synthase (n-C16:0)
+2120,PAPA141,Phosphatidate phosphatase (n-C14:1)
+2121,PAPA161,Phosphatidate phosphatase (n-C16:1)
+2122,GTHOXtex,Glutathione (ox) transport via diffusion (extracellular to periplasm)
+2123,DSBAO1,DsbA protein reoxidation reaction (aerobic)
+2124,DSBAO2,DsbA protein reoxidation reaction (anaerobic)
+2125,DSBDR,DsbD reductase
+2126,TDSR1,Thiol:disulfide reductase (DsbC)
+2127,CGLYabcpp,L-Cysteinylglycine (Cys-Gly) transport via ABC system (periplasm)
+2128,PLIPA2A120pp,"Phospholipase A2 (phosphatidate, n-C12:0) (periplasm)"
+2129,PLIPA2A160pp,"Phospholipase A2 (phosphatidate, n-C16:0) (periplasm)"
+2130,CLPNH180pp,"Cardiolipin hydrolase (periplasm, n-C18:0)"
+2131,3OAR60,3-oxoacyl-[acyl-carrier-protein] reductase (n-C6:0)
+2132,3OAR80,3-oxoacyl-[acyl-carrier-protein] reductase (n-C8:0)
+2133,MLDCP3App,"Murein L,D-carboxypeptidase (murein5px3p) (periplasm)"
+2134,MLDCP1Bpp,"Murein L,D-carboxypeptidase (murein4p4p) (periplasm)"
+2135,2AGPE181tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C18:1) transporter via facilitated diffusion (periplasm)
+2136,2AGPA140tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C14:0) transporter via facilitated diffusion (periplasm)
+2137,LPLIPAL2E120,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C12:0)"
+2138,EAR100x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C10:0)
+2139,EAR120x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C12:0)
+2140,EAR160x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C16:0)
+2141,2AGPA160tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C16:0) transporter via facilitated diffusion (periplasm)
+2142,ATHRDHr,L-allo-threonine dehydrogenase
+2143,2AGPA180tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C18:0) transporter via facilitated diffusion (periplasm)
+2144,2AGPA141tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C14:1) transporter via facilitated diffusion (periplasm)
+2145,EAR140y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C14:0)
+2146,3OAS121,3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:1)
+2147,3OAS80,3-oxoacyl-[acyl-carrier-protein] synthase (n-C8:0)
+2148,3OAS100,3-oxoacyl-[acyl-carrier-protein] synthase (n-C10:0)
+2149,3OAS120,3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0)
+2150,LSERDHr,L-serine dehydrogenase
+2151,3OAR40,3-oxoacyl-[acyl-carrier-protein] reductase (n-C4:0)
+2152,3OAR100,3-oxoacyl-[acyl-carrier-protein] reductase (n-C10:0)
+2153,DSERDHr,D-serine dehydrogenase
+2154,3HAD60,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C6:0)
+2155,3HAD100,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C10:0)
+2156,3HAD140,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C14:0)
+2157,3HAD160,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C16:0)
+2158,EX_urate_e,Urate exchange
+2159,PSD120,Phosphatidylserine decarboxylase (n-C12:0)
+2160,AGPAT180,1-octadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C18:0)
+2161,AGPAT141,1-tetradec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C14:1)
+2162,PAPA120,Phosphatidate phosphatase (n-C12:0)
+2163,EX_skm_e,Shikimate exchange
+2164,EX_cpgn_un_e,Coprogen unloaded (no Fe(III)) exchange
+2165,MDDEP1pp,"Murein D,D-endopeptidase (murein4px4p) (periplasm)"
+2166,MDDEP2pp,"Murein D,D-endopeptidase (murein3px4p) (periplasm)"
+2167,AGPAT161,1-hexadec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:1)
+2168,DASYN120,CDP-diacylglycerol synthetase (n-C12:0)
+2169,EAR40x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C4:0)
+2170,EAR60y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C6:0)
+2171,MLDEP1pp,"Murein L,D-endopeptidase (murein3px3p) (periplasm)"
+2172,PSD181,Phosphatidylserine decarboxylase (n-C18:1)
+2173,DAGK180,Diacylglycerol kinase (n-C18:0)
+2174,DAGK181,Diacylglycerol kinase (n-C18:1)
+2175,MLDEP2pp,"Murein L,D-endopeptidase (murein5px3p) (periplasm)"
+2176,EX_ag_e,Silver exchange
+2177,MLTGY2pp,Murein lytic transglycosylase (murein4p3p) (periplasm)
+2178,PLIPA2E120pp,"Phospholipase A2 (phosphatidylethanolamine, n-C12:0) (periplasm)"
+2179,PLIPA2G141pp,"Phospholipase A2 (phosphatidylglycerol, n-C14:1) (periplasm)"
+2180,MLTGY4pp,Murein lytic transglycosylase (murein4px4p4p) (periplasm)
+2181,EAR60x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C6:0)
+2182,PLIPA2G161pp,"Phospholipase A2 (phosphatidylglycerol, n-C16:1) (periplasm)"
+2183,EX_cys__D_e,D-Cysteine exchange
+2184,LPLIPAL1A120pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C12:0) (periplasm)"
+2185,LPLIPAL1A140pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C14:0) (periplasm)"
+2186,EAR80x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C8:0)
+2187,PE181abcpp,"Phosphatidylethanolamine transport via ABC system (n-C18:1, periplasm)"
+2188,12DGR161tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:1)"
+2189,12DGR181tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:1)"
+2190,NTP11,Nucleoside-triphosphatase (dITP)
+2191,LPLIPAL1A181pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C18:1) (periplasm)"
+2192,LPLIPAL1E120pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C12:0) (periplasm)"
+2193,3OAR180,3-oxoacyl-[acyl-carrier-protein] reductase (n-C18:0)
+2194,G3PAT120,Glycerol-3-phosphate acyltransferase (C12:0)
+2195,PGSA120,Phosphatidylglycerol synthase (n-C12:0)
+2196,3OAS180,3-oxoacyl-[acyl-carrier-protein] synthase (n-C18:0)
+2197,3HAD180,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C18:0)
+2198,CDAPPA120,CDP-Diacylglycerol pyrophostatase (n-C12:0)
+2199,TDSR2,Thiol:disulfide reductase (DsbG)
+2200,EX_acser_e,O-Acetyl-L-serine exchange
+2201,GTHRDtex,Glutathione transport via diffusion (extracellular to periplasm)
+2202,GTHRDabc2pp,Glutathione export via ABC system (cytoplasm to periplasm)
+2203,OMMBLHX3,"2-Octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase (anaerobic)"
+2204,PSSA120,Phosphatidylserine syntase (n-C12:0)
+2205,UM4PL,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate-D-alanine ligase
+2206,2MAHMP,2-Methyl-4-amino-5-hydroxymethylpyrimidine diphosphatase
+2207,EX_cu_e,Cu+ exchange
+2208,ZN2tpp,Zinc transport in via permease (no H+)
+2209,NI2tpp,Nickel (+2) transport in via permease (no H+)
+2210,EX_arbtn_e,Aerobactin minus Fe3 exchange
+2211,COBALT2t3pp,Cobalt (Co+2) transport out via proton antiport (periplasm)
+2212,23DAPPAt2pp,"2,3-diaminopropionate transport in via proton symport"
+2213,NADHPO,NADH peroxidase
+2214,ACOAD7f,Acyl-CoA dehydrogenase (hexadecanoyl-CoA)
+2215,ACOAD8f,Acyl-CoA dehydrogenase (octadecanoyl-CoA)
+2216,PLIPA1A120pp,"Phospholipase A1 (phosphatidate, n-C12:0) (periplasm)"
+2217,ACOAD5f,Acyl-CoA dehydrogenase (dodecanoyl-CoA)
+2218,PLIPA1A140pp,"Phospholipase A1 (phosphatidate, n-C14:0) (periplasm)"
+2219,EX_dopa_e,Dopamine exchange
+2220,PLIPA1A141pp,"Phospholipase A1 (phosphatidate, n-C14:1) (periplasm)"
+2221,PLIPA1A160pp,"Phospholipase A1 (phosphatidate, n-C16:0) (periplasm)"
+2222,PLIPA1A161pp,"Phospholipase A1 (phosphatidate, n-C16:1) (periplasm)"
+2223,PLIPA1A180pp,"Phospholipase A1 (phosphatidate, n-C18:0) (periplasm)"
+2224,LPLIPAL2A120,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C12:0)"
+2225,CAt6pp,Calcium / sodium antiporter (1:1)
+2226,ACOAD3f,Acyl-CoA dehydrogenase (octanoyl-CoA)
+2227,ACOAD2f,Acyl-CoA dehydrogenase (hexanoyl-CoA)
+2228,ACOAD4f,Acyl-CoA dehydrogenase (decanoyl-CoA)
+2229,ACOAD6f,Acyl-CoA dehydrogenase (tetradecanoyl-CoA)
+2230,NADH16pp,NADH dehydrogenase (ubiquinone-8 & 3 protons) (periplasm)
+2231,NADH18pp,NADH dehydrogenase (demethylmenaquinone-8 & 3 protons) (periplasm)
+2232,EX_tartr__D_e,D-tartrate exchange
+2233,GLYBt2pp,Glycine betaine transport via proton symport (periplasm)
+2234,5DGLCNt2rpp,"5-Dehydro-D-gluconate transport via proton symport, reversible (periplasm)"
+2235,GALCTNt2pp,D-galactonate transport via proton symport (periplasm)
+2236,GALCTNLtex,L-galactonate transport via diffusion (extracellular to periplasm)
+2237,EX_galctn__L_e,L-Galactonate exchange
+2238,DSERt2pp,D-serine transport in via proton symport (periplasm)
+2239,EX_hom__L_e,L-Homoserine exchange
+2240,ALAt4pp,L-alanine transport in via sodium symport (periplasm)
+2241,LYSt3pp,L-lysine transport out via proton antiport (cytoplasm to periplasm)
+2242,KDUI,5-keto-4-deoxyuronate isomerase
+2243,EX_tungs_e,Tungstate exchange
+2244,CA2t3pp,Calcium (Ca+2) transport out via proton antiport (periplasm)
+2245,CTBTCAL2,Crotonobetaine-CoA Ligase
+2246,OBTFL,2-Oxobutanoate formate lyase
+2247,NADH17pp,NADH dehydrogenase (menaquinone-8 & 3 protons) (periplasm)
+2248,FA161ACPHi,Fatty-acyl-ACP hydrolase
+2249,BGLA1,6-phospho-beta-glucosidase
+2250,FA141ACPHi,Fatty-acyl-ACP hydrolase
+2251,THRt2pp,L-threonine efflux transport via proton antiport (periplasm)
+2252,ARGt3pp,L-arginine transport out via proton antiport (cytoplasm to periplasm)
+2253,FA160ACPHi,Fatty-acyl-ACP hydrolase
+2254,MALDtex,D-Malate transport via diffusion (extracellular to periplasm)
+2255,OROTtex,Orotate transport via diffusion (extracellular to periplasm)
+2256,EX_crn__D_e,D-carnitine exchange
+2257,GDPMNP,GDP-mannose phyrophosphatase
+2258,OPHHX3,2-Octaprenylphenol hydroxylase (anaerobic)
+2259,AMMQLT8,S-adenosylmethione:2-demthylmenaquinole methyltransferase (menaquinone 8)
+2260,FA120ACPHi,Fatty-acyl-ACP hydrolase
+2261,FA80ACPHi,Fatty-acyl-ACP hydrolase
+2262,FA140ACPHi,Fatty-acyl-ACP hydrolase
+2263,PPAt4pp,Na+/Propionate symporter (periplasm)
+2264,OROTt2_2pp,Orotate transport via proton symport (2 H) (periplasm)
+2265,MALDt2_2pp,D-Malate transport via proton symport (2 H) (periplasm)
+2266,FA100ACPHi,Fatty-acyl-ACP hydrolase
+2267,CRNDCAL2,D-Carnitine-CoA Ligase
+2268,5DGLCNtex,5-Dehydro-D-gluconate transport via diffusion (extracellular to periplasm)
+2269,EX_LalaDgluMdapDala_e,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate-D-alanine exchange"
+2270,EX_5dglcn_e,5-Dehydro-D-gluconate exchange
+2271,DTARTD,D(-)-tartrate dehydratase
+2272,CRNCAL2,Carnitine-CoA Ligase
+2273,CHLt2pp,Choline transport via proton symport (periplasm)
+2274,GLYt4pp,Glycine transport in via sodium symport (periplasm)
+2275,PLIPA2E161pp,"Phospholipase A2 (phosphatidylethanolamine, n-C16:1) (periplasm)"
+2276,PLIPA2E180pp,"Phospholipase A2 (phosphatidylethanolamine, n-C18:0) (periplasm)"
+2277,FRULYSE,Fructoselysine 3-epimerase
+2278,FRULYSt2pp,Fructoselysine transport via proton symport (periplasm)
+2279,EX_LalaDgluMdap_e,"L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate exchange"
+2280,EX_psclys_e,Psicoselysine exchange
+2281,TUNGStex,Tungstate transport via diffusion (extracellular to periplasm)
+2282,PLIPA2G120pp,"Phospholipase A2 (phosphatidylglycerol, n-C12:0) (periplasm)"
+2283,PLIPA2G180pp,"Phospholipase A2 (phosphatidylglycerol, n-C18:0) (periplasm)"
+2284,LPLIPAL1A161pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C16:1) (periplasm)"
+2285,LPLIPAL1A160pp,"Lysophospholipase L1 (2-acylglycerophosphotidate, n-C16:0) (periplasm)"
+2286,PSCLYSt2pp,Psicoselysine transport via proton symport (periplasm)
+2287,LYSt2pp,L-lysine transport in via proton symport (periplasm)
+2288,COBALT2tpp,Cobalt transport in via permease (no H+)
+2289,OXCDC,Oxalyl-CoA decarboxylase
+2290,LPLIPAL2A140,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C14:0)"
+2291,LPLIPAL2A160,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C16:0)"
+2292,LPLIPAL2A161,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C16:1)"
+2293,LPLIPAL2A180,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C18:0)"
+2294,GLYt2pp,Glycine transport in via proton symport (periplasm)
+2295,ALAt2pp,L-alanine transport in via proton symport (periplasm)
+2296,EX_anhgm_e,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramic acid exchange
+2297,BALAt2pp,Beta-alanine transport in via proton symport (periplasm)
+2298,DALAt2pp,D-alanine transport in via proton symport (periplasm)
+2299,FE2tpp,Iron (+2) transport in via permease (no H+)
+2300,LPLIPAL2A181,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C18:1)"
+2301,DM_aacald_c,Sink needed to allow aminoacetaldehyde to leave system
+2302,UM3PL,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+2303,MN2tpp,Manganese transport in via permease (no H+)
+2304,MG2tpp,Magnesium (+2) transport in via diffusion
+2305,5MTRtex,5-Methylthio-D-ribose transport via proton diffusion (extracellular to periplasm)
+2306,NI2t3pp,Nickle (Ni+2) transport out via proton antiport (periplasm)
+2307,PPAtex,Propionate transport via diffusion
+2308,GALCTNLt2pp,L-galactonate transport via proton symport (periplasm)
+2309,GALCTLO,L-galactonate oxidoreductase
+2310,THYMt3pp,Thymine transport out via proton antiport (periplasm)
+2311,CLt3_2pp,Chloride transport out via proton antiport (2:1) (periplasm)
+2312,EX_ppal_e,Propanal exchange
+2313,POR5,Pyruvate synthase
+2314,HACD8,"3-hydroxyacyl-CoA dehydrogenase (3-oxooctadecanoyl-CoA), peroxisomal"
+2315,CTECOAI8,3-cis-2-trans-enoyl-CoA isomerase
+2316,CTECOAI6,3-cis-2-trans-enoyl-CoA isomerase
+2317,MTHTHFSs,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran synthesis (spontaneous)"
+2318,SELGTHR,Selenate glutathione reductase
+2319,SELGTHR3,Selenate glutathione reductase III
+2320,EX_slnt_e,Selenite exchange
+2321,MALCOAMT,Malonyl-CoA methyltransferase
+2322,PSCLYStex,Psicoselysine transporter via diffusion (extracellular)
+2323,THYMtex,Thymine transport via diffusion (extracellular to periplasm)
+2324,CU2tpp,Copper transport in via permease (no H+)
+2325,FE2t3pp,Iron (Fe+2) transport out via proton antiport (periplasm)
+2326,MN2t3pp,Manganese (Mn+2) transport out via proton antiport (periplasm)
+2327,MG2t3_2pp,Magnesium (Mg+2) transport in/out via proton antiport (periplasm)
+2328,CD2tpp,Cadmium (+2) transport in via permease (no H+)
+2329,ETHAt2pp,Ethanolamine transport in via proton symport
+2330,FE3abcpp,Iron (III) transport via ABC system (periplasm to cytoplasm)
+2331,THRA,Threonine aldolase
+2332,OGMEACPS,3-Oxo-glutaryl-[ACP] methyl ester synthase
+2333,OGMEACPR,3-Oxo-glutaryl-[ACP] methyl ester reductase
+2334,OPMEACPS,3-Oxo-pimeloyl-[ACP] methyl ester synthase
+2335,LIPAabctex,Lipid A transport via ABC system (periplasm to extracellular)
+2336,DGUNC,Diguanylate cyclase
+2337,XYLK2,L-xylulokinase
+2338,GLDBRAN2,Glycogen debranching enzyme (bglycogen -> glycogen)
+2339,LALADGLUtex,L-alanyl-D-glutamate transport via diffusion (extracellular to periplasm)
+2340,S2FE2SR,SUF [2Fe-2S] regeneration
+2341,CDGUNPD,"3,5-cyclic-nucleotide phosphodiesterase"
+2342,ACACT8r,"Acetyl-CoA acyltransferase (hexadecanoyl-CoA), (r)"
+2343,LALALGLUtpp,L-alanyl-L-glutamate transport in via proton symport (periplasm)
+2344,CTECOAI7,3-cis-2-trans-enoyl-CoA isomerase
+2345,CLIPAabctex,Cold lipid A transport via ABC system (periplasm to extracellular)
+2346,3AMACHYD,3-aminoacrylate hydrolase
+2347,K2L4Aabctex,KDO(2)-lipid IV A transport via ABC system (periplasm to extracellular)
+2348,FDH4pp,Formate dehydrogenase (quinone-8) (periplasm)
+2349,FDH5pp,Formate Dehydrogenase (menaquinone-8) (periplasm)
+2350,ACPPAT140,Acyl-(acyl carrier protein):phosphate acyltransferase (C14:0)
+2351,APG3PAT140,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:0)
+2352,LDGUNPD,Linear diguanylate phosphodiesterase
+2353,MPTAT,Molybdopterin adenylyltransferase
+2354,APG3PAT141,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:1)
+2355,MOADSUx,"MoaD sulfuration (nadh, assumed)"
+2356,3HPPtex,3-hydroxypropionate transport via diffusion (extracellular to periplasm)
+2357,CMtpp,Chloramphenicol transport via TolC system
+2358,FUSAtpp,Fusidic acid transport via TolC system
+2359,APG3PAT181,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:1)
+2360,APH140,Acylphosphatase (C14:0)
+2361,APH160,Acylphosphatase (C16:0)
+2362,OPMEACPD,3-Oxo-pimeloyl-[ACP] methyl ester dehydratase
+2363,EPMEACPR,Enoylpimeloyl-[ACP] methyl ester reductase
+2364,RFAMPtex,Rifampin transport via diffusion (extracellular to periplasm)
+2365,MINCYCtex,Minocycline transport via diffusion (extracellular to periplasm)
+2366,AOXSr2,8-amino-7-oxononanoate synthase
+2367,MINCYCtpp,Minocycline transport via TolC system
+2368,MEOHtrpp,Methanol reversible transport via diffusion (periplasm)
+2369,EX_LalaDglu_e,L-alanine-D-glutamate exchange
+2370,SCYSDS,SUF Cysteine desulfuration
+2371,DOXRBCNtex,Doxorubicin transport via diffusion (extracellular to periplasm)
+2372,DOXRBCNtpp,Doxorubicin transport via TolC system
+2373,S2FE2SS,SUF [2Fe-2S] Synthesis
+2374,S4FE4SR,SUF [4Fe-4S] Reduction
+2375,CCGS,7-cyano-7-carbaguanine synthase
+2376,SELtex,Selenate transport via diffusion (extracellular to periplasm)
+2377,SELR,Selenate reductase
+2378,OGMEACPD,3-Oxo-glutaryl-[ACP] methyl ester dehydratase
+2379,EGMEACPR,Enoylglutaryl-[ACP] methyl ester reductase
+2380,OPMEACPR,3-Oxo-pimeloyl-[ACP] methyl ester reductase
+2381,PMEACPE,Pimeloyl-[ACP] methyl ester esterase
+2382,ETOHtrpp,Ethanol reversible transport via diffusion (periplasm)
+2383,REPHACCOAI,"Ring 1,2-epoxyphenylacetyl-CoA isomerase (oxepin-CoA forming)"
+2384,ACPPAT141,Acyl-(acyl carrier protein):phosphate acyltransferase (C14:1)
+2385,ACPPAT161,Acyl-(acyl carrier protein):phosphate acyltransferase (C16:1)
+2386,ACPPAT180,Acyl-(acyl carrier protein):phosphate acyltransferase (C18:0)
+2387,APG3PAT160,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:0)
+2388,APG3PAT161,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:1)
+2389,MEOHtex,Methanol transport via diffusion (extracellular to periplasm)
+2390,EX_5mtr_e,5-Methylthio-D-ribose exchange
+2391,APG3PAT180,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:0)
+2392,ICYSDS,ISC Cysteine desulfuration
+2393,MECDPDH5,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase"
+2394,CDGR,7-cyano-7-deazaguanine reductase
+2395,RNTR1c2,Ribonucleoside-triphosphate reductase (ATP) (flavodoxin)
+2396,RNTR2c2,Ribonucleoside-triphosphate reductase (GTP) (flavodoxin)
+2397,I4FE4SR,ISC [4Fe-4S] Reduction
+2398,S2FE2ST,SUF [2Fe-2S] Transfer
+2399,BMOCOS,Bis-molybdenum cofactor synthase
+2400,BWCOS,Tungsten bispterin cofactor synthase
+2401,RNTR3c2,Ribonucleoside-triphosphate reductase (CTP) (flavodoxin)
+2402,RNTR4c2,Ribonucleoside-triphosphate reductase (UTP) (flavodoxin)
+2403,BWCOGDS1,Tungsten bispterin guanine dinucleotide synthase (single GDP)
+2404,BWCOGDS2,Tungsten bispterin guanine dinucleotide synthase
+2405,FLDR2,Flavodoxin reductase (NADPH)
+2406,CDGS,7-deaza-7-carboxyguanine synthase
+2407,5MTRtpp,5-Methylthio-D-ribose transport via proton symport (periplasm)
+2408,TTRCYCtex,Tetracycline transport via diffusion (extracellular to periplasm)
+2409,DHNPTE,Dihydroneopterin epimerase
+2410,DHMPTR,Dihydromonapterin reductase
+2411,NOVBCNtpp,Novobiocin transport via TolC system
+2412,CMtex,Chloramphenicol transport via diffusion (extracellular to periplasm)
+2413,TTRCYCtpp,Tetracycline transport via TolC system
+2414,LALALGLUtex,L-alanyl-L-glutamate transport via diffusion (extracellular to periplasm)
+2415,CBMD,Carbamate deaminase
+2416,LALADGLUtpp,L-alanyl-D-glutamate transport in via proton symport (periplasm)
+2417,I2FE2SS,ISC [2Fe-2S] Synthesis
+2418,I2FE2ST,ISC [2Fe-2S] Transfer
+2419,FESR,Iron-sulfur cluster repair
+2420,OXCOAHDH,"Oxepin-CoA hydrolase/ 3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase (NADP+)"
+2421,DHACOAH,"2,3-dehydroadipyl-CoA hydratase"
+2422,I2FE2SS2,ISC [2Fe-2S] Synthesis II
+2423,MSAR,Malonic semialdehyde reductase
+2424,I4FE4ST,ISC [4Fe-4S] Transfer
+2425,S4FE4ST,SUF [4Fe-4S] Transfer
+2426,THFAT,Tetrahydrofolate aminomethyltransferase
+2427,FOMETRi,Aminomethyltransferase
+2428,SLNTtex,Selenite transport via diffusion (extracellular to periplasm)
+2429,S2FE2SS2,SUF [2Fe-2S] Synthesis II
+2430,BTS5,Biotin synthase
+2431,SELGTHR2,Selenate glutathione reductase II
+2432,EX_LalaLglu_e,L-alanine-L-glutamate exchange
+2433,GDPTPDP,Guanosine 3'-diphosphate 5'-triphosphate 3'-diphosphatase
+2434,LIPOS,Lipoate synthase
+2435,COLIPAKpp,Lipid A core kinase (periplasm)
+2436,ACPPAT120,Acyl-(acyl carrier protein):phosphate acyltransferase (C12:0)
+2437,3HPPtpp,3-hydroxypropionate transport via proton symport (periplasm)
+2438,MPTSS,Molybdopterin synthase sulfurylase
+2439,CPMPS,Cyclic pyranopterin monophosphate synthase
+2440,LIPOCT,Lipoyl(octanoyl) transferase
+2441,LIPATPT,Lipoate-ATP adenylate transferase
+2442,LIPAMPL,Lipoyl-adenylate protein ligase
+2443,ALDD19xr,"Aldehyde dehydrogenase (phenylacetaldehyde, NAD)"
+2444,MMM,Methylmalonyl-CoA mutase
+2445,MOGDS,Molybdopterin guanine dinucleotide synthase
+2446,CPH4S,"6-carboxy-5,6,7,8-tetrahydropterin synthase"
+2447,WCOS,Tungsten pterin cofactor synthase
+2448,RFAMPtpp,Rifampin transport via TolC system
+2449,SHCHCS3,"2-succinyl-6-hydroxy-2,4-cyclohexadiene 1-carboxylate synthase"
+2450,VPAMTr,Valine-pyruvate aminotransferase
+2451,ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular)
+2452,PYK4,Pyruvate kinase(4)
+2453,NADPHXD,NADPHX dehydratase
+2454,NADHHR,NADH hydratase
+2455,ECA4COLIPAabctex,Enterobacterial common antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular)
+2456,EX_ttrcyc_e,Tetracycline exchange
+2457,COLIPAPabctex,Core oligosaccharide lipid A diphosphate transport via ABC system (periplasm to extracellular)
+2458,NADPHXE,NADPHX epimerase
+2459,ALAtpp,L-alanine export via facilited diffusion
+2460,CH4tex,Methane Transport(extracellular via diffusion)
+2461,EX_mincyc_e,Minocycline exchange
+2462,TARTRDtex,D-tartrate transport via diffusion (extracellular to periplasm)
+2463,DM_4crsol_c,Sink needed to allow p-Cresol to leave system
+2464,3OXCOAT,3-oxoadipyl-CoA thiolase
+2465,BTNt2ipp,Biotin transport via proton symport (periplasm)
+2466,URACPAH,Peroxyureidoacrylate hydrolase
+2467,BTNtex,Biotin transport via diffusion (extracellular to periplasm)
+2468,DHBSZ3FEabcpp,23dhbsz3 Fe III transport via ABC system periplasm
+2469,FE3DHBZS3R,"Fe(III)-(2,3-dihydroxybenzoylserine)3 reductase via NADPH"
+2470,DXYLONtpp,D-xylonate reversible tranposrt (periplasm)
+2471,DXYLTD,D-xylonate dehydratase
+2472,2DDARAA,2-dehydro-3-deoxy-D-arabinonate Aldolase
+2473,2DGLCptspp,2-Deoxy-D-glucose transport via PEP:Pyr PTS (periplasm)
+2474,2DGULRGx,2-Dehydro-L-gulonate reductase to gluconate (NADH)
+2475,2DGULRGy,2-Dehydro-L-gulonate reductase to gluconate (NADPH)
+2476,AP4AS,Ap4A synthetase
+2477,ARBTptspp,Arbutin transport via PEP:Pyr PTS (periplasm)
+2478,ARBTtex,Arbutin transport via diffusion (extracellular to periplasm)
+2479,EX_arbt_e,Arbutin exchange
+2480,GNP,Phosphogluconate phosphatase
+2481,ALLTAMH2,Allantoate amidinohydrolase
+2482,UGCIAMH,Ureidoglycine aminohydrolase
+2483,DMSOtpp,Dimethyl sulfoxide transport via diffusion (periplasm)
+2484,POAACR,Peroxyaminoacrylate reductase
+2485,PYDXtex,Pyridoxal transport via diffusion (extracellular)
+2486,PYDXtpp,Pyridoxal import
+2487,SUCASPtpp,Succinate:aspartate antiporter (periplasm)
+2488,METGLCUR,1-O-Methyl-Beta-D-glucuronidase
+2489,ACOAD1fr,Acyl-CoA dehydrogenase (butanoyl-CoA)
+2490,23DOGULNt4pp,"Na+/ 2,3-Dioxo-L-gulonate symport (periplasm)"
+2491,FE3DCITexs,Dicitrate Fe(III) binding (spontaneous)
+2492,SUCMALtpp,Succinate:malate antiporter (periplasm)
+2493,PYDXNtex,Pyridoxine transport via diffusion (extracellular)
+2494,FEENTERES,Enterochelin Esterase (Fe containing)
+2495,PYDXNtpp,Pyridoxine import
+2496,FEENTERR4,Fe-enterobactin reduction via nadph
+2497,ACPPAT160,Acyl-(acyl carrier protein):phosphate acyltransferase (C16:0)
+2498,DXYLONtex,D-xylonate transport via diffusion (extracellular)
+2499,PYDAMtex,Pyridoxamine transport via diffusion (extracellular)
+2500,PYDAMtpp,Pyridoxamine import
+2501,PSURItex,Pseudouridine transport via diffusion (extracellular to periplasm)
+2502,ALR2x,Aldose reductase (methylglyoxal) (nadh)
+2503,OMPHHXy,2-octaprenyl-6-methoxyphenol hydroxylase (NADPH)
+2504,CHLt3pp,Choline transport via proton antiport (periplasm)
+2505,13PPDH2,"1,3-propanediol dehydrogenase"
+2506,TARTt2_3pp,D-tartrate transport via proton symport (3 H) (periplasm)
+2507,SUCTARTtpp,Succinate:D-tartrate antiporter (periplasm)
+2508,APCS,Aminopropylcadaverine synthase
+2509,CHTBSptspp,Chitobiose transport via PEP:Pyr PTS (periplasm)
+2510,GLYBt3pp,Glycine betaine transport via proton antiport (periplasm)
+2511,AI2tpp,Quorum signal AI-2 exporter
+2512,ACPPAT181,Acyl-(acyl carrier protein):phosphate acyltransferase (C18:1)
+2513,Ftpp,F- efflux transport
+2514,SQVOSI,Sulfoquinovose isomerase
+2515,6D6SPA,6-deoxy-6-sulfofructose-1-phosphate aldolase
+2516,CHTBStex,Chitobiose transport via diffusion (extracellular to periplasm)
+2517,TRPtipp,L-tryptophan transport out (periplasm)
+2518,TYRtipp,L-tyrosine transport out (periplasm)
+2519,ThDPAT,ThDP adenylyl transferase
+2520,GHBDHx,Gamma-hydroxybutyrate dehydrogenase (NADH)
+2521,DHPStr,"2,3-dihydroxypropane 1-sulfonate transporter"
+2522,SQtr,Sulfoquinovose transporter
+2523,DHPStex,"2,3-dihydroxypropane 1-sulfonate transport via diffusion"
+2524,APPLDHr,Aminopropanol dehydrogenase reversible
+2525,SPMDt3pp,Spermidine transport out via proton antiport (periplasm)
+2526,FMNtex,"FMN transport, outer membrane"
+2527,APH141,Acylphosphatase (C14:1)
+2528,EX_dxylnt_e,D-Xylonate exchange
+2529,AI2K,Autoinducer-2 kinase
+2530,PHEtipp,L-phenylalanine transport out (periplasm)
+2531,G2PP,Glycerol-2-phosphate phosphatase
+2532,MALt3pp,L-malate transport out via proton antiport (periplasm)
+2533,CITt3pp,Citrate transport out via proton antiport (periplasm)
+2534,APH161,Acylphosphatase (C16:1)
+2535,DHNPA2r,Dihydroneopterin aldolase reversible
+2536,QUIN2tpp,Quinate transport (periplasm)
+2537,GLYC2Pabcpp,Sn-Glycerol 2-phosphate transport via ABC system (periplasm)
+2538,CRNDtex,D-carnitine transport via diffusion (extracellular to periplasm)
+2539,SHGO,S-2-hydroxyglutarate oxidase
+2540,CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm
+2541,ACOXT,Acetyl-CoA:oxalate CoA-transferase
+2542,EX_mththf_e,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran exchange"
+2543,2HESR,2-hydroxyethyldisulfide reductase
+2544,CHOLID,7-?-hydroxysteroid dehydrogenase
+2545,CHOLATEtpp,Cholate transport via proton antiport
+2546,NADHXD,NADHX dehydratase
+2547,NADPHHR,NADPH hydratase
+2548,NADPHHS,NADPH hydratase
+2549,4ABZGLUH,P-aminobenzoyl-glutamate hydrolase
+2550,4ABZGLUtr,P-aminobenzoyl glutamate:H+ symporter
+2551,NADHHS,NADH hydratase
+2552,APH180,Acylphosphatase (C18:0)
+2553,NADHXE,NADHX epimerase
+2554,SELabcpp,Selenatenate transport via ABC system (periplasm)
+2555,PHDA,Phenylhydantoinase
+2556,TEO2M,Tellurite methyltransferase
+2557,PACOAT,Phenylacetyl-CoA thioesterase
+2558,CYSItpp,Cystine efflux transport
+2559,PYK2,Pyruvate kinase(2)
+2560,PYK3,Pyruvate kinase(3)
+2561,APH181,Acylphosphatase (C18:1)
+2562,DHPTDNR,Dihydropteridine reductase
+2563,DHPTDNRN,Dihydropteridine reductase (NADH)
+2564,GTHPi,Glutathione peridoxase
+2565,SEPHCHCS,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+2566,DHNCOAS,"1,4-dihydroxy-2-napthoyl-CoA synthase"
+2567,PCNO,Propanoyl-CoA:NADP+ 2-oxidoreductase
+2568,PYK6,RE2954
+2569,DHNCOAT,"1,4-dihydroxy-2-napthoyl-CoA thioesterase"
+2570,FADt,"FAD transporter, periplasm"
+2571,HPACOAT,Hydroxyphenylacetyl-CoA thioesterase
+2572,PUACGAMtr,"Transport of poly-?-1,6-N-acetyl-D-glucosamine (poly-?-1,6-N-acetyl-D-glucosamine synthase)"
+2573,DC6PDA,Chito-oligosaccharide mono-deacetylase
+2574,5DGLCNR,5-dehydro-D-gluconate reductase
+2575,PIt2rpp,Phosphate reversible transport via symport (periplasm)
+2576,FADtex,"FAD transport, outer membrane"
+2577,AI2abcpp,Autoinducer-2 ABC transporter
+2578,PAI2I,Phospho-AI-2 isomerase
+2579,4HBZt3pp,4-hydroxybenzoate transport out via antiporter
+2580,CURR,NADPH-dependent curcumin reductase
+2581,LKDRA,2-keto-3-deoxy-L-rhamnonate aldolase
+2582,LEUt2rpp,L-leucine reversible transport via proton symport (periplasm)
+2583,LCTStpp,Lactose transport via proton symport (periplasm)
+2584,ILEt3pp,L-isoleucine transport out via proton antiport (periplasm)
+2585,METNA,L-amino acid N-acyltransferase
+2586,METt3pp,L-methionine tranport out via proton antiport (periplasm)
+2587,FESD1s,"Iron-sulfur cluster damage (peroxide, spontaneous)"
+2588,GSNt3pp,Guanosine transport out via proton antiport (periplasm)
+2589,CLtipp,Chloride ion transport in via diffusion (periplasm)
+2590,5DKGR,5-keto-D-gluconate 5-reductase
+2591,XYHDL,?-D-xyloside xylohydrolase
+2592,2DGLCtex,2-Deoxy-D-glucose transport via diffusion (extracellular)
+2593,E4PP,Erythrose-4-phosphate phosphatase
+2594,PUACGAMS,"Poly-?-1,6-N-acetyl-D-glucosamine synthase"
+2595,PItpp,Phosphate export via facillated diffusion (periplasm)
+2596,RU5PP,Ribulose-5-Phosphate Phosphatase
+2597,EX_doxrbcn_e,Doxorubicin exchange
+2598,6D6SFK,6-deoxy-6-sulfofructose kinase
+2599,3SLAR,3-sulfolactaldehyde reductase
+2600,LEUt3pp,L-leucine transport out via proton antiport (periplasm)
+2601,INSt3pp,Inosine transport out via proton antiport (perisplasm)
+2602,INDOLEt2rpp,"Indole transport via proton symport, reversible (periplasm)"
+2603,SQtex,Sulphoquinovose transport via diffusion
+2604,ILEt2rpp,L-isoleucine reversible transport via proton symport (periplasm)
+2605,GLYtpp,Glycine transport via facillitated diffusion
+2606,EX_dhps_e,"2,3-Dihydroxypropane-1-sulfonate exchange"
+2607,MOX,Malate oxidase
+2608,URATEtex,Uric acid transport
+2609,EX_cs1_e,Cesium ion exchange
+2610,EX_fusa_e,Fusidic acid exchange
+2611,CBL1tonex,Cob(1)alamin transport via ton system (extermal)
+2612,CBItonex,Cobinamide transport via ton system (extermal)
+2613,ARHGDx,(R)-alpha-hydroxyglutarate dehydrogenase
+2614,CPL,Carbon-phosphorous lyase
+2615,EX_mepn_e,Methylphosphonic acid exchange
+2616,PSURItpp,Pseudouridine transport via permease
+2617,CYSTA,Cysteine transaminase
+2618,FE3DCITR5,Ferric-dicitrate reductase via nadph
+2619,CH4t2pp,Methane Transport(periplasm)
+2620,EX_cm_e,Chloramphenicol exchange
+2621,4HTHRA,4-hydroxy-L-threonine aldolase
+2622,EX_novbcn_e,Novobiocin exchange
+2623,I2FE2SR,ISC [2Fe-2S] regeneration
+2624,GAPP,Glyceraldehyde-3-phosphate phosphatase
+2625,TYRL,Tyrosine lyase
+2626,METGLCURt2pp,1-O-methyl-Beta-D-glucuronate transport via proton symport (periplasm)
+2627,METGLCURtex,1-O-methyl-Beta-D-glucuronate via diffusion (extracellular)
+2628,INOSTO,Myo-Inositol:oxygen oxidoreductase
+2629,THZPSN3,Thiazole phosphate synthesis
+2630,HPYRP,3-phosphohydroxypyruvate phosphatase
+2631,PSURIK,Pseudouridine kinase
+2632,FMNt,"FMN transporter, periplasm"
+2633,AI2tex,"Ai2 transport, outer membrane"
+2634,PAI2T,"3-hydroxy-2,4-pentadione 5-phosphate thiolase"
+2635,CUt2pp,Copper transport out via permease (no H+)
+2636,Ftex,Fluoride transport via diffusion
+2637,APG3PAT120,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C12:0)
+2638,CYSItex,L cystine transport via diffusion extracellular to periplasm
+2639,SERtpp,L-serine export via facilitated transport
+2640,QUINDHyi,Quinate dehydrogenase (NADP)
+2641,DHCURR,NADPH-dependent dihydrocurcumin reductase
+2642,RHMND,L-rhamnonate dehydratase
+2643,3HBZCT,3-hydroxybenzoyl-CoA thioesterase
+2644,CXSAMS,Carboxy-S-adenosyl-L-methionine synthase
+2645,EX_2dglc_e,2-Deoxy-D-glucose exchange
+2646,THRt2rpp,L-threonine reversible transport via proton symport (periplasm)
+2647,SERt2rpp,L-serine reversible transport via proton symport (periplasm)
+2648,DHGLYH,Dehydroglycine Hydratase
+2649,PNSPA,Purine Nucleoside Phorphoramidase
+2650,4HTHRK,4-Hydroxy-L-threonine kinase
+2651,ACOAD1f,Acyl-CoA dehydrogenase (butanoyl-CoA)
+2652,AMPNTAT,Aminoalkylphosphonate N-acetyltransferase
+2653,EX_sq_e,Sulphoquinovose exchange
+2654,APH120,Acylphosphatase (C12:0)
+2655,URATEtpp,Uric acid transporter
+2656,CS1tex,Cesium transport via diffusion
+2657,ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal)
+2658,SQGH,Sulfoquinovosidase
+2659,URAtpp,Uracil export via facillitated diffusion (periplasm)
+2660,ASPtpp,L-aspartate uptake via facillitated diffusion
+2661,FUMt1pp,Fumarate transport via diffusion in (periplasm)
+2662,SUCCt1pp,Succinate transport via diffusion in (periplasm)
+2663,QUINDH,Quinate dehydrogenase
+2664,PETNT181pp,Phosphoethanolamine transferase (c-C16:1)
+2665,ARMEPNS,?-D-ribose 1-methylphosphonate 5-triphosphate synthase
+2666,LCARSyi,"Lacaldehyde reductase (S-propane-1,2-diol forming)"
+2667,MOCDS,Molybdopterin cytidine dinucleotide synthase
+2668,BIOMASS_Ec_iML1515_core_75p37M,E. coli biomass objective function (iML1515) - core - with 75.37 GAM estimate
+2669,BIOMASS_Ec_iML1515_WT_75p37M,E. coli biomass objective function (iML1515) - WT - with 75.37 GAM estimate
+2670,RPNTPH,RPnTP hydrolase
+2671,PRCPD,"5-phospho-?-D-ribosyl 1,2-cyclic phosphate phosphodiesterase"
+2672,FUSAtex,Fusidic acid transport via diffusion (extracellular to periplasm)
+2673,MEPNtex,Methylphosphonic acid transport via diffusion (extracellular to periplasm)
+2674,UDPGPT,Undecaprenyl-phosphate glucose phosphotransferase
+2675,MEPNabcpp,Methylpshophonic acid abc transporter
+2676,OMMBLHXy,"2-Octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase (NADPHl)"
+2677,OPHHXy,2-Octaprenylphenol hydroxylase (NADPH)
+2678,PROD3,Proline dehydrogenase (q8)
+2679,NOVBCNtex,Novobiocin transport via diffusion (extracellular to periplasm)
+2680,F1PP,D-fructose 1-phosphate phosphatase
+2681,ACP1p,Acid phosphatase (FMN)
+2682,EX_4abzglu_e,4-aminobenzoyl-glutamate exchange
+2683,EX_rfamp_e,Rifampin exchange
+2684,3HPADHi,3-Hydroxypropanal Dehydrogenase
+2685,4ABZGLUtex,P-aminobenzoyl glutamate transport via diffusion (extracellular to periplasm)
+2686,QUIN2tex,Quinate transport via diffusion (extracellular to periplasm)
+2687,2HPTCOAT,"2-hydroxycyclohepta-1,4,6-triene-1-carboxyl-CoA thioesterase"
+2688,EX_metglcur_e,1-O-methyl-Beta-D-glucuronate exchange
+2689,EX_quin_e,Quinate exchange
+2690,MC6PH,Monoacetylchitobiose-6-phosphate hydrolase
+2691,FORCT,Formyl-CoA Transferase
+2692,SLNTabcpp,Selenite ABC transporter (periplasm)
+2693,VALt2rpp,L-valine reversible transport via proton symport (periplasm)
+2694,DHPTDCs2,"4,5-dihydroxy-2,3-pentanedione cyclization (spontaneous)"
+2695,VALt3pp,L-valine transport out via proton antiport (periplasm)
+2696,MN2tipp,Manganese transport in via permease (no H+)
+2697,EX_3hpp_e,3-Hydroxypropanoate exchange
+2698,PACCOAE,"Ring 1,2-phenylacetyl-CoA epoxidase (NADPH)"
+2699,OXDHCOAT,"3-oxo-5,6-dehydrosuberyl-CoA thiolase"
+2700,HADPCOADH3,3-hydroxyadipyl-CoA dehydrogenase (NAD+)
+2701,O16A4COLIPAabctex,O16 antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular)
+2702,COLIPAabctex,Core oligosaccharide lipid A transport via ABC system (periplasm to extracellular)
+2703,ENLIPAabctex,Phosphoethanolamine lipid A transport via ABC system (periplasm to extracellular)
+2704,DM_mththf_c,"Sink needed to allow (2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran to leave system"
+2705,PYROX,Pyrimidine oxygenase
+2706,BMOGDS1,Bis-molybdopterin guanine dinucleotide synthase (single GDP)
+2707,MPTS,Molybdopterin synthase
+2708,MOCOS,Molybdenum cofactor synthase
+2709,BMOGDS2,Bis-molybdopterin guanine dinucleotide synthase
+2710,FESD2s,"Iron-sulfur cluster damage (nitrous oxide, spontaneous)"
+2711,OCTNLL,Octanoate non-lipoylated apo domain ligase

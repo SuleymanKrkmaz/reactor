@@ -1,5 +1,5 @@
 #**********************************************************************************
-# Copyright (c) 2023 Process Systems Engineering (AVT.SVT), RWTH Aachen University
+# Copyright (c) 2024 Process Systems Engineering (AVT.SVT), RWTH Aachen University
 #
 # This program and the accompanying materials are made available under the
 # terms of the Eclipse Public License 2.0 which is available at
@@ -12,27 +12,26 @@
 #
 #*********************************************************************************
 
-
 '''
 @file: main_optknock
-@author: Marc-Daniel Stumm, Anita Lisa Ziegler, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
+@author: Anita Lisa Ziegler, Marc-Daniel Stumm, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
 @description: File responsible for running the Optknock framework (Burgard et al., 2003, 10.1002/bit.10803)
 '''
 import sys
 # enable imports beyond top-level
 sys.path.append('..')
 
-import OptKnock.optknock_constructor as optimization_problem_constructor
+import optknock_constructor as optimization_problem_constructor
 from Postprocessing import postprocessing
 import pyomo.environ as pe
 import os
+# Optimization problem construction
 # Inputs:
 # 1) network_name :Name of metabolic network of interest
 # Note that by default, the metabolic network during preprocessing uses network reduction in the form of graph clustering to improve convergence.
 # If unwanted, the user needs to comment out the line starting with "import OptKnock.optknock_constructor_with_network_reduction ..." 
 # and create the input files using the preprocessing without the network_reduction suffix
 # currently supports:
-# - "illustrative_problem": small example network highlighting the need for simultaneous process and strain optimization through
 #   exploiting the overflow metabolism
 # - "e_coli_core": E.coli core network(DOI: 10.1128/ecosalplus.10.2.1 )
 # - "iML1515": at the time of writing this file, the most extensive E.coli MG1655 metabolic network available (PMID: 29020004)
@@ -51,8 +50,7 @@ target_chem = "EX_ac_e"
 substrate = "EX_glc__D_e_reverse"
 
 optknock = optimization_problem_constructor.construct_optknock(network_name=network_name,
-                                                                   target_chemical=target_chem, substrate_name=substrate,
-                                                                    num_knockouts=2)
+                                                                   target_chemical=target_chem, substrate_name=substrate, num_knockouts=2)
 
 # check for an output folder. If none exists, create one
 if not os.path.exists('output'):

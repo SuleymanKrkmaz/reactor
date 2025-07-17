@@ -1,5 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
+*.pyc
 *.py[cod]
 *$py.class
 
@@ -118,3 +119,5 @@ dmypy.json
 /01_OptKnock/output/
 /02_SimulKnock/output/
 /03_Sequential_approach/output/
+04_SimulKnockReactor/output/
+05_SimulKnockReactor_Seq_Approach/output/

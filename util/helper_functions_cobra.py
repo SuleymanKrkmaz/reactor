@@ -1,5 +1,5 @@
 #**********************************************************************************
-# Copyright (c) 2023 Process Systems Engineering (AVT.SVT), RWTH Aachen University
+# Copyright (c) 2024 Process Systems Engineering (AVT.SVT), RWTH Aachen University
 #
 # This program and the accompanying materials are made available under the
 # terms of the Eclipse Public License 2.0 which is available at
@@ -14,7 +14,7 @@
 
 '''
 @file: helper_functions_cobra.py
-@author: Marc-Daniel Stumm, Anita Lisa Ziegler, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
+@author: Anita Lisa Ziegler, Marc-Daniel Stumm, Tim Prömper, Luis Schrade, Ilias Ouzlim, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
 @description: 
 This file contains functions for interacting with metabolic networks from the cobrapy package. Examples are functions returning all indices containing a certain reaction name.
 The contents are used during the transformation of the 

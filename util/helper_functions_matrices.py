@@ -1,5 +1,5 @@
 #**********************************************************************************
-# Copyright (c) 2023 Process Systems Engineering (AVT.SVT), RWTH Aachen University
+# Copyright (c) 2024 Process Systems Engineering (AVT.SVT), RWTH Aachen University
 #
 # This program and the accompanying materials are made available under the
 # terms of the Eclipse Public License 2.0 which is available at
@@ -14,7 +14,7 @@
 
 '''
 @file: helper_functions_matrices.py
-@author: Marc-Daniel Stumm, Anita Lisa Ziegler, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
+@author: Anita Lisa Ziegler, Marc-Daniel Stumm, Tim Prömper, Luis Schrade, Ilias Ouzlim, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
 @description: 
 This file contains the function for constructing the mapping matrix B, the function for finding the nonzero entries in a matrix for each row
 and the function for finding the correct index shift

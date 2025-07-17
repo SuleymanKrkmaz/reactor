@@ -35,9 +35,9 @@
 33,ASPTA,Aspartate transaminase
 34,ACP1_FMN,Acid phosphatase (FMN)
 35,RBFSb,Riboflavin synthase
-36,NDP3,Nucleoside diphosphatase  GDP
+36,NDP3,Nucleoside diphosphatase  GDP 
 37,CDPPH,CDP phosphohydrolase
-38,NDP7,Nucleoside diphosphatase  UDP
+38,NDP7,Nucleoside diphosphatase  UDP 
 39,FBP,Fructose-bisphosphatase
 40,EX_pi_e,Phosphate exchange
 41,GLGC,Glucose-1-phosphate adenylyltransferase
@@ -146,7 +146,7 @@
 144,EX_thym_e,Thymine exchange
 145,EX_xtsn_e,Xanthosine exchange
 146,NTPP1,Nucleoside triphosphate pyrophosphorylase (dgtp)
-147,URIK1,Uridine kinase  ATPUridine
+147,URIK1,Uridine kinase  ATPUridine 
 148,URIK2,Uridine kinase (GTP:Uridine)
 149,NTPP2,Nucleoside triphosphate pyrophosphorylase (gtp)
 150,PGL,6-phosphogluconolactonase
@@ -790,7 +790,7 @@
 788,EX_arbtn_fe3_e,Aerobactin exchange
 789,UDCPDP,Undecaprenyl-diphosphatase
 790,EX_cpgn_e,Coprogen exchange
-791,EX_ch4_e,EX ch4 LPAREN e RPAREN
+791,EX_ch4_e,EX ch4 LPAREN e RPAREN 
 792,FEENTERabcpp,Fe-enterobactin transport via ABC system (periplasm)
 793,EX_adocbl_e,Adenosylcobalamin exchange
 794,FECRMabcpp,Ferrichrome transport via ABC system (periplasm)
@@ -2539,7 +2539,7 @@
 2537,GLYC2Pabcpp,Sn-Glycerol 2-phosphate transport via ABC system (periplasm)
 2538,CRNDtex,D-carnitine transport via diffusion (extracellular to periplasm)
 2539,SHGO,S-2-hydroxyglutarate oxidase
-2540,CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm
+2540,CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm 
 2541,ACOXT,Acetyl-CoA:oxalate CoA-transferase
 2542,EX_mththf_e,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran exchange"
 2543,2HESR,2-hydroxyethyldisulfide reductase
@@ -2637,7 +2637,7 @@
 2635,CUt2pp,Copper transport out via permease (no H+)
 2636,Ftex,Fluoride transport via diffusion
 2637,APG3PAT120,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C12:0)
-2638,CYSItex,L cystine transport via diffusion extracellular to periplasm
+2638,CYSItex,L cystine transport via diffusion extracellular to periplasm 
 2639,SERtpp,L-serine export via facilitated transport
 2640,QUINDHyi,Quinate dehydrogenase (NADP)
 2641,DHCURR,NADPH-dependent dihydrocurcumin reductase

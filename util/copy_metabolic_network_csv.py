@@ -1,5 +1,5 @@
 #**********************************************************************************
-# Copyright (c) 2023 Process Systems Engineering (AVT.SVT), RWTH Aachen University
+# Copyright (c) 2024 Process Systems Engineering (AVT.SVT), RWTH Aachen University
 #
 # This program and the accompanying materials are made available under the
 # terms of the Eclipse Public License 2.0 which is available at
@@ -14,7 +14,7 @@
 
 '''
 @file: copy_metabolic_network_csv
-@author: Marc-Daniel Stumm, Anita Lisa Ziegler, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
+@author: Anita Lisa Ziegler, Marc-Daniel Stumm, Tim Prömper, Luis Schrade, Ilias Ouzlim, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
 @description: File contains a function that compares the date of the current contents of the destination folder with
 the source folder and copies the files if the source folder has newer versions
 Uses time, os and shutil

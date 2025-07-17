@@ -1,5 +1,5 @@
 #**********************************************************************************
-# Copyright (c) 2023 Process Systems Engineering (AVT.SVT), RWTH Aachen University
+# Copyright (c) 2024 Process Systems Engineering (AVT.SVT), RWTH Aachen University
 #
 # This program and the accompanying materials are made available under the
 # terms of the Eclipse Public License 2.0 which is available at
@@ -14,7 +14,7 @@
 
 """
 @file: read_metabolic_network_parameters.py
-@author: Marc-Daniel Stumm, Anita Lisa Ziegler, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
+@author: Anita Lisa Ziegler, Marc-Daniel Stumm, Tim Prömper, Luis Schrade, Ilias Ouzlim, Clemens Kortmann, Ashutosh Manchanda, Alexander Mitsos
 @description: File handling the preprocessing of all metabolic network related parameters, such as the stoichiometric matrix, the set of reactions that are not targettable, etc.
 The parameters for the metabolic network are read from csv files
 NOTE: all functions with prefix "_" are not meant to be called from outside this file
@@ -308,6 +308,8 @@ def preprocessing_metabolic_network_indices_parameters(src_dir,target_chem,subst
     idx_bm_forward = idx_important[0]
     idx_glc_backwards = idx_important[1] #Default of glucose as substrate
     idx_o2_backwards = idx_important[2]
+    idx_he_forward = idx_important[3]     
+    idx_he_backwards = idx_important[4]
 
 
     # Get index of target chemical
@@ -318,10 +320,133 @@ def preprocessing_metabolic_network_indices_parameters(src_dir,target_chem,subst
 
     idx_target_chem_forward = DF_ex_chem.loc[target_chem, 'Reaction index']
     idx_substrate_backwards = DF_ex_chem.loc[substrate_name, 'Reaction index']
+    idx_ammonia_forward = DF_ex_chem.loc['EX_nh4_e', 'Reaction index']
     # Convert to int
     idx_target_chem_forward = int(idx_target_chem_forward)
     idx_substrate_backwards = int(idx_substrate_backwards)
-    return idx_bm_forward, idx_glc_backwards, idx_substrate_backwards, idx_o2_backwards, idx_target_chem_forward
+    idx_ammonia_forward = int(idx_ammonia_forward)
+    return idx_bm_forward, idx_glc_backwards, idx_substrate_backwards, idx_o2_backwards, idx_target_chem_forward, idx_he_forward, idx_he_backwards, idx_ammonia_forward
+
+
+### FOR WEAK PH CALCULATIONS ###
+#def preprocessing_metabolic_network_indices_parameters(src_dir,target_chem,substrate_name):
+#    # Function for reading the metabolic network parameters that are indices or cardinalities of sets from the corresponding csv files
+#    # Input:
+#    # src_dir - string containing the folder where the csv files are
+#    # target_chem - id of target chemical to find correct index
+#    # substrate_name - id of substrate to find correct index
+#    # Outputs:
+#    # idx_important - indices of biomass reaction, the target chemical and the glucose and oxygen reaction TODO: Change preprocessing to more easily switch between target chemicals by importing all target chemicals(?)
+#
+#    #
+#    # If you want to add more exchange-metabolites, add their reaction ID to idx_important.xls . Then add them in this function similiar to existing metabolites.
+#    # After that the index can be called in simulknock_construction 
+#    #
+#
+#    # Read metabolic network parameters for important indices from csv files and return pandas dataframe containing the indices
+#    # Input: string to csv file location; Output: pandas dataframes containing the indices
+#    [DF_idx_important, DF_ex_chem] = _read_metabolic_network_index_parameters_from_csv(src_dir)
+#
+#    # Converts pandas dataframes into 1D numpy arrays
+#    # Flatten due to being originally  1D sets
+#    # Ensure that all entries are integer
+#    idx_important = _convert_panda_to_numpy(DF_idx_important).flatten()
+#    idx_important = idx_important.astype(int)
+#    # Uncluster the important indices
+#    idx_bm_forward = idx_important[0]
+#    idx_glc_backwards = idx_important[1] #Default of glucose as substrate
+#    idx_o2_backwards = idx_important[2]
+#    idx_h_e_forward = idx_important[3]
+#    idx_h_e_backwards = idx_important[4]
+#    idx_ac_forward = idx_important[5]
+#    idx_ac_backwards = idx_important[6]
+#    idx_acald_forward = idx_important[7]
+#    idx_acald_backwards = idx_important[8]
+#    idx_akg_forward = idx_important[9]
+#    idx_akg_backwards = idx_important[10]
+#    idx_co2_forward = idx_important[11]
+#    idx_co2_backwards = idx_important[12]
+#    idx_etoh_forward = idx_important[13]
+#    idx_etoh_backwards = idx_important[14]
+#    idx_for_forward = idx_important[15]
+#    idx_for_backwards = idx_important[16]
+#    idx_fru_forward = idx_important[17]
+#    idx_fru_backwards = idx_important[18]
+#    idx_fum_forward = idx_important[19]
+#    idx_fum_backwards = idx_important[20]
+#    idx_gln_forward = idx_important[21]
+#    idx_gln_backwards = idx_important[22]
+#    idx_glu_forward = idx_important[23]
+#    idx_glu_backwards = idx_important[24]
+#    idx_h2o_forward = idx_important[25]
+#    idx_h2o_backwards = idx_important[26]
+#    idx_lac_forward = idx_important[27]
+#    idx_lac_backwards = idx_important[28]
+#    idx_mal_forward = idx_important[29]
+#    idx_mal_backwards = idx_important[30]
+#    idx_nh4_forward = idx_important[31]
+#    idx_nh4_backwards = idx_important[32]
+#    idx_pi_forward = idx_important[33]
+#    idx_pi_backwards = idx_important[34]
+#    idx_pyr_forward = idx_important[35]
+#    idx_pyr_backwards = idx_important[36]
+#    idx_succ_forward = idx_important[37]
+#    idx_succ_backwards = idx_important[38]
+#
+#
+#    # Get index of target chemical
+#    # First get list of all possible target chemicals from dataframe for clear error handling
+#    ex_react = list(DF_ex_chem.index.values)
+#    # Check that input target_chemi is in possible options, necessary as pandas error is not immediately clear
+#    assert target_chem in ex_react, f"Could not find '{target_chem}' as possible secretion reaction, list of possible target chemicals contains {ex_react}"
+#
+#    idx_target_chem_forward = DF_ex_chem.loc[target_chem, 'Reaction index']
+#    idx_substrate_uptake = DF_ex_chem.loc[substrate_name, 'Reaction index']
+#    # Convert to int
+#    idx_target_chem_forward = int(idx_target_chem_forward)
+#    idx_substrate_uptake = int(idx_substrate_uptake)
+#    idx_o2_backwards = int(idx_o2_backwards)
+#    idx_h_e_forward = int(idx_h_e_forward)
+#    idx_h_e_backwards = int(idx_h_e_backwards)
+#    idx_ac_forward = int(idx_ac_forward)
+#    idx_ac_backwards = int(idx_ac_backwards)
+#    idx_acald_forward = int(idx_acald_forward)
+#    idx_acald_backwards = int(idx_acald_backwards)
+#    idx_akg_forward = int(idx_akg_forward)
+#    idx_akg_backwards = int(idx_akg_backwards)
+#    idx_co2_forward = int(idx_co2_forward)
+#    idx_co2_backwards = int(idx_co2_backwards)
+#    idx_etoh_forward = int(idx_etoh_forward)
+#    idx_etoh_backwards = int(idx_etoh_backwards)
+#    idx_for_forward = int(idx_for_forward)
+#    idx_for_backwards = int(idx_for_backwards)
+#    idx_fru_forward = int(idx_fru_forward)
+#    idx_fru_backwards = int(idx_fru_backwards)
+#    idx_fum_forward = int(idx_fum_forward)
+#    idx_fum_backwards = int(idx_fum_backwards)
+#    idx_gln_forward = int(idx_gln_forward)
+#    idx_gln_backwards = int(idx_gln_backwards)
+#    idx_glu_forward = int(idx_glu_forward)
+#    idx_glu_backwards = int(idx_glu_backwards)
+#    idx_h2o_forward = int(idx_h2o_forward)
+#    idx_h2o_backwards = int(idx_h2o_backwards)
+#    idx_lac_forward = int(idx_lac_forward)
+#    idx_lac_backwards = int(idx_lac_backwards)
+#    idx_mal_forward = int(idx_mal_forward)
+#    idx_mal_backwards = int(idx_mal_backwards)
+#    idx_nh4_forward = int(idx_nh4_forward)
+#    idx_nh4_backwards = int(idx_nh4_backwards)
+#    idx_pi_forward = int(idx_pi_forward)
+#    idx_pi_backwards = int(idx_pi_backwards)
+#    idx_pyr_forward = int(idx_pyr_forward)
+#    idx_pyr_backwards = int(idx_pyr_backwards)
+#    idx_succ_forward = int(idx_succ_forward)
+#    idx_succ_backwards = int(idx_succ_backwards)
+#    return (idx_bm_forward, idx_glc_backwards, idx_substrate_uptake, idx_o2_backwards, idx_target_chem_forward, idx_h_e_forward, idx_h_e_backwards, idx_ac_forward, idx_ac_backwards, idx_akg_forward, idx_akg_backwards, 
+#            idx_co2_forward, idx_co2_backwards, idx_for_forward, idx_for_backwards, idx_fum_forward, idx_fum_backwards, idx_gln_forward, idx_gln_backwards, idx_glu_forward, idx_glu_backwards, idx_lac_forward, idx_lac_backwards, idx_mal_forward,
+#            idx_mal_backwards, idx_nh4_forward, idx_nh4_backwards, idx_pi_forward, idx_pi_backwards, idx_pyr_forward, idx_pyr_backwards, idx_succ_forward, idx_succ_backwards)
+
+
 
 
 def preprocessing_metabolic_cardinality_parameters(src_dir):
@@ -377,4 +502,28 @@ def print_metabolic_network_information(src_dir):
     content = file.read()
     print(content)
     file.close()
+
+
+def create_ko_array(length, zero_indices):
+    """
+    Create a 1D numpy array that represents the knockout vector y
+
+    Parameters:
+    - length (int): The number of values in the array.
+    - zero_indices (list of int): Indices where the array should have a value of 0.
+
+    """
+    # Initialize the array with ones
+    array = np.ones(length)
+    
+    # Set the specified indices to 0
+    for index in zero_indices:
+        if 0 <= index < length:
+            array[index] = 0
+        else:
+            print(f"Warning: Index {index} is out of bounds for array of length {length}")
+
+    return array
+
+
 

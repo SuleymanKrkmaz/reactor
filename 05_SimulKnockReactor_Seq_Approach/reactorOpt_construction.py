@@ -13,10 +13,11 @@
 #*********************************************************************************
 
 '''
-@file: simulknock_reactor_construction
+@file: reactorOpt_construction
 @author: Anita Lisa Ziegler, Marc-Daniel Stumm, Tim Prömper, Clemens Kortmann, Luis Schrade, Ilias Ouzlim, Alexander Mitsos
-@description: File responsible for constructing the optimization problem for the process optimization.
+@description: File responsible for constructing the optimization problem for the bioreactor optimization.
 Done by reading the necessary network parameters from csv files during the preprocessing, then constructing optimization problem from smaller blocks such as the constraints associated with the metabolic network, the knockouts etc.
+NOTE: The variable simulknock_optimization_problem.Substrate_feed is the substrate concentration in the feed in g/L; The feed rate has to be limited by an upper bound artificially, as it will be at the upper bound anyways. For a different substrate concentration in the feed, the upper bound has to be adapted by the user.
 '''
 import util.read_metabolic_network_parameters as csv_parameter_reader
 import math
@@ -71,8 +72,6 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     [num_metabolites, num_reactions_ori, num_reactions_irrev,
         num_add_constr] = csv_parameter_reader.preprocessing_metabolic_cardinality_parameters(network_name)
     
-    i
-
     # Read molecular weight
     # Get table of all molecular weights from Excel file
     DF_M_w = pd.read_excel(io="../Preprocessing/output/Molecular weights/molecular_weights.xlsx", sheet_name="Molecular weights exchange meta", usecols="A:C", index_col=1)
@@ -138,7 +137,8 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     simulknock_optimization_problem.X = pe.Var(bounds=(0, upper_bound_process_var))  # biomass concentration in g_(Cell Dry Weight)/L
     simulknock_optimization_problem.Substrate_feed = pe.Var(bounds=(1, 100)) # Substrate concentration in feed in g/L
     # feed rate doesn't have to be limited artificially with min cost | set to 50 due to substrate inhibition in E coli according to van Heerden 2013
-    simulknock_optimization_problem.Substrate = pe.Var(bounds=(0, 50))  # Substrate concentration in reactor in g/L 
+    if kinetic_type == "Michaelis-Menten":
+        simulknock_optimization_problem.Substrate = pe.Var(bounds=(0, 50))  # Substrate concentration in reactor in g/L; for Monod, no extra variable needed for substrate concentration  
     # concentration within reactor can't be larger than feed concentration due to continuous flow through reactor
 
     # define variable of the space-time yield and the fluxes of substrate, product and oxygen that are returned in the postprocessing routine
@@ -225,9 +225,10 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     sqr_lower = (parameters['pH_upper_bound']['Value'] - parameters['CPM_lower_pH']['Value']) * (parameters['pH_lower_bound']['Value'] - parameters['CPM_upper_pH']['Value'])
     sqr_upper = (parameters['pH_lower_bound']['Value'] - parameters['CPM_lower_pH']['Value']) * (parameters['pH_upper_bound']['Value'] - parameters['CPM_upper_pH']['Value'])
     simulknock_optimization_problem._aux_inhib_squared_term = pe.Var(bounds=(sqr_lower, sqr_upper))                                                                             # CPM helper variable
-    sqr2_lower = (parameters['pH_upper_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
-    sqr2_upper = (parameters['pH_lower_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
-    simulknock_optimization_problem._aux_inhib_squared_term2 = pe.Var(bounds=(sqr2_lower, sqr2_upper))                                                                          # CPM helper variable
+    sqr2_upper = max(
+        (parameters['pH_lower_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2, (parameters['pH_upper_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
+        )
+    simulknock_optimization_problem._aux_inhib_squared_term2 = pe.Var(bounds=(0, sqr2_upper))                                                                                 # CPM helper variable
 
     
 
@@ -342,10 +343,10 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     # simulknock_optimization_problem.mass_balance_biomass = pe.Constraint(rule=mass_balance_biomass)
 
     # Mass balance substrate for process level
-    if kinetic_type == "Michaelis-Menten":
-        def mass_balance_substrate(problem):
-            # dilution rate is replaced by cell growth rate
-            return -problem.v[idx_substrate_uptake] * M_substrate * problem.X + problem.v[idx_bm_forward] * (problem.Substrate_feed - problem.Substrate) == 0 # [mmol/g_CDW/h] * [g/mmol] * [g_CDW/L] + [1/h] * ([g/L] - [g/L]) = [-]
+    #if kinetic_type == "Michaelis-Menten":
+    #    def mass_balance_substrate(problem):
+    #        # dilution rate is replaced by cell growth rate
+    #        return -problem.v[idx_substrate_uptake] * M_substrate * problem.X + problem.v[idx_bm_forward] * (problem.Substrate_feed - problem.Substrate) == 0 # [mmol/g_CDW/h] * [g/mmol] * [g_CDW/L] + [1/h] * ([g/L] - [g/L]) = [-]
     if kinetic_type == "monod":
         def mass_balance_substrate(problem):
             # dilution rate is replaced by cell growth rate

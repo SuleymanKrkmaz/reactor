@@ -146,7 +146,7 @@ def create_results_excel_file(filename):
 def create_header(sheet):
     # Function to create the header, either if the workbook is created or if the sheet is created
     headers = [ "Target",	"# KOs",	"Production Capacity [kg/a]",	"Numbering up?",	"Network name",	"Objective [$/h]",	"Cost Power [$/h]",	"Cost Substrate [$/h]",	"Cost pH [$/h]",
-               	"Cost CAPEX Reactor [kUSD]",	"Cost CAPEX Compressor [kUSD]",	"Cost Cooling [$/h]",	"Column2",	"X [g/L]",	"P [g/L]",	"Substrate_feed  [g/L]",	"Column3",
+               	"Cost CAPEX Reactor [kUSD]", "Cost CAPEX Reactor [$/h]",	"Cost CAPEX Compressor [kUSD]","Cost CAPEX Compressor [$/h]",	"Cost Cooling [$/h]",	"Column2",	"X [g/L]",	"P [g/L]",	"Substrate_feed  [g/L]",	"Column3",
                 "Metabolic heat generation [kW]",	"OUR molar [mmol/L/h]",	"Power pump [kW]",	"Cooling agent flow [kg/h]",	"Column4",	"Reactor amount [-]",	"Volume reactor [m3]",
                 "Mole flow O2 [mol/h]",	"Reactor outflow [m3/h]",	"kla [1/s]",	"Power input [kW]",	"Power compressor [kW]",	"Column5",	"Volume culture [m3]",	"Volume gas [m3]",
                 "Column6",	"pH [-]",	"concentration control acid [mmol/L]",	"concentration control base [mmol/L]",	"Growth inhibition [-]",	"Proton balance [mmol/L]",	"Column7",
@@ -229,14 +229,16 @@ def write_vars_to_excel(simulknock, parameters, result_excel_name, input_numberi
         cost_power = (1e+3) * (simulknock.power_input.value + simulknock.power_compressor.value + simulknock.power_pump.value) * parameters['price_power']['Value'] * simulknock.reactor_amount.value # [USD/h] = [W/kW]*([kW] + [kW] + [kW]) * [USD/Wh] * [-]
         cost_pH = ((1e-3) * simulknock.c_pH_control_acid.value * parameters['M_acid']['Value'] * parameters['price_acid']['Value'] + (1e-3) * simulknock.c_pH_control_base.value * parameters['M_base']['Value'] * parameters['price_base']['Value']  ) * 1000 * simulknock.reactor_outflow.value * simulknock.reactor_amount.value # ([mol/mmol] * [mmol/L] * [kg/mol] * [USD/kg] + [mol/mmol] * [mmol/L] * [kg/mol] * [USD/kg]) * [L/m3] * [m3/h] * [-]
         cost_substrate = simulknock.reactor_outflow.value * simulknock.reactor_amount.value * simulknock.Substrate_feed.value*parameters['price_substrate']['Value'] # [USD/h] = [m3/h] * [g/L] * [USD/kg]
-        cost_cooling=(simulknock.cooling_agent_flow.value / parameters['density_water']['Value']) * parameters['price_cool_ag']['Value'] * simulknock.reactor_amount.value # [USD/h] = [kg/h] / [kg/m3] *[$/m3]
-
+        cost_cooling = (simulknock.cooling_agent_flow.value / parameters['density_water']['Value']) * parameters['price_cool_ag']['Value'] * simulknock.reactor_amount.value # [USD/h] = [kg/h] / [kg/m3] *[$/m3]
+        hourly_cost_reactor = cost_CAPEX_reactors * 1000 / (parameters['t_amortization']['Value'] * parameters['t_annual']['Value']) # [USD/h] = kUSD * [USD] / [kUSD] / ([a]  * [h] / [a])
+        hourly_cost_compressor = cost_CAPEX_compressors * 1000 / (parameters['t_amortization']['Value'] * parameters['t_annual']['Value']) # [USD/h] = kUSD * [USD] / [kUSD] / ([a]  * [h] / [a])
     else:
         cost_power = (1e+3) * (simulknock.power_input.value + simulknock.power_compressor.value + simulknock.power_pump.value) * parameters['price_power']['Value'] # [USD/h] = [W/kW] * ([kW] + [kW] + [kW] ) * [USD/Wh] 
         cost_pH = ((1e-3) * simulknock.c_pH_control_acid.value * parameters['M_acid']['Value'] * parameters['price_acid']['Value'] + (1e-3) * simulknock.c_pH_control_base.value * parameters['M_base']['Value'] * parameters['price_base']['Value']  ) * 1000 * simulknock.reactor_outflow.value # ([mol/mmol] * [mmol/L] * [kg/mol] * [USD/kg] + [mol/mmol] * [mmol/L] * [kg/mol] * [USD/kg]) * [L/m3] * [m3/h]
         cost_substrate = simulknock.reactor_outflow.value * simulknock.Substrate_feed.value*parameters['price_substrate']['Value'] # [USD/h] = [m3/h] * [g/L] * [USD/kg]
         cost_cooling=(simulknock.cooling_agent_flow.value / parameters['density_water']['Value']) * parameters['price_cool_ag']['Value'] * simulknock.reactor_amount.value # [USD/h] = [kg/h] / [kg/m3] *[$/m3]
-
+        hourly_cost_reactor = simulknock.cost_STR.value * 1000 / (parameters['t_amortization']['Value'] * parameters['t_annual']['Value']) # [USD/h] = kUSD * [USD] / [kUSD] / ([a]  * [h] / [a])
+        hourly_cost_compressor = simulknock.cost_compressor.value * 1000 / (parameters['t_amortization']['Value'] * parameters['t_annual']['Value']) # [USD/h] = kUSD * [USD] / [kUSD] / ([a]  * [h] / [a])
     # Define K_S again for monod kinetics
     K_S = parameters['K_S_Monod']['Value'] # [g/L]
 
@@ -250,7 +252,7 @@ def write_vars_to_excel(simulknock, parameters, result_excel_name, input_numberi
     if input_numbering_up == True:
         data_to_append = [
                 [ input_target_chemical, input_num_knockouts, input_production_capacity, input_numbering_up, network_name,
-                pe.value(simulknock.obj), cost_power, cost_substrate, cost_pH, cost_CAPEX_reactors, cost_CAPEX_compressors,cost_cooling, "",
+                pe.value(simulknock.obj), cost_power, cost_substrate, cost_pH, cost_CAPEX_reactors,hourly_cost_reactor, cost_CAPEX_compressors,hourly_cost_compressor,  cost_cooling, "",
                 simulknock.X.value, simulknock.P.value, simulknock.Substrate_feed.value, "",
                 simulknock.met_heat_gen.value, simulknock.OUR_molar.value, simulknock.power_pump.value, simulknock.cooling_agent_flow.value, "",
                 simulknock.reactor_amount.value, simulknock.volume_reactor.value, mole_flow_O2, simulknock.reactor_outflow.value, simulknock.STR_kla.value, simulknock.power_input.value, simulknock.power_compressor.value,"",
@@ -261,7 +263,7 @@ def write_vars_to_excel(simulknock, parameters, result_excel_name, input_numberi
     else:
         data_to_append = [
                 [ input_target_chemical, input_num_knockouts, input_production_capacity, input_numbering_up, network_name,
-                pe.value(simulknock.obj), cost_power, cost_substrate, cost_pH, simulknock.cost_STR.value, simulknock.cost_compressor.value,cost_cooling, "",
+                pe.value(simulknock.obj), cost_power, cost_substrate, cost_pH, simulknock.cost_STR.value,hourly_cost_reactor, simulknock.cost_compressor.value,hourly_cost_compressor,cost_cooling, "",
                 simulknock.X.value, simulknock.P.value, simulknock.Substrate_feed.value,"",
                 simulknock.OUR_molar.value, simulknock.power_pump.value, simulknock.cooling_agent_flow.value, "",
                 1, simulknock.volume_reactor.value, mole_flow_O2, simulknock.reactor_outflow.value, simulknock.STR_kla.value, simulknock.power_input.value, simulknock.power_compressor.value,"",

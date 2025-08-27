@@ -79,7 +79,7 @@ with open('output/EX_ac_e_MM_res.txt', 'w') as output_file:
     output_file.close()
 
 # display knockouts and write them to txt file
-sol_y = postprocessing.postprocess_knockouts(optknock, network_name)
+sol_y, knockouts = postprocessing.postprocess_knockouts(optknock, network_name)
 
 # Pass solution vector to process optimization with embedded metabolic network
 process = optimization_problem_constructor_process.construct_process(network_name=network_name,

@@ -60,7 +60,7 @@ def construct_simulknock(network_name, target_chemical, substrate_name, kinetic_
     # Read all important indices from csv files
     # Input: string containing the folder where the csv files are; Output: indices of biomass reaction, the target chemical and the glucose and oxygen reaction
     [idx_bm_forward, idx_glc_backwards, idx_substrate_uptake, idx_o2_backwards,
-        idx_target_chem_forward] = csv_parameter_reader.preprocessing_metabolic_network_indices_parameters(network_name,target_chemical,substrate_name)
+        idx_target_chem_forward,*_] = csv_parameter_reader.preprocessing_metabolic_network_indices_parameters(network_name,target_chemical,substrate_name)
     # Read the cardinalities of important sets
     # Input: string containing the folder where the csv files are; Output: important cardinalities for the different sets
     [num_metabolites, num_reactions_ori, num_reactions_irrev,

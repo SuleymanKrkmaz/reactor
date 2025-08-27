@@ -153,7 +153,8 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     simulknock_optimization_problem.X = pe.Var(bounds=(0, upper_bound_process_var))  # biomass concentration in g_(Cell Dry Weight)/L
     simulknock_optimization_problem.Substrate_feed = pe.Var(bounds=(1, 100)) # Substrate concentration in feed in g/L
     # feed rate doesn't have to be limited artificially with min cost | set to 50 due to substrate inhibition in E coli according to van Heerden 2013
-    simulknock_optimization_problem.Substrate = pe.Var(bounds=(0, 50))  # Substrate concentration in reactor in g/L 
+    if kinetic_type == "Michaelis-Menten":
+        simulknock_optimization_problem.Substrate = pe.Var(bounds=(0, 50))  # Substrate concentration in reactor in g/L; for Monod, no extra variable needed for substrate concentration  
     # concentration within reactor can't be larger than feed concentration due to continuous flow through reactor
 
     # define variable of the space-time yield and the fluxes of substrate, product and oxygen that are returned in the postprocessing routine
@@ -240,9 +241,10 @@ def construct_simulknock(network_name, target_chemical, substrate_name, numberin
     sqr_lower = (parameters['pH_upper_bound']['Value'] - parameters['CPM_lower_pH']['Value']) * (parameters['pH_lower_bound']['Value'] - parameters['CPM_upper_pH']['Value'])
     sqr_upper = (parameters['pH_lower_bound']['Value'] - parameters['CPM_lower_pH']['Value']) * (parameters['pH_upper_bound']['Value'] - parameters['CPM_upper_pH']['Value'])
     simulknock_optimization_problem._aux_inhib_squared_term = pe.Var(bounds=(sqr_lower, sqr_upper))                                                                             # CPM helper variable
-    sqr2_lower = (parameters['pH_upper_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
-    sqr2_upper = (parameters['pH_lower_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
-    simulknock_optimization_problem._aux_inhib_squared_term2 = pe.Var(bounds=(sqr2_lower, sqr2_upper))                                                                          # CPM helper variable
+    sqr2_upper = max(
+        (parameters['pH_lower_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2, (parameters['pH_upper_bound']['Value'] - parameters['CPM_optimum_pH']['Value'])**2
+        )
+    simulknock_optimization_problem._aux_inhib_squared_term2 = pe.Var(bounds=(0, sqr2_upper))                                                                                 # CPM helper variable
 
     
 

@@ -101,20 +101,23 @@ if not os.path.exists('output'):
 
 # Settings for e_coli_core_reduced network
 # Comment these options if you want to reproduce the iML1515 runs
+opt.options['OutputFlag'] = 1
 opt.options['threads']=threads
 opt.options['presolve'] = 2             # can reduce computing times, but can result in high constraint violation
-opt.options['IntFeasTol'] = 1e-9
+#opt.options['IntFeasTol'] = 1e-9
+opt.options['IntegralityFocus'] = 1
 opt.options['FeasibilityTol'] = 1e-9
 opt.options['Cuts'] = 3
 opt.options['MIPGap'] = 0.001
 
 # high-level solution strategy 
 # default 0 - balanced, 1 - finding feasible solutions quickly, 2 - focus more attention on proving optimality, 3 - if the best objective bound is moving very slowly (or not at all
-opt.options['MIPFocus'] = 2                 # helpful parameter, experimenting can result in reduction of computing times
-opt.options['NumericFocus'] = 1             # Effort spent on numeric accuracy, default 0, 1-3 increase effort with 3 being highest, recommended when calculating weak pH
+#opt.options['MIPFocus'] = 2                 # helpful parameter, experimenting can result in reduction of computing times
+opt.options['NumericFocus'] = 3             # Effort spent on numeric accuracy, default 0, 1-3 increase effort with 3 being highest, recommended when calculating weak pH
 # Problem is nonconvex
 opt.options['NonConvex'] = 2
 opt.options['ScaleFlag'] = 0
+
 
 
 
